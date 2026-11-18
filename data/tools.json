@@ -158,6 +158,14 @@
       "desc": "考研英语作文工作台：276 条讲义句式、43 篇范文、9 张图表数据，练习、背诵、答题卡和导出都在一个页面里。",
       "descEn": "A writing desk for the Chinese postgraduate English exam: 276 lecture sentences, 43 model essays, 9 chart datasets, with practice, review, answer sheet and export in one page.",
       "group": "Writing"
+    },
+    {
+      "name": "广工 080200 招生分析",
+      "href": "/tools/analyze.html",
+      "code": "STUDY / 19",
+      "desc": "广东工业大学 080200 近五年初试、复试与录取数据可视化分析：分数线、录取人数、分数分布与报考建议。",
+      "descEn": "A visual analysis of five years of admission, interview and enrollment data for GDUT 080200.",
+      "group": "Data"
     }
   ]
 }
