@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-12-11T14:31:48+00:00",
+  "generatedAt": "2026-12-11T14:51:15+00:00",
   "algorithmVersion": "blueprint-v1",
   "source": [
     "真题分析（考情分析/笔记）",
@@ -71,7 +71,7 @@
     "single_choice": 358,
     "multiple_choice": 2,
     "true_false": 55,
-    "fill_blank": 177,
+    "fill_blank": 176,
     "short_answer": 29
   },
   "historicalTypeDistributionNote": "仅统计通过校验的正式题；源书大量题目因印刷污染未能录入，不代表真题真实题型比例",

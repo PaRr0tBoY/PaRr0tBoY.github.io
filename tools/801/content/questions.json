@@ -3,6 +3,7 @@
     "id": "Q-BASIC-0001",
     "type": "single_choice",
     "stem": "联接用的螺纹牙形是三角形，这是因为三角形的螺纹______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -60,6 +61,7 @@
     "id": "Q-BASIC-0002",
     "type": "single_choice",
     "stem": "在下述螺栓联接中，______是靠挤压和剪切作用承受横向工作载荷。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -117,6 +119,7 @@
     "id": "Q-BASIC-0003",
     "type": "single_choice",
     "stem": "螺栓联接防松问题在于______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -174,6 +177,7 @@
     "id": "Q-BASIC-0004",
     "type": "single_choice",
     "stem": "平键截面尺寸b×h的选取是根据______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -231,6 +235,7 @@
     "id": "Q-BASIC-0005",
     "type": "single_choice",
     "stem": "带在工作中产生弹性滑动是由于______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -288,6 +293,7 @@
     "id": "Q-BASIC-0006",
     "type": "single_choice",
     "stem": "带传动的中心距一定时，小带轮的包角取决于______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -345,18 +351,23 @@
     "id": "Q-BASIC-0007",
     "type": "single_choice",
     "stem": "在标准直齿圆柱齿轮传动轮齿弯曲强度计算中，齿形系数只取决于",
+    "figure": null,
     "options": [
       {
         "id": "A",
-        "text": "由数"
+        "text": "齿数"
       },
       {
         "id": "B",
-        "text": "模数mE∠齿宽系数甲，"
+        "text": "模数m"
+      },
+      {
+        "id": "C",
+        "text": "齿宽系数ψd"
       },
       {
         "id": "D",
-        "text": "应力停正系数了。"
+        "text": "应力修正系数Ysa"
       }
     ],
     "answer": "A",
@@ -390,7 +401,7 @@
       "section": "一、选择题 速查表",
       "originalNumber": 7
     },
-    "fingerprint": "3f47b9eede39dc25",
+    "fingerprint": "dc900213c2a16105",
     "needsReview": true,
     "reviewScope": "印刷污染修复候选"
   },
@@ -398,6 +409,7 @@
     "id": "Q-BASIC-0008",
     "type": "single_choice",
     "stem": "蜗杆与蜗轮较为理想的材料组合是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -455,6 +467,7 @@
     "id": "Q-BASIC-0009",
     "type": "single_choice",
     "stem": "在普通圆柱蜗杆传动中，蜗杆头数z1一定时，若提高蜗杆特性系数q，将使传动效率______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -512,6 +525,7 @@
     "id": "Q-BASIC-0010",
     "type": "single_choice",
     "stem": "为了减轻链传动的动载荷，链条节距和小链轮齿数一定时，应限制",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -569,6 +583,7 @@
     "id": "Q-BASIC-0011",
     "type": "single_choice",
     "stem": "链传动的主要参数是。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -626,6 +641,7 @@
     "id": "Q-BASIC-0012",
     "type": "single_choice",
     "stem": "有一蜗杆轴，用优质碳钢正火处理制成，验算时发现轴的刚度不足，采取可提高刚度。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -683,6 +699,7 @@
     "id": "Q-BASIC-0013",
     "type": "single_choice",
     "stem": "单级圆柱齿轮减速器的两根轴。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -740,6 +757,7 @@
     "id": "Q-BASIC-0014",
     "type": "single_choice",
     "stem": "非液体润滑的滑动轴承验算pv≤[pv]的目的是为了防止轴承。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -797,6 +815,7 @@
     "id": "Q-BASIC-0015",
     "type": "single_choice",
     "stem": "在情况下，滑动轴承油润滑的粘度不应选得过高。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -854,6 +873,7 @@
     "id": "Q-BASIC-0016",
     "type": "single_choice",
     "stem": "尺寸相同的滚子轴承比球轴承。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -911,6 +931,7 @@
     "id": "Q-BASIC-0017",
     "type": "single_choice",
     "stem": "中等转速、正常润滑和密封的滚动轴承，其主要失效形式是。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -968,6 +989,7 @@
     "id": "Q-BASIC-0018",
     "type": "single_choice",
     "stem": "下列零件中，是没有国家标准的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1025,6 +1047,7 @@
     "id": "Q-BASIC-0019",
     "type": "single_choice",
     "stem": "螺纹副在摩擦系数一定时，螺纹的牙形角越大，则。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1032,7 +1055,11 @@
       },
       {
         "id": "B",
-        "text": "当量摩擦系数越小，自锁性能越好广工大肋睛小组e)当量摩擦系数越大，自锁性能越差"
+        "text": "当量摩擦系数越小，自锁性能越好"
+      },
+      {
+        "id": "C",
+        "text": "当量摩擦系数越大，自锁性能越差"
       },
       {
         "id": "D",
@@ -1070,7 +1097,7 @@
       "section": "一、选择题 速查表",
       "originalNumber": 19
     },
-    "fingerprint": "4ce5078f772c29e6",
+    "fingerprint": "7648509ce7690163",
     "needsReview": true,
     "reviewScope": "印刷污染修复候选"
   },
@@ -1078,6 +1105,7 @@
     "id": "Q-BASIC-0020",
     "type": "single_choice",
     "stem": "作紧螺栓联接强计算时，为了，把螺栓所受的轴向拉力乘上1.3。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1135,6 +1163,7 @@
     "id": "Q-BASIC-0021",
     "type": "single_choice",
     "stem": "模键联接的主要缺点是。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1192,6 +1221,7 @@
     "id": "Q-BASIC-0022",
     "type": "single_choice",
     "stem": "V带传动和平带传动相比，其主要的优点是。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1249,6 +1279,7 @@
     "id": "Q-BASIC-0023",
     "type": "single_choice",
     "stem": "当带的型号、材质等已确定的前提下，采用措施可提高带传动的最大有效拉力。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1306,6 +1337,7 @@
     "id": "Q-BASIC-0024",
     "type": "single_choice",
     "stem": "单向转动的齿轮，由于齿轮弯曲疲劳强度不够，所产生的疲劳裂纹一般容易在轮齿的",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1363,6 +1395,7 @@
     "id": "Q-BASIC-0025",
     "type": "single_choice",
     "stem": "硬齿面闭式圆柱齿轮传动中，当直径一定时，齿数不宜过多，以使模数增大，可。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1416,6 +1449,7 @@
     "id": "Q-BASIC-0026",
     "type": "single_choice",
     "stem": "蜗杆头数不宜超过6，原因是头数过多。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1423,7 +1457,11 @@
       },
       {
         "id": "B",
-        "text": "制造困难c)传动比减小"
+        "text": "制造困难"
+      },
+      {
+        "id": "C",
+        "text": "传动比减小"
       },
       {
         "id": "D",
@@ -1461,7 +1499,7 @@
       "section": "一、选择题 速查表",
       "originalNumber": 26
     },
-    "fingerprint": "2986062f3f77c69a",
+    "fingerprint": "1bb6137053ccf231",
     "needsReview": true,
     "reviewScope": "印刷污染修复候选"
   },
@@ -1469,6 +1507,7 @@
     "id": "Q-BASIC-0027",
     "type": "single_choice",
     "stem": "为了限制链传动的动载荷，在节距p和小链轮的齿数Z₁一定时，应该限制。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1526,6 +1565,7 @@
     "id": "Q-BASIC-0028",
     "type": "single_choice",
     "stem": "V<0.6m/s的低速重载链传动，经常出现的失效形式是。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1583,6 +1623,7 @@
     "id": "Q-BASIC-0029",
     "type": "single_choice",
     "stem": "在润滑良好的情况下，减摩性最好的蜗杆、蜗轮材料组合是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1640,6 +1681,7 @@
     "id": "Q-BASIC-0030",
     "type": "single_choice",
     "stem": "按许用弯曲应力进行轴的强度计算时，一般______进行。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1697,6 +1739,7 @@
     "id": "Q-BASIC-0031",
     "type": "single_choice",
     "stem": "在不完全的液体润滑滑动轴承设计中，限制P值的主要目的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1754,10 +1797,15 @@
     "id": "Q-BASIC-0032",
     "type": "single_choice",
     "stem": "轴承合金是用来制造。",
+    "figure": null,
     "options": [
       {
         "id": "A",
-        "text": "单层金属轴瓦b)非金属轴瓦"
+        "text": "单层金属轴瓦"
+      },
+      {
+        "id": "B",
+        "text": "非金属轴瓦"
       },
       {
         "id": "C",
@@ -1799,7 +1847,7 @@
       "section": "一、选择题 速查表",
       "originalNumber": 32
     },
-    "fingerprint": "cf0e064db82b1525",
+    "fingerprint": "99ded3e9219206c6",
     "needsReview": true,
     "reviewScope": "印刷污染修复候选"
   },
@@ -1807,6 +1855,7 @@
     "id": "Q-BASIC-0033",
     "type": "single_choice",
     "stem": "在减速器设计中，如果轴的转速较高，轴向力相对较小，宜优先选用。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1864,6 +1913,7 @@
     "id": "Q-BASIC-0034",
     "type": "single_choice",
     "stem": "一批在同样载荷和同样工作条件下运转的型号相同的滚动轴承。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1921,6 +1971,7 @@
     "id": "Q-BASIC-0035",
     "type": "single_choice",
     "stem": "影响零件疲劳强度的弯曲疲劳极限综合影响系数Kσ与______等因素有关。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -1978,6 +2029,7 @@
     "id": "Q-BASIC-0036",
     "type": "single_choice",
     "stem": "机械设计这一门学科，主要是研究______的工作原理、结构和设计计算方法。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2035,6 +2087,7 @@
     "id": "Q-BASIC-0037",
     "type": "single_choice",
     "stem": "螺纹联接是一种__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2092,6 +2145,7 @@
     "id": "Q-BASIC-0038",
     "type": "single_choice",
     "stem": "螺纹调节机构中，若采用双线螺纹，螺距为2mm，为使螺杆沿轴向移动18mm(螺母只能转动)，则螺母应转______转。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2149,6 +2203,7 @@
     "id": "Q-BASIC-0039",
     "type": "single_choice",
     "stem": "普通螺栓联接的强度计算，主要是计算__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2206,6 +2261,7 @@
     "id": "Q-BASIC-0040",
     "type": "single_choice",
     "stem": "平键与楔键相比，楔键能传递轴向力，而平键不能传递轴向力，这是因为__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2263,6 +2319,7 @@
     "id": "Q-BASIC-0041",
     "type": "single_choice",
     "stem": "键的长度主要是根据 ______ 来选择。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2320,6 +2377,7 @@
     "id": "Q-BASIC-0042",
     "type": "single_choice",
     "stem": "带轮槽楔角应小于V带两侧面夹角，是考虑。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2373,6 +2431,7 @@
     "id": "Q-BASIC-0043",
     "type": "single_choice",
     "stem": "带传动采用张紧轮的目的是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2430,6 +2489,7 @@
     "id": "Q-BASIC-0044",
     "type": "single_choice",
     "stem": "V 带轮的最小直径 Dmin 取决于__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2487,6 +2547,7 @@
     "id": "Q-BASIC-0045",
     "type": "single_choice",
     "stem": "链传动与齿轮传动相比较，其重要优点是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2544,6 +2605,7 @@
     "id": "Q-BASIC-0046",
     "type": "single_choice",
     "stem": "链传动在工作时，链板所受的拉应力是",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2597,6 +2659,7 @@
     "id": "Q-BASIC-0047",
     "type": "single_choice",
     "stem": "链传动中心距过小的缺点是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2654,6 +2717,7 @@
     "id": "Q-BASIC-0048",
     "type": "single_choice",
     "stem": "为改善或减小齿轮的动载荷系数Kv，可。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2707,6 +2771,7 @@
     "id": "Q-BASIC-0049",
     "type": "single_choice",
     "stem": "单向转动的齿轮，由于齿轮弯曲疲劳强度不足，所产生的疲劳裂纹一般容易在轮齿的______出现。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2764,6 +2829,7 @@
     "id": "Q-BASIC-0050",
     "type": "single_choice",
     "stem": "有一蜗杆轴，用优质碳钢正火处理制成，验算时发现轴的刚度不足，采取______可提高刚度。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2821,6 +2887,7 @@
     "id": "Q-BASIC-0051",
     "type": "single_choice",
     "stem": "蜗杆传动中，轮齿承载能力的计算，主要是针对______进行的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2878,18 +2945,23 @@
     "id": "Q-BASIC-0052",
     "type": "single_choice",
     "stem": "圆柱蜗杆传动中，在过轴线的截面上具有直线边形。",
+    "figure": null,
     "options": [
       {
         "id": "A",
-        "text": "闪基来雪飘利即新开残病样"
+        "text": "阿基米德蜗杆"
+      },
+      {
+        "id": "B",
+        "text": "渐开线蜗杆"
       },
       {
         "id": "C",
-        "text": "法的直廓蜗杆"
+        "text": "法向直廓蜗杆"
       },
       {
         "id": "D",
-        "text": "带面包括翻杆"
+        "text": "锥面包络蜗杆"
       }
     ],
     "answer": "A",
@@ -2923,7 +2995,7 @@
       "section": "一、选择题 速查表",
       "originalNumber": 52
     },
-    "fingerprint": "c11f5d0a2c2ed2e0",
+    "fingerprint": "60affe54b6ce3e75",
     "needsReview": true,
     "reviewScope": "印刷污染修复候选"
   },
@@ -2931,6 +3003,7 @@
     "id": "Q-BASIC-0053",
     "type": "single_choice",
     "stem": "按弯扭复合强度进行轴的强度计算时，一般______进行。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -2988,6 +3061,7 @@
     "id": "Q-BASIC-0054",
     "type": "single_choice",
     "stem": "增大轴在截面过渡处的圆角半径，其优点是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3045,6 +3119,7 @@
     "id": "Q-BASIC-0055",
     "type": "single_choice",
     "stem": "严板村清热的颜色表面，依靠吸附油膜进行润滑的摩擦状态称为，",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3102,6 +3177,7 @@
     "id": "Q-BASIC-0056",
     "type": "single_choice",
     "stem": "在不完全液体润滑滑动轴承设计中，限制p值的主要目的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3159,6 +3235,7 @@
     "id": "Q-BASIC-0057",
     "type": "single_choice",
     "stem": "______能较好地承受径向载荷和轴向载荷的联合作用。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3216,6 +3293,7 @@
     "id": "Q-BASIC-0058",
     "type": "single_choice",
     "stem": "滚动轴承内圈与轴的配合以及外圈与孔的配合应______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3273,6 +3351,7 @@
     "id": "Q-BASIC-0059",
     "type": "single_choice",
     "stem": "滚动轴承的基本额定寿命是指在同一批轴承中，______的轴承所能达到的寿命。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3330,6 +3409,7 @@
     "id": "Q-BASIC-0060",
     "type": "single_choice",
     "stem": "影响零件疲劳强度的弯曲疲劳极限综合影响系数Kσ主要与______因素有关。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3387,6 +3467,7 @@
     "id": "Q-BASIC-0061",
     "type": "single_choice",
     "stem": "在计算零件强度时，如果工作安全系数过多地大于许用安全系数，则  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3440,6 +3521,7 @@
     "id": "Q-BASIC-0062",
     "type": "single_choice",
     "stem": "两被联接件之一太厚，不宜制成通孔，且需经常拆装时，往往采用  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3497,6 +3579,7 @@
     "id": "Q-BASIC-0063",
     "type": "single_choice",
     "stem": "当采用铰制孔用螺栓联接来承受横向载荷时，螺杆受到  作用。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3554,6 +3637,7 @@
     "id": "Q-BASIC-0064",
     "type": "single_choice",
     "stem": "螺栓联接的疲劳强度随被联接件刚度的增大而  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3611,6 +3695,7 @@
     "id": "Q-BASIC-0065",
     "type": "single_choice",
     "stem": "设计键联接的几项主要内容是：a)按轮毂长度选择链的长度 b)按使用要求选择键的主要类型 c)按轴径选择键的截面尺寸 d)对联接进行必要的强度校核。在具体设计时，一般顺序是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3668,6 +3753,7 @@
     "id": "Q-BASIC-0066",
     "type": "single_choice",
     "stem": "判断平键联接的主要工作能力准则是键的  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3725,6 +3811,7 @@
     "id": "Q-BASIC-0067",
     "type": "single_choice",
     "stem": "带传动工作时，紧边拉力为F1，松边拉力为F2，若带速V<10m/s，当载荷达到极限值，带即将打滑而又未打滑时，F1与F2比值为10",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3782,6 +3869,7 @@
     "id": "Q-BASIC-0068",
     "type": "single_choice",
     "stem": "V带传动设计中，选取小带轮基准直径的依据是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3839,6 +3927,7 @@
     "id": "Q-BASIC-0069",
     "type": "single_choice",
     "stem": "实践证明，带传动在传递载荷时，带的弹性滑动发生在  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3892,6 +3981,7 @@
     "id": "Q-BASIC-0070",
     "type": "single_choice",
     "stem": "链传动中，限制链轮最少齿数的目的之一是为了  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -3949,6 +4039,7 @@
     "id": "Q-BASIC-0071",
     "type": "single_choice",
     "stem": "链传动的张紧轮应装在  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4006,6 +4097,7 @@
     "id": "Q-BASIC-0072",
     "type": "single_choice",
     "stem": "磨损尚无完善的计算方法，故目前设计开式齿轮传动时，一般按弯曲疲劳强度设计计算，用适当增大模数的方法以考虑 ______ 的影响。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4063,6 +4155,7 @@
     "id": "Q-BASIC-0073",
     "type": "single_choice",
     "stem": "为了降低齿轮传动中齿向载荷分布的不均匀程度，可以__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4120,6 +4213,7 @@
     "id": "Q-BASIC-0074",
     "type": "single_choice",
     "stem": "设计开式齿轮传动时，在保证不根切的情况下，宜取较少齿数。其目的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4177,6 +4271,7 @@
     "id": "Q-BASIC-0075",
     "type": "single_choice",
     "stem": "在蜗杆传动中，当需要自锁时，应使蜗杆导程角______当量摩擦角。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4230,6 +4325,7 @@
     "id": "Q-BASIC-0076",
     "type": "single_choice",
     "stem": "在蜗杆传动中，若模数和蜗杆分度圆直径一定，增加蜗杆头数，将使______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4287,6 +4383,7 @@
     "id": "Q-BASIC-0077",
     "type": "single_choice",
     "stem": "蜗轮轮缘材料常用锡青铜是因为该材料的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4344,6 +4441,7 @@
     "id": "Q-BASIC-0078",
     "type": "single_choice",
     "stem": "在轴的初步计算中，轴的直径是按 ______ 初步确定。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4401,6 +4499,7 @@
     "id": "Q-BASIC-0079",
     "type": "single_choice",
     "stem": "当采用套筒、螺母或轴端挡圈作轴向定位时，为了使零件的端面紧靠定位面，安装零件的轴段长度应 ______ 零件轮毂的宽度。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4454,6 +4553,7 @@
     "id": "Q-BASIC-0080",
     "type": "single_choice",
     "stem": "在进行轴的疲劳强度计算时，对于一般单向转动的转轴，其扭转切应力通常按______来考虑。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4511,6 +4611,7 @@
     "id": "Q-BASIC-0081",
     "type": "single_choice",
     "stem": "在滑动轴承轴瓦及轴承衬材料中，用于高速、重载轴承，能承受变载荷及冲击载荷的是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4568,6 +4669,7 @@
     "id": "Q-BASIC-0082",
     "type": "single_choice",
     "stem": "在非液体润滑滑动轴承的设计中，限制PV值的主要目的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4621,6 +4723,7 @@
     "id": "Q-BASIC-0083",
     "type": "single_choice",
     "stem": "两相对滑动接触表面，依靠吸附膜进行润滑的摩擦状态称为  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4678,6 +4781,7 @@
     "id": "Q-BASIC-0084",
     "type": "single_choice",
     "stem": "滚动轴承的代号由前置代号、基本代号及后置代号组成，其中基本代号表示  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4735,6 +4839,7 @@
     "id": "Q-BASIC-0085",
     "type": "single_choice",
     "stem": "对某一滚动轴承来说，当所受当量动载荷增加时，基本额定动载荷  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4792,6 +4897,7 @@
     "id": "Q-BASIC-0086",
     "type": "single_choice",
     "stem": "齿轮联轴器是属于。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4845,6 +4951,7 @@
     "id": "Q-BASIC-0087",
     "type": "single_choice",
     "stem": "滚动轴承内圈与轴颈的配合以及外圈与孔座的配合  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4902,6 +5009,7 @@
     "id": "Q-BASIC-0088",
     "type": "single_choice",
     "stem": "绘制设计零件的σm-σa极限应力简图时，必须的己知数据是。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -4959,6 +5067,7 @@
     "id": "Q-BASIC-0089",
     "type": "single_choice",
     "stem": "在机械零件的强度条件式中，常用到“计算载荷”，而“计算载荷”一般。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5016,6 +5125,7 @@
     "id": "Q-BASIC-0090",
     "type": "single_choice",
     "stem": "影响零件疲劳强度的弯曲疲劳极限综合影响系数Kσ与  等因素有关。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5073,6 +5183,7 @@
     "id": "Q-BASIC-0091",
     "type": "single_choice",
     "stem": "联接用的螺纹牙形是三角形，这是因为三角形的螺纹  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5130,6 +5241,7 @@
     "id": "Q-BASIC-0092",
     "type": "single_choice",
     "stem": "在下述螺栓联接中，  是靠挤压和剪切作用承受横向工作载荷。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5187,6 +5299,7 @@
     "id": "Q-BASIC-0093",
     "type": "single_choice",
     "stem": "螺栓联接防松问题在于  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5244,6 +5357,7 @@
     "id": "Q-BASIC-0094",
     "type": "single_choice",
     "stem": "平键截面尺寸 bxh 的选取是根据 ______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5301,6 +5415,7 @@
     "id": "Q-BASIC-0095",
     "type": "single_choice",
     "stem": "带在工作中产生弹性滑动是由于__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5358,6 +5473,7 @@
     "id": "Q-BASIC-0096",
     "type": "single_choice",
     "stem": "在V带传动中，使带产生最大弯曲应力的一段是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5415,6 +5531,7 @@
     "id": "Q-BASIC-0097",
     "type": "single_choice",
     "stem": "为了减轻链传动的动载荷，链条节距和小链轮齿数一定时，应限制 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5472,6 +5589,7 @@
     "id": "Q-BASIC-0098",
     "type": "single_choice",
     "stem": "链传动设计中，推荐限制链轮最多齿数为120，是为了________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5529,6 +5647,7 @@
     "id": "Q-BASIC-0099",
     "type": "single_choice",
     "stem": "链传动中，链的节数尽量取偶数，这主要是因为采用过渡链节后，______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5586,6 +5705,7 @@
     "id": "Q-BASIC-0100",
     "type": "single_choice",
     "stem": "一对相啮合的减速齿轮，两轮的齿面硬度为HBS1>HBS2，在传递动力时，__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5643,6 +5763,7 @@
     "id": "Q-BASIC-0101",
     "type": "single_choice",
     "stem": "单向转动的齿轮，若齿轮弯曲疲劳强度不足，其疲劳裂纹一般容易出现在轮齿______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5700,6 +5821,7 @@
     "id": "Q-BASIC-0102",
     "type": "single_choice",
     "stem": "在标准直齿圆柱齿轮传动轮齿弯曲强度计算中，齿形系数只取决于________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5757,6 +5879,7 @@
     "id": "Q-BASIC-0103",
     "type": "single_choice",
     "stem": "有一蜗杆轴，用优质碳钢正火处理制成，验算时发现轴的刚度不足，采取 ______ 可提高刚度。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5814,6 +5937,7 @@
     "id": "Q-BASIC-0104",
     "type": "single_choice",
     "stem": "在蜗杆传动中，当其它条件相同时，增加蜗杆的头数，则传动效率______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5871,6 +5995,7 @@
     "id": "Q-BASIC-0105",
     "type": "single_choice",
     "stem": "常选用青铜为蜗轮齿圈的材料、是因为青铜的  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5928,6 +6053,7 @@
     "id": "Q-BASIC-0106",
     "type": "single_choice",
     "stem": "单级圆柱齿轮减速器的两根轴，  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -5985,6 +6111,7 @@
     "id": "Q-BASIC-0107",
     "type": "single_choice",
     "stem": "当轴向力较大时，不适合用  来固定零件。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6042,6 +6169,7 @@
     "id": "Q-BASIC-0108",
     "type": "single_choice",
     "stem": "非液体摩擦滑动轴承作校核计算时，限制 pv值的目的是为了防止  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6099,6 +6227,7 @@
     "id": "Q-BASIC-0109",
     "type": "single_choice",
     "stem": "在  情况下，滑动轴承油润滑的粘度不应选得过高。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6156,6 +6285,7 @@
     "id": "Q-BASIC-0110",
     "type": "single_choice",
     "stem": "在减速器设计中，如果轴的转速较高，轴向力相对较小，宜优先选用  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6213,6 +6343,7 @@
     "id": "Q-BASIC-0111",
     "type": "single_choice",
     "stem": "滚动轴承的基本额定寿命是指在同一批轴承中，  的轴承所能达到的寿命。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6270,6 +6401,7 @@
     "id": "Q-BASIC-0112",
     "type": "single_choice",
     "stem": "中等转速、正常润滑和密封的滚动轴承，其主要失效形式是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6327,6 +6459,7 @@
     "id": "Q-BASIC-0113",
     "type": "single_choice",
     "stem": "下列零件中，  是没有国家标准的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6384,6 +6517,7 @@
     "id": "Q-BASIC-0114",
     "type": "single_choice",
     "stem": "在下列联轴器中，  能补偿两轴的相对位移以及可缓冲吸振。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6441,6 +6575,7 @@
     "id": "Q-BASIC-0115",
     "type": "single_choice",
     "stem": "用于薄壁零件联接的螺纹，应采用  螺纹。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6498,6 +6633,7 @@
     "id": "Q-BASIC-0116",
     "type": "single_choice",
     "stem": "在同一螺栓组中，螺栓的材料、规格均相同，是为了  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6555,6 +6691,7 @@
     "id": "Q-BASIC-0117",
     "type": "single_choice",
     "stem": "采用普通螺栓联接的凸缘联轴器，在传递扭矩时，  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6612,6 +6749,7 @@
     "id": "Q-BASIC-0118",
     "type": "single_choice",
     "stem": "普通平键的承载能力主要取决于__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6669,6 +6807,7 @@
     "id": "Q-BASIC-0119",
     "type": "single_choice",
     "stem": "带传动不能保证准确的传动比，其原因是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6726,6 +6865,7 @@
     "id": "Q-BASIC-0120",
     "type": "single_choice",
     "stem": "带传动的中心距一定时，小带轮上的包角大小取决于__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6783,6 +6923,7 @@
     "id": "Q-BASIC-0121",
     "type": "single_choice",
     "stem": "在齿轮传动中，当齿轮______时齿宽系数 Ψd 可取大些。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6840,6 +6981,7 @@
     "id": "Q-BASIC-0122",
     "type": "single_choice",
     "stem": "齿轮传动中引起附加动载荷，产生振动、冲击的主要原因是 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6897,6 +7039,7 @@
     "id": "Q-BASIC-0123",
     "type": "single_choice",
     "stem": "蜗杆与蜗轮较为理想的材料组合是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -6954,6 +7097,7 @@
     "id": "Q-BASIC-0124",
     "type": "single_choice",
     "stem": "提高蜗杆传动效率的主要措施是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7011,6 +7155,7 @@
     "id": "Q-BASIC-0125",
     "type": "single_choice",
     "stem": "链传动在工作中，链板受到的应力属于______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7068,6 +7213,7 @@
     "id": "Q-BASIC-0126",
     "type": "single_choice",
     "stem": "链条由于静强度不够而被拉断的现象，通常发生在 ______ 情况下。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7125,6 +7271,7 @@
     "id": "Q-BASIC-0127",
     "type": "single_choice",
     "stem": "采用 ______ 措施不能有效地改善轴的刚度。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7182,6 +7329,7 @@
     "id": "Q-BASIC-0128",
     "type": "single_choice",
     "stem": "按弯扭合成计算轴的应力时，引入了折合系数α是考虑__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7239,6 +7387,7 @@
     "id": "Q-BASIC-0129",
     "type": "single_choice",
     "stem": "在下列联轴器中，能补偿两轴的相对位移以及可缓冲吸振是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7296,6 +7445,7 @@
     "id": "Q-BASIC-0130",
     "type": "single_choice",
     "stem": "下列滚动轴承中______是可调游隙轴承。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7353,6 +7503,7 @@
     "id": "Q-BASIC-0131",
     "type": "single_choice",
     "stem": "中等转速、正常润滑和密封的滚动轴承，其主要失效形式是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7410,6 +7561,7 @@
     "id": "Q-BASIC-0132",
     "type": "single_choice",
     "stem": "下列减速器的零件中，尚未制定国家标准的零件是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7467,6 +7619,7 @@
     "id": "Q-BASIC-0133",
     "type": "single_choice",
     "stem": "某结构尺寸相同的零件，采用______材料制造其有效应力集中系数最大。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7524,6 +7677,7 @@
     "id": "Q-BASIC-0134",
     "type": "single_choice",
     "stem": "在下述参数中，与螺栓抗拉强度关系最大的是螺纹的______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7581,6 +7735,7 @@
     "id": "Q-BASIC-0135",
     "type": "single_choice",
     "stem": "在紧螺栓联接的强度计算中，把螺栓所受轴向拉力增大30%是为了________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7638,6 +7793,7 @@
     "id": "Q-BASIC-0136",
     "type": "single_choice",
     "stem": "楔键联接的主要缺点是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7695,6 +7851,7 @@
     "id": "Q-BASIC-0137",
     "type": "single_choice",
     "stem": "在V带传动中，使带产生最大弯曲应力的一段是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7752,6 +7909,7 @@
     "id": "Q-BASIC-0138",
     "type": "single_choice",
     "stem": "为了减轻链传动的动载荷，链条节距和小链轮齿数一定时，应限制______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7809,6 +7967,7 @@
     "id": "Q-BASIC-0139",
     "type": "single_choice",
     "stem": "带在工作中产生弹性滑动是由于________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7866,6 +8025,7 @@
     "id": "Q-BASIC-0140",
     "type": "single_choice",
     "stem": "在带的型号、材质等已确定的前提下，采用______措施可提高带传动的最大有效拉力。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7923,6 +8083,7 @@
     "id": "Q-BASIC-0141",
     "type": "single_choice",
     "stem": "一对相啮合的减速齿轮，两轮的齿面硬度为HBS1>HBS2，在传递动力时，_______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -7980,6 +8141,7 @@
     "id": "Q-BASIC-0142",
     "type": "single_choice",
     "stem": "齿轮传动中，弯曲疲劳裂纹首先出现在轮齿________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8037,6 +8199,7 @@
     "id": "Q-BASIC-0143",
     "type": "single_choice",
     "stem": "齿轮传动的平稳性精度主要根据 ______ 选择。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8094,6 +8257,7 @@
     "id": "Q-BASIC-0144",
     "type": "single_choice",
     "stem": "设计一蜗杆轴，采用优质碳钢正火处理，验算时发现刚度不足，______可提高其刚度。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8151,6 +8315,7 @@
     "id": "Q-BASIC-0145",
     "type": "single_choice",
     "stem": "蜗杆与蜗轮较为理想的材料组合是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8208,6 +8373,7 @@
     "id": "Q-BASIC-0146",
     "type": "single_choice",
     "stem": "在 V ≤ 0.6m/s 的低速重载链传动中，常出现的失效形式是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8265,6 +8431,7 @@
     "id": "Q-BASIC-0147",
     "type": "single_choice",
     "stem": "增大轴在截面过渡处的圆角半径，其优点是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8322,6 +8489,7 @@
     "id": "Q-BASIC-0148",
     "type": "single_choice",
     "stem": "滚动轴承滚动体表面接触应力属______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8379,6 +8547,7 @@
     "id": "Q-BASIC-0149",
     "type": "single_choice",
     "stem": "含油轴承所采用的材料是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8436,6 +8605,7 @@
     "id": "Q-BASIC-0150",
     "type": "single_choice",
     "stem": "在减速器设计中，如果轴的转速较高，轴向力相对较小，宜优先采用______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8493,6 +8663,7 @@
     "id": "Q-BASIC-0151",
     "type": "single_choice",
     "stem": "影响零件疲劳强度的弯曲疲劳极限综合影响系数Kσ与________等因素有关。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8550,6 +8721,7 @@
     "id": "Q-BASIC-0152",
     "type": "single_choice",
     "stem": "当存在较大冲击和振动载荷时，应优先选用__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8607,6 +8779,7 @@
     "id": "Q-BASIC-0153",
     "type": "single_choice",
     "stem": "齿轮与轴之间的静联接配合要求具有良好同轴性同时又便于装拆的，应选择 ______ 配合。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8660,6 +8833,7 @@
     "id": "Q-BASIC-0154",
     "type": "single_choice",
     "stem": "某齿轮工作时轮齿单侧受载，则该齿轮的齿面接触应力按 ______ 变化。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8717,6 +8891,7 @@
     "id": "Q-BASIC-0155",
     "type": "single_choice",
     "stem": "当温度升高时，润滑油的粘度______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8774,6 +8949,7 @@
     "id": "Q-BASIC-0156",
     "type": "single_choice",
     "stem": "若螺栓联接的被联接件是锻件或铸件时，将安装螺栓处加工凸台或沉孔，其主要目的是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8831,6 +9007,7 @@
     "id": "Q-BASIC-0157",
     "type": "single_choice",
     "stem": "若普通螺栓联接受横向载荷作用，则载荷靠______来承担。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8884,6 +9061,7 @@
     "id": "Q-BASIC-0158",
     "type": "single_choice",
     "stem": "平键B20×80GB/T1096-1979中，20×80是表示______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8941,6 +9119,7 @@
     "id": "Q-BASIC-0159",
     "type": "single_choice",
     "stem": "键的长度通常是根据 ______ 确定的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -8998,6 +9177,7 @@
     "id": "Q-BASIC-0160",
     "type": "single_choice",
     "stem": "在进行强度校核后，如果强度不够时，可采用双键。这时应考虑键的合理布置。两个平键最好布置在______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9051,6 +9231,7 @@
     "id": "Q-BASIC-0161",
     "type": "single_choice",
     "stem": "设计V带传动时，为防止______，应限制小带轮的最小直径。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9108,6 +9289,7 @@
     "id": "Q-BASIC-0162",
     "type": "single_choice",
     "stem": "带传动产生弹性滑动的原因是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9165,6 +9347,7 @@
     "id": "Q-BASIC-0163",
     "type": "single_choice",
     "stem": "有张紧轮的V带传动中、将张紧轮布置在带内侧时，应安装在______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9222,6 +9405,7 @@
     "id": "Q-BASIC-0164",
     "type": "single_choice",
     "stem": "下列描述中、__________不是链传动的优点。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9279,6 +9463,7 @@
     "id": "Q-BASIC-0165",
     "type": "single_choice",
     "stem": "一般链节数和链轮齿数选取应______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9336,6 +9521,7 @@
     "id": "Q-BASIC-0166",
     "type": "single_choice",
     "stem": "目前设计开式齿轮传动时，一般按弯曲疲劳强度设计计算，用适当增大模数的方法以考虑 _______的影响。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9393,6 +9579,7 @@
     "id": "Q-BASIC-0167",
     "type": "single_choice",
     "stem": "材料为20Cr的齿轮要达到硬齿面，适宜的热处理方法是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9450,6 +9637,7 @@
     "id": "Q-BASIC-0168",
     "type": "single_choice",
     "stem": "齿轮传动在以下几种工况中______的齿宽系数 Ψd 可取大些。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9507,6 +9695,7 @@
     "id": "Q-BASIC-0169",
     "type": "single_choice",
     "stem": "在机械传动中，理论上能保证瞬时传动比为常数的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9564,6 +9753,7 @@
     "id": "Q-BASIC-0170",
     "type": "single_choice",
     "stem": "对蜗杆传动进行热平衡计算，其主要目的是防止温升过高导致 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9617,6 +9807,7 @@
     "id": "Q-BASIC-0171",
     "type": "single_choice",
     "stem": "闭式蜗杆传动的主失效形式是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9674,6 +9865,7 @@
     "id": "Q-BASIC-0172",
     "type": "single_choice",
     "stem": "动压滑动轴承能建立油压的条件中，不必要的条件是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9731,6 +9923,7 @@
     "id": "Q-BASIC-0173",
     "type": "single_choice",
     "stem": "不宜用来同时承受径向载荷与轴向载荷。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9788,6 +9981,7 @@
     "id": "Q-BASIC-0174",
     "type": "single_choice",
     "stem": "如果轴的转速较高，轴向力相对较小，宜优先选用 ______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9845,6 +10039,7 @@
     "id": "Q-BASIC-0175",
     "type": "single_choice",
     "stem": "尺寸相同的球轴承比滚子轴承  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9902,6 +10097,7 @@
     "id": "Q-BASIC-0176",
     "type": "single_choice",
     "stem": "滚动轴承轴向预紧措施的主要目的是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -9959,6 +10155,7 @@
     "id": "Q-BASIC-0177",
     "type": "single_choice",
     "stem": "滚动轴承外圈与机座孔配合的正确标注应为  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10016,6 +10213,7 @@
     "id": "Q-BASIC-0178",
     "type": "single_choice",
     "stem": "在确定了联轴器类型后，联轴器的型号应跟据  来选择。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10073,6 +10271,7 @@
     "id": "Q-BASIC-0179",
     "type": "single_choice",
     "stem": "采用  的措施不能有效地改善轴的刚度。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10130,6 +10329,7 @@
     "id": "Q-BASIC-0180",
     "type": "single_choice",
     "stem": "按弯扭合成计算轴的应力时，要引入系数α，这α是考虑  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10187,6 +10387,7 @@
     "id": "Q-BASIC-0181",
     "type": "single_choice",
     "stem": "两相对滑动的接触表面，依靠吸附膜进行润滑的摩擦状态称为  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10244,6 +10445,7 @@
     "id": "Q-BASIC-0182",
     "type": "single_choice",
     "stem": "在螺栓联接中，当有一个被联接件较厚，而不需要经常拆卸时，宜选用的联接类型是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10301,6 +10503,7 @@
     "id": "Q-BASIC-0183",
     "type": "single_choice",
     "stem": "在下述螺栓联接中，  是靠挤压和剪切作用承受横向工作载荷。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10358,6 +10561,7 @@
     "id": "Q-BASIC-0184",
     "type": "single_choice",
     "stem": "用普通平键作轴与轮毂联接时，若轴单向转动，则键的工作面是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10415,6 +10619,7 @@
     "id": "Q-BASIC-0185",
     "type": "single_choice",
     "stem": "楔键联接的主要缺点是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10472,6 +10677,7 @@
     "id": "Q-BASIC-0186",
     "type": "single_choice",
     "stem": "带在工作中产生弹性滑动是由于  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10529,6 +10735,7 @@
     "id": "Q-BASIC-0187",
     "type": "single_choice",
     "stem": "在有张紧轮布置的带传动中，当张紧轮布置在松边内侧时，应尽量靠近______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10586,6 +10793,7 @@
     "id": "Q-BASIC-0188",
     "type": "single_choice",
     "stem": "链传动的中心距一定，合理确定链条长度时，应取链长为______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10639,6 +10847,7 @@
     "id": "Q-BASIC-0189",
     "type": "single_choice",
     "stem": "在标准直齿圆柱齿轮传动的齿根弯曲强度计算中，齿形系数YFa取决于______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10696,6 +10905,7 @@
     "id": "Q-BASIC-0190",
     "type": "single_choice",
     "stem": "轮齿表面的疲劳点蚀破坏，通常发生在______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10753,6 +10963,7 @@
     "id": "Q-BASIC-0191",
     "type": "single_choice",
     "stem": "一般的闭式软齿面齿轮传动中，可能出现的失效形式是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10814,6 +11025,7 @@
     "id": "Q-BASIC-0192",
     "type": "single_choice",
     "stem": "在下列几种型号的轴承中，只能承受径向载荷的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10871,6 +11083,7 @@
     "id": "Q-BASIC-0193",
     "type": "single_choice",
     "stem": "在不完全液体润滑滑动轴承设计计算中，限制PV值的主要目的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10928,6 +11141,7 @@
     "id": "Q-BASIC-0194",
     "type": "single_choice",
     "stem": "在______情况下，滑动轴承润滑油粘度不应选得较高。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -10985,6 +11199,7 @@
     "id": "Q-BASIC-0195",
     "type": "single_choice",
     "stem": "对于转速很低或不经常转动的滚动轴承，为防止______应进行静强度计算。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11042,6 +11257,7 @@
     "id": "Q-BASIC-0196",
     "type": "single_choice",
     "stem": "在减速器设计中，如果轴的转速较高，轴向力相对较小，宜优先选用______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11099,6 +11315,7 @@
     "id": "Q-BASIC-0197",
     "type": "single_choice",
     "stem": "轴系轴向预紧措施的主要目的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11156,6 +11373,7 @@
     "id": "Q-BASIC-0198",
     "type": "single_choice",
     "stem": "增大轴在截面过渡处的圆角半径，其优点是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11213,6 +11431,7 @@
     "id": "Q-BASIC-0199",
     "type": "single_choice",
     "stem": "下列联轴器中，______具有补偿两轴综合位移（轴向、径向、角位移）的能力。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11270,6 +11489,7 @@
     "id": "Q-BASIC-0200",
     "type": "single_choice",
     "stem": "是运动单元体。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11327,6 +11547,7 @@
     "id": "Q-BASIC-0201",
     "type": "single_choice",
     "stem": "曲柄摇杆机构和凸轮机构分别属于_______机构和_______机构。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11384,6 +11605,7 @@
     "id": "Q-BASIC-0202",
     "type": "single_choice",
     "stem": "刚性转子的动平衡，需要满足______平衡。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11441,6 +11663,7 @@
     "id": "Q-BASIC-0203",
     "type": "single_choice",
     "stem": "下列零件中，属于通用零件的有________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11498,6 +11721,7 @@
     "id": "Q-BASIC-0204",
     "type": "single_choice",
     "stem": "在联接螺栓的下述参数中，______与螺栓抗拉强度关系最大。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11555,6 +11779,7 @@
     "id": "Q-BASIC-0205",
     "type": "single_choice",
     "stem": "凸轮机构中，从动件采用_______运动规律时有柔性冲击。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11612,6 +11837,7 @@
     "id": "Q-BASIC-0206",
     "type": "single_choice",
     "stem": "平键截面尺寸 bxh 的选取是根据 ______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11669,6 +11895,7 @@
     "id": "Q-BASIC-0207",
     "type": "single_choice",
     "stem": "为提高齿轮的接触强度，可采用 ______ 的方法。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11726,6 +11953,7 @@
     "id": "Q-BASIC-0208",
     "type": "single_choice",
     "stem": "下列平面连杆机构，其中 ______ 有急回特征。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11783,6 +12011,7 @@
     "id": "Q-BASIC-0209",
     "type": "single_choice",
     "stem": "在V带传动中，使带产生最大弯曲应力的一段是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11840,6 +12069,7 @@
     "id": "Q-BASIC-0210",
     "type": "single_choice",
     "stem": "在下列普通V带的型号中，______截面尺寸最大。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11897,6 +12127,7 @@
     "id": "Q-BASIC-0211",
     "type": "single_choice",
     "stem": "一对外啮合标准直齿圆柱齿轮机构，若实际中心距不等于标准中心距，则下列说法中，__________是正确的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -11954,6 +12185,7 @@
     "id": "Q-BASIC-0212",
     "type": "single_choice",
     "stem": "与带传动比较，链传动的主要特点之一是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12011,6 +12243,7 @@
     "id": "Q-BASIC-0213",
     "type": "single_choice",
     "stem": "传递动力时，蜗杆与蜗轮较为合理的材料组合是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12068,6 +12301,7 @@
     "id": "Q-BASIC-0214",
     "type": "single_choice",
     "stem": "单级圆柱齿轮减速器的两根轴、________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12125,6 +12359,7 @@
     "id": "Q-BASIC-0215",
     "type": "single_choice",
     "stem": "当轴向力较大时，不适合用 ______ 来固定零件。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12182,6 +12417,7 @@
     "id": "Q-BASIC-0216",
     "type": "single_choice",
     "stem": "6312轴承的类型及内径为__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12239,6 +12475,7 @@
     "id": "Q-BASIC-0217",
     "type": "single_choice",
     "stem": "曲柄摇杆机构中以______为主动件时，会出现死点。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12296,6 +12533,7 @@
     "id": "Q-BASIC-0218",
     "type": "single_choice",
     "stem": "单运动副机械自锁的原因是驱动力 ______ 摩擦圆。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12349,6 +12587,7 @@
     "id": "Q-BASIC-0219",
     "type": "single_choice",
     "stem": "为保证四杆机构良好的机械性能，______不应小于最小许用值。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12402,6 +12641,7 @@
     "id": "Q-BASIC-0220",
     "type": "single_choice",
     "stem": "设计凸轮廓线时，若减小凸轮的基圆半径，则凸轮压力角将__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12455,6 +12695,7 @@
     "id": "Q-BASIC-0221",
     "type": "multiple_choice",
     "stem": "斜齿轮的标准参数在______；圆锥齿轮的标准参数在______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12512,6 +12753,7 @@
     "id": "Q-BASIC-0222",
     "type": "single_choice",
     "stem": "在蜗杆传动中，用______来计算传动比是错误的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12565,6 +12807,7 @@
     "id": "Q-BASIC-0223",
     "type": "single_choice",
     "stem": "在其他条件相同时，斜齿圆柱齿轮传动比直齿圆柱齿轮传动重合度 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12618,6 +12861,7 @@
     "id": "Q-BASIC-0224",
     "type": "single_choice",
     "stem": "利用飞轮进行调速的原因是它能 ______ 能量。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12671,6 +12915,7 @@
     "id": "Q-BASIC-0225",
     "type": "single_choice",
     "stem": "采用螺纹联接时，若被联接件总厚度较大，而且材料较软，在需要经常装卸的情况下，宜采用__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12724,6 +12969,7 @@
     "id": "Q-BASIC-0226",
     "type": "single_choice",
     "stem": "按初估轴直径公式计算出的直径，通常作为阶梯轴的 ______ 的尺寸。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12781,6 +13027,7 @@
     "id": "Q-BASIC-0227",
     "type": "single_choice",
     "stem": "如果采用合金钢材料和热处理的办法来提高轴的 ______，实际上并无明显效果。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12838,6 +13085,7 @@
     "id": "Q-BASIC-0228",
     "type": "single_choice",
     "stem": "设计时，键的长度通常是根据 ______ 从标准中选取。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12895,6 +13143,7 @@
     "id": "Q-BASIC-0229",
     "type": "single_choice",
     "stem": "设计链传动时，链节数最好取 ______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -12952,6 +13201,7 @@
     "id": "Q-BASIC-0230",
     "type": "single_choice",
     "stem": "蜗杆传动正确啮合条件中，蜗杆导程角与蜗轮分度圆柱螺旋角关系为 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13005,6 +13255,7 @@
     "id": "Q-BASIC-0231",
     "type": "single_choice",
     "stem": "只承受弯矩，而不传递转矩的轴称为__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13058,6 +13309,7 @@
     "id": "Q-BASIC-0232",
     "type": "single_choice",
     "stem": "滚动轴承 62312 中轴承的内径为 ______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13111,6 +13363,7 @@
     "id": "Q-BASIC-0233",
     "type": "single_choice",
     "stem": "在齿轮减速器中，一般将小齿轮的宽度取得比大齿轮的宽度__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13168,6 +13421,7 @@
     "id": "Q-BASIC-0234",
     "type": "single_choice",
     "stem": "在平面机构中，引入一个______，将带进了1个约束。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13221,6 +13475,7 @@
     "id": "Q-BASIC-0235",
     "type": "single_choice",
     "stem": "四杆机构处于死点时，其传动角 γ 为 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13274,6 +13529,7 @@
     "id": "Q-BASIC-0236",
     "type": "single_choice",
     "stem": "若要盘形凸轮机构的从动件在某段时间内停止不动，对应的凸轮轮曲线是__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13327,6 +13583,7 @@
     "id": "Q-BASIC-0237",
     "type": "single_choice",
     "stem": "计算紧螺栓联接的拉伸强度时，考虑到______的影响，需将拉伸载荷增加30%计算。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13380,6 +13637,7 @@
     "id": "Q-BASIC-0238",
     "type": "single_choice",
     "stem": "设计V带传动时，为防止________，应限制小带轮的最小直径。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13433,6 +13691,7 @@
     "id": "Q-BASIC-0239",
     "type": "single_choice",
     "stem": "一传动装置由带、链和齿轮传动组成，则三种传动方式从高速到低速应按______次序排列。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13490,6 +13749,7 @@
     "id": "Q-BASIC-0240",
     "type": "single_choice",
     "stem": "传动中尽量避免采用过渡链节的主要原因是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13543,6 +13803,7 @@
     "id": "Q-BASIC-0241",
     "type": "single_choice",
     "stem": "开式齿轮传动的主要失效形式为__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13596,6 +13857,7 @@
     "id": "Q-BASIC-0242",
     "type": "single_choice",
     "stem": "下列中最适宜作为键的材料是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13649,6 +13911,7 @@
     "id": "Q-BASIC-0243",
     "type": "single_choice",
     "stem": "对于工作温度变化较大的长轴，轴承组应采用 ______ 的轴向固定方式。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13702,6 +13965,7 @@
     "id": "Q-BASIC-0244",
     "type": "single_choice",
     "stem": "机械中不可拆卸的制造单元体称为 ______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13755,6 +14019,7 @@
     "id": "Q-BASIC-0245",
     "type": "single_choice",
     "stem": "机构运动简图与______无关。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13812,6 +14077,7 @@
     "id": "Q-BASIC-0246",
     "type": "single_choice",
     "stem": "从动件对于较复杂的凸轮轮廓曲线，也能准确地获得所需要的运动规律。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13865,6 +14131,7 @@
     "id": "Q-BASIC-0247",
     "type": "single_choice",
     "stem": "若要盘形凸轮机构的从动件在某段时间内停止不动，对应的凸轮轮廓曲线是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13922,6 +14189,7 @@
     "id": "Q-BASIC-0248",
     "type": "single_choice",
     "stem": "同一螺栓组的螺栓即使受力不同，一般应采用相同的材料和尺寸，其原因是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -13975,6 +14243,7 @@
     "id": "Q-BASIC-0249",
     "type": "single_choice",
     "stem": "螺钉联接适于在联接中使用。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14032,6 +14301,7 @@
     "id": "Q-BASIC-0250",
     "type": "single_choice",
     "stem": "带传动是依靠______来传递动力的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14089,6 +14359,7 @@
     "id": "Q-BASIC-0251",
     "type": "single_choice",
     "stem": "链传动中尽量避免采用过渡链节的主要原因是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14142,6 +14413,7 @@
     "id": "Q-BASIC-0252",
     "type": "single_choice",
     "stem": "为了提高齿轮齿根弯曲强度应  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14199,6 +14471,7 @@
     "id": "Q-BASIC-0253",
     "type": "single_choice",
     "stem": "是构成机械的最小单元，也是机械制造时的最小单元。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14256,6 +14529,7 @@
     "id": "Q-BASIC-0254",
     "type": "single_choice",
     "stem": "曲柄摇杆机构的死点发生在  位置。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14313,6 +14587,7 @@
     "id": "Q-BASIC-0255",
     "type": "single_choice",
     "stem": "一对渐开线直齿圆柱齿轮正确啮合的条件是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14370,6 +14645,7 @@
     "id": "Q-BASIC-0256",
     "type": "single_choice",
     "stem": "渐开线齿轮实现连续传动时，其重合度  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14427,6 +14703,7 @@
     "id": "Q-BASIC-0257",
     "type": "single_choice",
     "stem": "的周转轮系，称为行星轮系。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14484,6 +14761,7 @@
     "id": "Q-BASIC-0258",
     "type": "single_choice",
     "stem": "一般飞轮应布置在转速  的轴上。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14537,6 +14815,7 @@
     "id": "Q-BASIC-0259",
     "type": "single_choice",
     "stem": "零件在  长期作用下将引起疲劳破坏。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14594,6 +14873,7 @@
     "id": "Q-BASIC-0260",
     "type": "single_choice",
     "stem": "普通螺纹的公称直径是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14647,6 +14927,7 @@
     "id": "Q-BASIC-0261",
     "type": "single_choice",
     "stem": "带传动是借助带和带轮间的  来传递动力和运动的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14700,6 +14981,7 @@
     "id": "Q-BASIC-0262",
     "type": "single_choice",
     "stem": "为了使带与轮槽更好的接触，轮槽楔角应  V带截面的楔角。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14753,6 +15035,7 @@
     "id": "Q-BASIC-0263",
     "type": "single_choice",
     "stem": "减速器的传动比 i=  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14806,6 +15089,7 @@
     "id": "Q-BASIC-0264",
     "type": "single_choice",
     "stem": "滚动轴承内圈与轴的配合以及外圈与座孔的配合应  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14863,6 +15147,7 @@
     "id": "Q-BASIC-0265",
     "type": "single_choice",
     "stem": "按弯扭组合计算轴的强度时，公式中的系数α是为了考虑扭矩T与弯矩M所产生的应力的______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14920,6 +15205,7 @@
     "id": "Q-BASIC-0266",
     "type": "single_choice",
     "stem": "对于高载荷、重要的轴，应选用______材料。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -14977,6 +15263,7 @@
     "id": "Q-BASIC-0267",
     "type": "single_choice",
     "stem": "凸缘联轴器是一种______联轴器。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15034,6 +15321,7 @@
     "id": "Q-BASIC-0268",
     "type": "single_choice",
     "stem": "两构件组成低副，则其接触形式为______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15091,6 +15379,7 @@
     "id": "Q-BASIC-0269",
     "type": "single_choice",
     "stem": "铰链四杆机构中，若最短杆与最长杆长度之和小于其余两杆长度之和，则为了获得曲柄摇杆机构，其机架应取______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15148,6 +15437,7 @@
     "id": "Q-BASIC-0270",
     "type": "single_choice",
     "stem": "在凸轮机构中，从动件选用等速运动规律时，其从动件的运动______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15205,6 +15495,7 @@
     "id": "Q-BASIC-0271",
     "type": "single_choice",
     "stem": "机械速度不均匀系数δ定义为______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15262,6 +15553,7 @@
     "id": "Q-BASIC-0272",
     "type": "single_choice",
     "stem": "带传动中，v1为主动轮圆周速度，v2为从动轮圆周速度，v为带速，这些速度之间存在的关系是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15319,6 +15611,7 @@
     "id": "Q-BASIC-0273",
     "type": "single_choice",
     "stem": "链传动中，限制小链轮最少齿数的主要目的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15376,6 +15669,7 @@
     "id": "Q-BASIC-0274",
     "type": "single_choice",
     "stem": "斜齿圆柱齿轮的______均为标准值。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15433,6 +15727,7 @@
     "id": "Q-BASIC-0275",
     "type": "single_choice",
     "stem": "齿轮传动的传动比等于______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15490,6 +15785,7 @@
     "id": "Q-BASIC-0276",
     "type": "single_choice",
     "stem": "当两个被联接件之一太厚不宜制成通孔，且联接不需要经常拆装时，宜采用______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15547,6 +15843,7 @@
     "id": "Q-BASIC-0277",
     "type": "single_choice",
     "stem": "下列材料中，不适合作为滑动轴承轴瓦或轴承衬的材料是________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15604,6 +15901,7 @@
     "id": "Q-BASIC-0278",
     "type": "single_choice",
     "stem": "能将回转运动变换为往复直线运动的机构是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15661,6 +15959,7 @@
     "id": "Q-BASIC-0279",
     "type": "single_choice",
     "stem": "曲柄滑块机构中，当 ______ 为原动件时可能存在死点位置。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15714,6 +16013,7 @@
     "id": "Q-BASIC-0280",
     "type": "single_choice",
     "stem": "机械系统装上飞轮后，完全消除系统的周期性速度波动。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15767,6 +16067,7 @@
     "id": "Q-BASIC-0281",
     "type": "single_choice",
     "stem": "在热处理方法中，将钢加热到一定温度，保温一段时间后在炉中缓慢冷却，称为________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15824,6 +16125,7 @@
     "id": "Q-BASIC-0282",
     "type": "single_choice",
     "stem": "被联接件是锻件或铸件时，应将安装螺栓处加工成小凸台或鱼眼坑，其目的是 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15881,6 +16183,7 @@
     "id": "Q-BASIC-0283",
     "type": "single_choice",
     "stem": "螺纹联接螺纹牙间载荷分配不均是由于__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15934,6 +16237,7 @@
     "id": "Q-BASIC-0284",
     "type": "single_choice",
     "stem": "键的长度主要是根据 ______ 来选择。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -15991,6 +16295,7 @@
     "id": "Q-BASIC-0285",
     "type": "single_choice",
     "stem": "在V带传动设计中，限制带轮的最小直径，是为了防止带的______过大，而导致带的寿命降低。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16048,6 +16353,7 @@
     "id": "Q-BASIC-0286",
     "type": "single_choice",
     "stem": "一般参数的闭式硬齿面齿轮传动最经常出现的失效形式是 _______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16105,6 +16411,7 @@
     "id": "Q-BASIC-0287",
     "type": "single_choice",
     "stem": "对闭式蜗杆传动进行热平衡计算，其主要目的是为了__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16158,6 +16465,7 @@
     "id": "Q-BASIC-0288",
     "type": "single_choice",
     "stem": "两构件直接接触而组成的可动连接称为__________。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16215,6 +16523,7 @@
     "id": "Q-BASIC-0289",
     "type": "single_choice",
     "stem": "与其他机构相比，凸轮机构最大的优点是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16272,6 +16581,7 @@
     "id": "Q-BASIC-0290",
     "type": "single_choice",
     "stem": "斜齿圆柱齿轮的标准模数和标准压力角在  上。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16329,6 +16639,7 @@
     "id": "Q-BASIC-0291",
     "type": "single_choice",
     "stem": "螺纹参数中，螺纹轴向截面内牙型上的沟槽和凸起宽度相等(s=e)处的假想圆柱的直径称为  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16386,6 +16697,7 @@
     "id": "Q-BASIC-0292",
     "type": "single_choice",
     "stem": "链传动中，链节数常采用偶数，这是为了使链传动  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16443,6 +16755,7 @@
     "id": "Q-BASIC-0293",
     "type": "single_choice",
     "stem": "工作时既承受弯矩又承受转矩的轴称为  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16500,6 +16813,7 @@
     "id": "Q-BASIC-0294",
     "type": "single_choice",
     "stem": "在下列四种型号的滚动轴承中，只能承受径向载荷的是  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16557,6 +16871,7 @@
     "id": "Q-BASIC-0295",
     "type": "single_choice",
     "stem": "在机械中阻力与其作用点速度方向  。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16614,6 +16929,7 @@
     "id": "Q-BASIC-0296",
     "type": "single_choice",
     "stem": "已知原动件的运动规律和机构的运动尺寸，机构中其它构件上某些点的(  )不能确定。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16675,6 +16991,7 @@
     "id": "Q-BASIC-0297",
     "type": "single_choice",
     "stem": "一机械系统由三个部分并联组成，各部分的输入功率相同，效率分别为η1、η2、η3，则总效率η= (  ) 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16732,6 +17049,7 @@
     "id": "Q-BASIC-0298",
     "type": "single_choice",
     "stem": "下列平面连杆机构，其中 (  )有急回特征。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16789,6 +17107,7 @@
     "id": "Q-BASIC-0299",
     "type": "single_choice",
     "stem": "轴承组合装置时，对轴承跨距很长、温度变化很大的轴，考虑轴受热后有很大的伸长量，应考虑 (  )。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16846,6 +17165,7 @@
     "id": "Q-BASIC-0300",
     "type": "single_choice",
     "stem": "(  )不是滚动轴承预紧的目的。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16903,6 +17223,7 @@
     "id": "Q-BASIC-0301",
     "type": "single_choice",
     "stem": "有一气缸盖上的普通螺栓连接，若气缸内气体压力在0-2MPa之间循环变化，则螺栓中的应力变化规律为 (  ) 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -16960,6 +17281,7 @@
     "id": "Q-BASIC-0302",
     "type": "single_choice",
     "stem": "齿轮传动进行齿面接触疲劳强度计算，主要是防止出现(  )这种失效形式。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17017,6 +17339,7 @@
     "id": "Q-BASIC-0303",
     "type": "single_choice",
     "stem": "三角形螺纹常用于连接，这是因为三角形螺纹的 (  ) 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17074,6 +17397,7 @@
     "id": "Q-BASIC-0304",
     "type": "single_choice",
     "stem": "下列现象中，(  )不属于带传动的失效形式。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17131,6 +17455,7 @@
     "id": "Q-BASIC-0305",
     "type": "single_choice",
     "stem": "下列传动中，(  )必须进行热平衡计算。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17188,6 +17513,7 @@
     "id": "Q-BASIC-0306",
     "type": "single_choice",
     "stem": "机构的英文是 (  ) 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17245,6 +17571,7 @@
     "id": "Q-BASIC-0307",
     "type": "single_choice",
     "stem": "不是行星架的别名的是 (  ) 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17298,6 +17625,7 @@
     "id": "Q-BASIC-0308",
     "type": "single_choice",
     "stem": "下列传动比最大的是 (  ) 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17355,6 +17683,7 @@
     "id": "Q-BASIC-0309",
     "type": "single_choice",
     "stem": "材料的疲劳特性可用 (  ) 来描述 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17408,6 +17737,7 @@
     "id": "Q-BASIC-0310",
     "type": "single_choice",
     "stem": "鄂式破碎机属于 (  ) 。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17461,6 +17791,7 @@
     "id": "Q-BASIC-0311",
     "type": "single_choice",
     "stem": "机械平衡研究的内容是()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17518,6 +17849,7 @@
     "id": "Q-BASIC-0312",
     "type": "single_choice",
     "stem": "渐开线齿轮的基本参数有()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17575,6 +17907,7 @@
     "id": "Q-BASIC-0313",
     "type": "single_choice",
     "stem": "以下不存在虚约束的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17632,6 +17965,7 @@
     "id": "Q-BASIC-0314",
     "type": "single_choice",
     "stem": "在曲柄摇杆机构中，当摇杆为主动件，且()处于共线位置时，机构处于死点位置",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17689,6 +18023,7 @@
     "id": "Q-BASIC-0315",
     "type": "single_choice",
     "stem": "以下哪个不是斜齿轮较直齿轮优点()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17746,6 +18081,7 @@
     "id": "Q-BASIC-0316",
     "type": "single_choice",
     "stem": "以下常见运动副中为高副的是()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17803,6 +18139,7 @@
     "id": "Q-BASIC-0317",
     "type": "single_choice",
     "stem": "为使得飞轮获得良好的速度波动调节效果，应该将飞轮安装在()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17860,6 +18197,7 @@
     "id": "Q-BASIC-0318",
     "type": "single_choice",
     "stem": "在曲柄摇杆机构中，当摇杆为主动件时，会存在死点位置，死点位于()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17917,6 +18255,7 @@
     "id": "Q-BASIC-0319",
     "type": "single_choice",
     "stem": "对心曲柄滑块以曲柄为原动件，其最大传动角为()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -17974,6 +18313,7 @@
     "id": "Q-BASIC-0320",
     "type": "single_choice",
     "stem": "一对渐开线直齿圆柱齿轮正确啮合条件为()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18031,6 +18371,7 @@
     "id": "Q-BASIC-0321",
     "type": "single_choice",
     "stem": "渐开线直齿圆柱齿轮基圆越大，则()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18088,6 +18429,7 @@
     "id": "Q-BASIC-0322",
     "type": "single_choice",
     "stem": "增加斜齿轮传动螺旋角会()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18145,6 +18487,7 @@
     "id": "Q-BASIC-0323",
     "type": "single_choice",
     "stem": "轮系下列功能中，SO，只能由差动轮系实现。YAN",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18202,6 +18545,7 @@
     "id": "Q-BASIC-0324",
     "type": "single_choice",
     "stem": "与连杆机构相比，凸轮机构最大缺点()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18259,6 +18603,7 @@
     "id": "Q-BASIC-0325",
     "type": "single_choice",
     "stem": "闲动轴承内围与轴的配合以及外廓与摩扎的配合应()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18316,6 +18661,7 @@
     "id": "Q-BASIC-0326",
     "type": "single_choice",
     "stem": "润滑剂的忧劣指标，以下不是的是()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18373,6 +18719,7 @@
     "id": "Q-BASIC-0327",
     "type": "single_choice",
     "stem": "雄纹的牙型角为a，牙侧角为β，螺纹升角为λ，螺纹当量摩擦角ρv，则螺纹副自锁条件为(",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18430,6 +18777,7 @@
     "id": "Q-BASIC-0328",
     "type": "single_choice",
     "stem": "为提高V带传动能力，下列不可取的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18487,6 +18835,7 @@
     "id": "Q-BASIC-0329",
     "type": "single_choice",
     "stem": "链传动为使得传动速度更均匀，链轮的齿数和链节距应取值______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18544,6 +18893,7 @@
     "id": "Q-BASIC-0330",
     "type": "single_choice",
     "stem": "下列对齿形系数无影响的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18601,6 +18951,7 @@
     "id": "Q-BASIC-0331",
     "type": "single_choice",
     "stem": "减速器中低速轴最小直径一般比高速轴最小直径()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18658,6 +19009,7 @@
     "id": "Q-BASIC-0332",
     "type": "single_choice",
     "stem": "机构为曲柄摇杆机构，满足杆长条件，下列那种满足这种条件()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18715,6 +19067,7 @@
     "id": "Q-BASIC-0333",
     "type": "single_choice",
     "stem": "当键连接用于齿轮和轮毂连接时，齿轮发生单向转动，那么键连接的工作面是()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18772,6 +19125,7 @@
     "id": "Q-BASIC-0335",
     "type": "single_choice",
     "stem": "链传动中，限制链轮最小齿数的原因是为了防止______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18829,6 +19183,7 @@
     "id": "Q-BASIC-0336",
     "type": "single_choice",
     "stem": "下列凸轮运动规律中，产生刚性冲击的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18886,6 +19241,7 @@
     "id": "Q-BASIC-0337",
     "type": "single_choice",
     "stem": "机械系统山三个部分并联组成，各部分的输入功率相同，效率分别为η1、η2、η3，则总效率=()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -18943,6 +19299,7 @@
     "id": "Q-BASIC-0338",
     "type": "single_choice",
     "stem": "当一对渐开线标准齿轮能够正确啮合，其原因是因为()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19000,6 +19357,7 @@
     "id": "Q-BASIC-0339",
     "type": "single_choice",
     "stem": "在V带设计中，限制带轮的最小直径是为了防止______导致降低带的寿命。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19057,6 +19415,7 @@
     "id": "Q-BASIC-0340",
     "type": "single_choice",
     "stem": "螺纹的公称直径是什么()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19110,6 +19469,7 @@
     "id": "Q-BASIC-0341",
     "type": "single_choice",
     "stem": "下列平面连杆机构其中具有急回特性的是()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19167,6 +19527,7 @@
     "id": "Q-BASIC-0342",
     "type": "multiple_choice",
     "stem": "圆柱齿轮传动当齿轮直径不变，模数降低，齿数增加可以()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19224,6 +19585,7 @@
     "id": "Q-BASIC-0343",
     "type": "single_choice",
     "stem": "键的长度根据()从标准中选择",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19281,6 +19643,7 @@
     "id": "Q-BASIC-0344",
     "type": "single_choice",
     "stem": "在不完全液体润滑滑动轴承设计计算中限制PV值主要目的()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19338,6 +19701,7 @@
     "id": "Q-BASIC-0345",
     "type": "single_choice",
     "stem": "一对相啮合的减速齿轮，两轮的齿面硬度为HBS1>HBS2在传递动力时()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19395,6 +19759,7 @@
     "id": "Q-BASIC-0346",
     "type": "single_choice",
     "stem": "提高蜗杆传动效率主要措施()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19452,6 +19817,7 @@
     "id": "Q-BASIC-0347",
     "type": "single_choice",
     "stem": "什么力可以形成对称循环应力______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19505,6 +19871,7 @@
     "id": "Q-BASIC-0348",
     "type": "single_choice",
     "stem": "为了提高齿轮接触强度有什么方法()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19562,6 +19929,7 @@
     "id": "Q-BASIC-0349",
     "type": "single_choice",
     "stem": "45号钢零件刚度不够且出现点蚀，以下哪种方法可有效改善这一情况?()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19619,6 +19987,7 @@
     "id": "Q-BASIC-0350",
     "type": "single_choice",
     "stem": "飞轮从高速轴放到低速轴，高速轴和低速轴转速传动比为1/4，需要的转动惯量是原来的()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19676,6 +20045,7 @@
     "id": "Q-BASIC-0351",
     "type": "single_choice",
     "stem": "蜗杆传动为什么要进行热平衡计算？防止温升过高而导致______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19729,6 +20099,7 @@
     "id": "Q-BASIC-0352",
     "type": "single_choice",
     "stem": "在带传动中，带产生最大弯曲应力在______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19786,6 +20157,7 @@
     "id": "Q-BASIC-0353",
     "type": "single_choice",
     "stem": "下列机构没有急回特性的是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19843,6 +20215,7 @@
     "id": "Q-BASIC-0354",
     "type": "single_choice",
     "stem": "对于普通平键联接，键的截面尺寸b×h通常按______从标准中选取。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19900,6 +20273,7 @@
     "id": "Q-BASIC-0355",
     "type": "single_choice",
     "stem": "蜗杆传动中，蜗杆头数z1减少会导致______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -19953,6 +20327,7 @@
     "id": "Q-BASIC-0356",
     "type": "single_choice",
     "stem": "有一减速器传动装置由带传动、链传动、齿轮传动组成，其安排顺序以方案______为好。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -20010,6 +20385,7 @@
     "id": "Q-BASIC-0357",
     "type": "single_choice",
     "stem": "为了提高齿轮接触强度，可采取的方法是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -20067,6 +20443,7 @@
     "id": "Q-BASIC-0358",
     "type": "single_choice",
     "stem": "决定渐开线齿廓形状的基本参数是______。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -20124,6 +20501,7 @@
     "id": "Q-BASIC-0359",
     "type": "single_choice",
     "stem": "将蜗杆分度圆直径标准化的目的是()",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -20177,6 +20555,7 @@
     "id": "Q-BASIC-0360",
     "type": "single_choice",
     "stem": "设计链传动时，限制小链轮齿数不小于9齿是为了()。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -20234,6 +20613,7 @@
     "id": "Q-BASIC-0361",
     "type": "single_choice",
     "stem": "在润滑良好的工作条件下，提高蜗杆传动效率最有效的措施是。",
+    "figure": null,
     "options": [
       {
         "id": "A",
@@ -20291,6 +20671,7 @@
     "id": "Q-TF-0001",
     "type": "true_false",
     "stem": "同一运动链，取不同构件为机架，形成不同机构，但机构的运动性质不发生改变。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20331,6 +20712,7 @@
     "id": "Q-TF-0003",
     "type": "true_false",
     "stem": "一对相啮合的标准直齿圆柱齿轮，其基圆齿距的大小相等。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20371,6 +20753,7 @@
     "id": "Q-TF-0004",
     "type": "true_false",
     "stem": "极位夹角是指曲柄摇杆机构中，摇杆处于两极限位置时，曲柄两位置所夹的锐角。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20411,6 +20794,7 @@
     "id": "Q-TF-0005",
     "type": "true_false",
     "stem": "凸轮机构能实现从动件的等速运动，也能实现间歇运动。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20451,6 +20835,7 @@
     "id": "Q-TF-0006",
     "type": "true_false",
     "stem": "行星架不能作为输出构件，只能作为中间构件起传递运动的作用。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20491,6 +20876,7 @@
     "id": "Q-TF-0007",
     "type": "true_false",
     "stem": "已知带传动的初拉力为 1125 N，有效拉力为 750 N，则紧边拉力为 1500 N。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20531,6 +20917,7 @@
     "id": "Q-TF-0009",
     "type": "true_false",
     "stem": "离合器能使两轴在机器工作中随时分离和接合。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20571,6 +20958,7 @@
     "id": "Q-TF-0011",
     "type": "true_false",
     "stem": "渐开线齿轮传动的传动比等于主动轮齿数与从动轮齿数之比。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20611,6 +20999,7 @@
     "id": "Q-TF-0012",
     "type": "true_false",
     "stem": "在标准直齿圆柱齿轮上，相邻两齿同侧渐开线间的距离，称为该圆上的齿距。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20651,6 +21040,7 @@
     "id": "Q-TF-0013",
     "type": "true_false",
     "stem": "同一模数和压力角、但齿数不同的两个齿轮，可以使用一把齿轮刀具加工出来。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20691,6 +21081,7 @@
     "id": "Q-TF-0014",
     "type": "true_false",
     "stem": "闭式减速器中，一般低速轴的直径比高速轴的直径大。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20731,6 +21122,7 @@
     "id": "Q-TF-0016",
     "type": "true_false",
     "stem": "灰铸铁抗压而不抗拉，所以不能用来制造梁体之类的承压构件。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20771,6 +21163,7 @@
     "id": "Q-TF-0017",
     "type": "true_false",
     "stem": "平面四杆机构中各构件一定都是二力杆件。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20811,6 +21204,7 @@
     "id": "Q-TF-0018",
     "type": "true_false",
     "stem": "在集中力偶作用处，梁两侧截面上的弯矩都相等。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20851,6 +21245,7 @@
     "id": "Q-TF-0019",
     "type": "true_false",
     "stem": "承受弯矩和扭矩共同作用的转轴，应按第三或第四强度理论进行强度校核。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20891,6 +21286,7 @@
     "id": "Q-TF-0020",
     "type": "true_false",
     "stem": "机构运动简图能反映机构的运动特性，各构件的基本尺寸在同一平面内确定。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -20931,6 +21327,7 @@
     "id": "Q-TF-0021",
     "type": "true_false",
     "stem": "为了降低温升，同时又减轻重量、节省材料，应将蜗杆制成空心的。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -20971,6 +21368,7 @@
     "id": "Q-TF-0022",
     "type": "true_false",
     "stem": "轴和齿轮都是通用零件。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21011,6 +21409,7 @@
     "id": "Q-TF-0023",
     "type": "true_false",
     "stem": "齿轮啮合属于高副。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21051,6 +21450,7 @@
     "id": "Q-TF-0024",
     "type": "true_false",
     "stem": "虚约束没有独立的约束作用，在实际机器中可有可无。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21091,6 +21491,7 @@
     "id": "Q-TF-0025",
     "type": "true_false",
     "stem": "凸轮机构工作时，从动件的运动规律与凸轮的转向无关。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21131,6 +21532,7 @@
     "id": "Q-TF-0026",
     "type": "true_false",
     "stem": "V带在轮槽中的正确位置，应使V带的底面与带轮槽底面接触。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21171,6 +21573,7 @@
     "id": "Q-TF-0027",
     "type": "true_false",
     "stem": "链节距越大，传递功率的能力越强，所以链传动的节距越大越好。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21211,6 +21614,7 @@
     "id": "Q-TF-0028",
     "type": "true_false",
     "stem": "轮齿的点蚀发生在齿顶或齿根处。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21251,6 +21655,7 @@
     "id": "Q-TF-0029",
     "type": "true_false",
     "stem": "蜗杆传动的传动比等于蜗轮分度圆直径与蜗杆分度圆直径之比。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21291,6 +21696,7 @@
     "id": "Q-TF-0030",
     "type": "true_false",
     "stem": "轴结构设计的基本要求之一是轴应具有足够的强度。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21331,6 +21737,7 @@
     "id": "Q-TF-0031",
     "type": "true_false",
     "stem": "滚动轴承是标准件。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21371,6 +21778,7 @@
     "id": "Q-TF-0032",
     "type": "true_false",
     "stem": "摩擦是机器运转过程中不可避免的物理现象。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21411,6 +21819,7 @@
     "id": "Q-TF-0033",
     "type": "true_false",
     "stem": "在实际生产中，机构的死点位置对工作都是不利的。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21451,6 +21860,7 @@
     "id": "Q-TF-0034",
     "type": "true_false",
     "stem": "凸轮机构的压力角越大，机构的传力性能就越差。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21491,6 +21901,7 @@
     "id": "Q-TF-0035",
     "type": "true_false",
     "stem": "受横向载荷的普通螺栓联接，螺栓受横向力作用。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21531,6 +21942,7 @@
     "id": "Q-TF-0036",
     "type": "true_false",
     "stem": "配对的大小带轮的轮槽角必须相等。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21571,6 +21983,7 @@
     "id": "Q-TF-0037",
     "type": "true_false",
     "stem": "链传动属于啮合传动，所以它应用在瞬时传动比恒定的场合。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21611,6 +22024,7 @@
     "id": "Q-TF-0038",
     "type": "true_false",
     "stem": "渐开线齿廓上各点的压力角不等。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21651,6 +22065,7 @@
     "id": "Q-TF-0039",
     "type": "true_false",
     "stem": "蜗杆传动具有自锁性，所以要求蜗轮是从动件。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21691,6 +22106,7 @@
     "id": "Q-TF-0040",
     "type": "true_false",
     "stem": "定轴轮系可以把旋转运动转变成直线运动。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21731,6 +22147,7 @@
     "id": "Q-TF-0041",
     "type": "true_false",
     "stem": "转轴仅用以传递运动，只受扭矩作用而不受弯曲作用。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21771,6 +22188,7 @@
     "id": "Q-TF-0042",
     "type": "true_false",
     "stem": "节圆就是分度圆。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21811,6 +22229,7 @@
     "id": "Q-TF-0043",
     "type": "true_false",
     "stem": "螺纹的螺旋升角愈小，螺纹的自锁性能愈好。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21851,6 +22270,7 @@
     "id": "Q-TF-0044",
     "type": "true_false",
     "stem": "带传动中，带在大小轮上的应力不等，带在小轮上的弯曲应力较大，而在大轮上的离心应力较大。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21891,6 +22311,7 @@
     "id": "Q-TF-0045",
     "type": "true_false",
     "stem": "V带的公称长度是基准长度。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -21931,6 +22352,7 @@
     "id": "Q-TF-0046",
     "type": "true_false",
     "stem": "V带的寿命只取决于传递功率和小带轮转速。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -21971,6 +22393,7 @@
     "id": "Q-TF-0047",
     "type": "true_false",
     "stem": "在渐开线圆柱齿轮传动中，相啮合的大小齿轮工作载荷相同，所以两者的齿根弯曲应力以及齿面接触应力也分别相等。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22011,6 +22434,7 @@
     "id": "Q-TF-0048",
     "type": "true_false",
     "stem": "斜齿圆柱齿轮的分度圆直径d=mₙz。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22051,6 +22475,7 @@
     "id": "Q-TF-0049",
     "type": "true_false",
     "stem": "一对啮合的硬齿面圆柱齿轮材料相同，两轮齿根弯曲应力相同。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22091,6 +22516,7 @@
     "id": "Q-TF-0057",
     "type": "true_false",
     "stem": "极位夹角是曲柄摇杆机构中，摇杆两极限位置的夹角。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22131,6 +22557,7 @@
     "id": "Q-TF-0058",
     "type": "true_false",
     "stem": "凸轮轮廓上各点的压力角都相等。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22171,6 +22598,7 @@
     "id": "Q-TF-0059",
     "type": "true_false",
     "stem": "蜗杆传动一般适用于传递大功率的场合。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22211,6 +22639,7 @@
     "id": "Q-TF-0060",
     "type": "true_false",
     "stem": "在螺纹联接设计中，通常采用凸台或沉头凹坑作为螺栓头和螺母的支承面，其目的是避免附加弯曲变形和减小加工面。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -22251,6 +22680,7 @@
     "id": "Q-TF-0062",
     "type": "true_false",
     "stem": "一个零件的磨损过程大致可以分为三个阶段，即磨合阶段、稳定磨损阶段及剧烈磨损阶段。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -22291,6 +22721,7 @@
     "id": "Q-TF-0068",
     "type": "true_false",
     "stem": "两齿轮做定传动比的条件是：不论两轮齿廓在何位置接触，过接触点所作的两齿廓公法线与两齿轮的连心线交于一定点。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -22331,6 +22762,7 @@
     "id": "Q-TF-0069",
     "type": "true_false",
     "stem": "蜗轮蜗杆为交错轴传动，两轴必须为90度。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22371,6 +22803,7 @@
     "id": "Q-TF-0070",
     "type": "true_false",
     "stem": "原动件一般做匀速运动，从动件有速度波动。",
+    "figure": null,
     "options": [],
     "answer": "正确",
     "acceptedAnswers": [],
@@ -22411,6 +22844,7 @@
     "id": "Q-TF-0071",
     "type": "true_false",
     "stem": "凸轮只要恰当合理设计，就不需要现在出现的高科技电动、控制电路等。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22451,6 +22885,7 @@
     "id": "Q-TF-0072",
     "type": "true_false",
     "stem": "运动中传动角越大越好，为此要保持传动角最大。",
+    "figure": null,
     "options": [],
     "answer": "错误",
     "acceptedAnswers": [],
@@ -22491,6 +22926,7 @@
     "id": "Q-FILL-0001",
     "type": "fill_blank",
     "stem": "用于联接的普通三角螺纹，其牙形角与旋向分别是______度、______。",
+    "figure": null,
     "options": [],
     "answer": "60 | 右旋",
     "acceptedAnswers": [],
@@ -22531,6 +22967,7 @@
     "id": "Q-FILL-0002",
     "type": "fill_blank",
     "stem": "轴毂联接当采用双键时，两键应在同一轴段周向相隔______度布置；如果采用两个半圆键，应______布置。",
+    "figure": null,
     "options": [],
     "answer": "180 | 在同一母线上",
     "acceptedAnswers": [],
@@ -22571,6 +23008,7 @@
     "id": "Q-FILL-0003",
     "type": "fill_blank",
     "stem": "V带传动的设计准则是：______。",
+    "figure": null,
     "options": [],
     "answer": "在保证不打滑的前提下，使带传动具有一定的疲劳强度和寿命",
     "acceptedAnswers": [],
@@ -22611,6 +23049,7 @@
     "id": "Q-FILL-0004",
     "type": "fill_blank",
     "stem": "带传动由于有______的影响，所以平均传动比不恒定。",
+    "figure": null,
     "options": [],
     "answer": "弹性滑动",
     "acceptedAnswers": [],
@@ -22651,6 +23090,7 @@
     "id": "Q-FILL-0005",
     "type": "fill_blank",
     "stem": "齿轮齿面点蚀失效主要发生在______处，其原因是______。",
+    "figure": null,
     "options": [],
     "answer": "靠近节线的齿根处 | 此处相对滑动速度低，不易形成油膜且润滑不良",
     "acceptedAnswers": [],
@@ -22691,6 +23131,7 @@
     "id": "Q-FILL-0006",
     "type": "fill_blank",
     "stem": "在蜗杆传动中，由于______原因，蜗杆螺旋部分强度总是______蜗轮轮齿强度，所以失效常发生在______。",
+    "figure": null,
     "options": [],
     "answer": "材料和结构上的 | 高于 | 蜗轮轮齿上",
     "acceptedAnswers": [],
@@ -22731,6 +23172,7 @@
     "id": "Q-FILL-0007",
     "type": "fill_blank",
     "stem": "非液体润滑的滑动轴承，其直径增加一倍，宽径比B/d不变，载荷不变，则轴承的平均压强变为原来的______倍。",
+    "figure": null,
     "options": [],
     "answer": "1/4",
     "acceptedAnswers": [],
@@ -22771,6 +23213,7 @@
     "id": "Q-FILL-0008",
     "type": "fill_blank",
     "stem": "按轴所受的载荷性质的不同，汽车变速箱至后桥的连接轴是______轴，车床主轴是______轴。",
+    "figure": null,
     "options": [],
     "answer": "传动轴 | 转轴",
     "acceptedAnswers": [],
@@ -22811,6 +23254,7 @@
     "id": "Q-FILL-0009",
     "type": "fill_blank",
     "stem": "滚动轴承的寿命计算公式为 L=(C/P)^ε×10⁶r，其中P是轴承的______载荷，而ε是轴承的______指数。",
+    "figure": null,
     "options": [],
     "answer": "当量动 | 寿命",
     "acceptedAnswers": [],
@@ -22851,6 +23295,7 @@
     "id": "Q-FILL-0010",
     "type": "fill_blank",
     "stem": "某轴的截面受对称循环变应力作用，已知其最大应力σmax=200MPa，则其平均应力σm=______MPa，应力幅σa=______MPa，应力循环特性r=______。",
+    "figure": null,
     "options": [],
     "answer": "0 | 200 | -1",
     "acceptedAnswers": [],
@@ -22891,6 +23336,7 @@
     "id": "Q-FILL-0011",
     "type": "fill_blank",
     "stem": "当螺栓的最大总拉力Q和剩余（残余）预紧力Q′不变，只将螺栓由实心改为空心，预紧力Q0应当______，而螺栓应力σ0会______。",
+    "figure": null,
     "options": [],
     "answer": "增大 | 减小",
     "acceptedAnswers": [],
@@ -22931,6 +23377,7 @@
     "id": "Q-FILL-0012",
     "type": "fill_blank",
     "stem": "平键的主要失效形式，对静联接是______，对动联接是______。",
+    "figure": null,
     "options": [],
     "answer": "被压溃 | 过度磨损",
     "acceptedAnswers": [],
@@ -22971,6 +23418,7 @@
     "id": "Q-FILL-0013",
     "type": "fill_blank",
     "stem": "V带传动若用张紧轮张紧，则张紧轮应布置在______边内侧______轮附近。",
+    "figure": null,
     "options": [],
     "answer": "松 | 大带",
     "acceptedAnswers": [],
@@ -23011,6 +23459,7 @@
     "id": "Q-FILL-0014",
     "type": "fill_blank",
     "stem": "在带传动、链传动、齿轮传动和蜗杆传动中，传动平稳性最好的是______，附加动载荷最大的是______。",
+    "figure": null,
     "options": [],
     "answer": "蜗杆传动 | 链传动",
     "acceptedAnswers": [],
@@ -23051,6 +23500,7 @@
     "id": "Q-FILL-0015",
     "type": "fill_blank",
     "stem": "在计算齿轮弯曲强度时，把轮齿看成一悬臂梁，并假定全部载荷作用在轮齿的______处。",
+    "figure": null,
     "options": [],
     "answer": "齿顶",
     "acceptedAnswers": [],
@@ -23091,6 +23541,7 @@
     "id": "Q-FILL-0016",
     "type": "fill_blank",
     "stem": "蜗杆传动除了作强度计算外，还须作______计算，其根本目的在于防止______。",
+    "figure": null,
     "options": [],
     "answer": "热平衡 | 润滑油温度过高使润滑条件恶化和发生胶合",
     "acceptedAnswers": [],
@@ -23131,6 +23582,7 @@
     "id": "Q-FILL-0017",
     "type": "fill_blank",
     "stem": "转轴上的载荷和支点位置都已确定后，轴的直径可以根据______强度来进行计算或校核。",
+    "figure": null,
     "options": [],
     "answer": "弯扭合成",
     "acceptedAnswers": [],
@@ -23171,6 +23623,7 @@
     "id": "Q-FILL-0018",
     "type": "fill_blank",
     "stem": "零件可能出现疲劳断裂时，应按______准则计算；可能出现塑性变形时，应按______准则计算。",
+    "figure": null,
     "options": [],
     "answer": "疲劳强度 | 静强度",
     "acceptedAnswers": [],
@@ -23211,6 +23664,7 @@
     "id": "Q-FILL-0019",
     "type": "fill_blank",
     "stem": "一个滚动轴承的基本额定动载荷，是指该轴承______寿命为______时，所能承受的最大载荷。",
+    "figure": null,
     "options": [],
     "answer": "基本额定 | 10⁶R",
     "acceptedAnswers": [],
@@ -23251,6 +23705,7 @@
     "id": "Q-FILL-0020",
     "type": "fill_blank",
     "stem": "交变应力中，应力循环特性r是指______与______之比值。",
+    "figure": null,
     "options": [],
     "answer": "最小应力 | 最大应力",
     "acceptedAnswers": [],
@@ -23291,6 +23746,7 @@
     "id": "Q-FILL-0021",
     "type": "fill_blank",
     "stem": "一传动装置，高速及低速处均有联轴器，弹性联轴器宜安放在______，刚性联轴器宜安放在______。",
+    "figure": null,
     "options": [],
     "answer": "高速处 | 低速处",
     "acceptedAnswers": [],
@@ -23331,6 +23787,7 @@
     "id": "Q-FILL-0022",
     "type": "fill_blank",
     "stem": "代号为6207/P6的轴承，其类型为______，轴承内孔直径为______mm。",
+    "figure": null,
     "options": [],
     "answer": "深沟球轴承 | 35",
     "acceptedAnswers": [],
@@ -23371,6 +23828,7 @@
     "id": "Q-FILL-0023",
     "type": "fill_blank",
     "stem": "某螺栓组联接受横向载荷作用，若采用普通螺栓，则靠被联接件之间的______来承受外力，螺栓本身受______作用。",
+    "figure": null,
     "options": [],
     "answer": "摩擦力 | 拉伸载荷",
     "acceptedAnswers": [],
@@ -23411,6 +23869,7 @@
     "id": "Q-FILL-0024",
     "type": "fill_blank",
     "stem": "楔键联接可同时实现轴与轮毂的______与______固定。",
+    "figure": null,
     "options": [],
     "answer": "径向 | 轴向",
     "acceptedAnswers": [],
@@ -23451,6 +23910,7 @@
     "id": "Q-FILL-0025",
     "type": "fill_blank",
     "stem": "V带传动由于有______的影响，所以不可能有恒定的传动比。",
+    "figure": null,
     "options": [],
     "answer": "弹性滑动",
     "acceptedAnswers": [],
@@ -23491,6 +23951,7 @@
     "id": "Q-FILL-0026",
     "type": "fill_blank",
     "stem": "V带传动的张紧轮应压在______边上，最好放于带的______侧。",
+    "figure": null,
     "options": [],
     "answer": "松 | 内",
     "acceptedAnswers": [],
@@ -23531,6 +23992,7 @@
     "id": "Q-FILL-0027",
     "type": "fill_blank",
     "stem": "链传动的链节数取为______，可以避免过渡链节的链板承受______作用。",
+    "figure": null,
     "options": [],
     "answer": "偶数 | 附加弯矩",
     "acceptedAnswers": [],
@@ -23571,6 +24033,7 @@
     "id": "Q-FILL-0028",
     "type": "fill_blank",
     "stem": "一对直齿圆柱齿轮传动，其轮齿弯曲疲劳强度，主要取决于______。",
+    "figure": null,
     "options": [],
     "answer": "模数",
     "acceptedAnswers": [],
@@ -23611,6 +24074,7 @@
     "id": "Q-FILL-0029",
     "type": "fill_blank",
     "stem": "齿轮齿面点蚀失效一般先在______出现，原因是该处两轮相对滑动速度较低，难以形成______。",
+    "figure": null,
     "options": [],
     "answer": "节线靠近齿根处 | 油膜",
     "acceptedAnswers": [],
@@ -23651,6 +24115,7 @@
     "id": "Q-FILL-0030",
     "type": "fill_blank",
     "stem": "在蜗杆传动中，由于______原因，蜗杆螺旋部分强度总是______蜗轮轮齿强度，所以失效常发生在______。",
+    "figure": null,
     "options": [],
     "answer": "材料结构 | 强于 | 蜗轮轮齿",
     "acceptedAnswers": [],
@@ -23691,6 +24156,7 @@
     "id": "Q-FILL-0031",
     "type": "fill_blank",
     "stem": "含油轴承是采用______材料制成的。",
+    "figure": null,
     "options": [],
     "answer": "多孔质金属",
     "acceptedAnswers": [],
@@ -23731,6 +24197,7 @@
     "id": "Q-FILL-0032",
     "type": "fill_blank",
     "stem": "按轴所受的载荷性质不同，汽车变速箱至后桥的连接轴是______轴；车床主轴是______轴。",
+    "figure": null,
     "options": [],
     "answer": "传动轴 | 转轴",
     "acceptedAnswers": [],
@@ -23771,6 +24238,7 @@
     "id": "Q-FILL-0033",
     "type": "fill_blank",
     "stem": "普通螺栓联接，其螺栓直径一般都______被联接件上的孔径；而铰制孔螺栓联接，其螺栓直径都______被联接件的孔径。",
+    "figure": null,
     "options": [],
     "answer": "小于 | 大于",
     "acceptedAnswers": [],
@@ -23811,6 +24279,7 @@
     "id": "Q-FILL-0034",
     "type": "fill_blank",
     "stem": "键联接中，平键的工作面是______；而楔键的工作面是______。",
+    "figure": null,
     "options": [],
     "answer": "两侧面 | 上下面",
     "acceptedAnswers": [],
@@ -23851,6 +24320,7 @@
     "id": "Q-FILL-0035",
     "type": "fill_blank",
     "stem": "带的工作应力由______、______和______三部分组成。",
+    "figure": null,
     "options": [],
     "answer": "拉应力 | 弯曲应力 | 离心拉应力",
     "acceptedAnswers": [],
@@ -23891,6 +24361,7 @@
     "id": "Q-FILL-0036",
     "type": "fill_blank",
     "stem": "链传动的瞬时链速和瞬时传动比是______，传动平稳性______。",
+    "figure": null,
     "options": [],
     "answer": "变化的 | 较差的",
     "acceptedAnswers": [],
@@ -23931,6 +24402,7 @@
     "id": "Q-FILL-0037",
     "type": "fill_blank",
     "stem": "软齿面的硬度是______，常用热处理的方法是______。",
+    "figure": null,
     "options": [],
     "answer": "≤350HBS | 正火或调质",
     "acceptedAnswers": [],
@@ -23971,6 +24443,7 @@
     "id": "Q-FILL-0038",
     "type": "fill_blank",
     "stem": "蜗杆传动的传动比______直径的反比。",
+    "figure": null,
     "options": [],
     "answer": "不等于",
     "acceptedAnswers": [],
@@ -24011,6 +24484,7 @@
     "id": "Q-FILL-0039",
     "type": "fill_blank",
     "stem": "计算蜗杆传动效率所考虑的三项功率损耗中，较大的损耗是______。",
+    "figure": null,
     "options": [],
     "answer": "啮合摩擦损耗",
     "acceptedAnswers": [],
@@ -24051,6 +24525,7 @@
     "id": "Q-FILL-0040",
     "type": "fill_blank",
     "stem": "滚动轴承的密封方式有两种，其中______要限制轴颈的圆周速度。",
+    "figure": null,
     "options": [],
     "answer": "接触式密封",
     "acceptedAnswers": [],
@@ -24091,6 +24566,7 @@
     "id": "Q-FILL-0060",
     "type": "fill_blank",
     "stem": "在蜗杆传动中，蜗杆螺旋部分强度______蜗轮轮齿强度，所以失效常发生在______。",
+    "figure": null,
     "options": [],
     "answer": "高于 | 蜗轮轮齿上",
     "acceptedAnswers": [],
@@ -24131,6 +24607,7 @@
     "id": "Q-FILL-0061",
     "type": "fill_blank",
     "stem": "非液体润滑的滑动轴承验算：pv≤(pv)的目的是为了防止轴承______。",
+    "figure": null,
     "options": [],
     "answer": "润滑条件恶化而发生胶合",
     "acceptedAnswers": [],
@@ -24171,6 +24648,7 @@
     "id": "Q-FILL-0062",
     "type": "fill_blank",
     "stem": "相同系列和内径的球轴承与滚子轴承相比较，______轴承的承载能力高，______轴承的极限转速高。",
+    "figure": null,
     "options": [],
     "answer": "滚子 | 球",
     "acceptedAnswers": [],
@@ -24211,6 +24689,7 @@
     "id": "Q-FILL-0063",
     "type": "fill_blank",
     "stem": "毛毡圈密封属于______式密封，迷宫式密封属于______式密封。",
+    "figure": null,
     "options": [],
     "answer": "接触 | 非接触",
     "acceptedAnswers": [],
@@ -24251,6 +24730,7 @@
     "id": "Q-FILL-0064",
     "type": "fill_blank",
     "stem": "某零件受变载荷作用，若循环特性系数r=0.25，平均应力σm=500MPa，则其最大应力σmax=______，最小应力σmin=______。",
+    "figure": null,
     "options": [],
     "answer": "800 | 200",
     "acceptedAnswers": [],
@@ -24291,6 +24771,7 @@
     "id": "Q-FILL-0065",
     "type": "fill_blank",
     "stem": "在交变应力中，应力循环特性为______与______的比值。",
+    "figure": null,
     "options": [],
     "answer": "最小应力 | 最大应力",
     "acceptedAnswers": [],
@@ -24331,6 +24812,7 @@
     "id": "Q-FILL-0066",
     "type": "fill_blank",
     "stem": "普通平键的主要失效形式是______，导向平键的主要失效形式是______，除非有严重过载，一般不会出现键的剪断。",
+    "figure": null,
     "options": [],
     "answer": "工作表面被压溃 | 工作面过度磨损",
     "acceptedAnswers": [],
@@ -24371,6 +24853,7 @@
     "id": "Q-FILL-0067",
     "type": "fill_blank",
     "stem": "在带传动中，适当的初拉力是保证带传动正常工作的重要条件，初拉力不足，则______，初拉力过大则______。",
+    "figure": null,
     "options": [],
     "answer": "容易打滑 | 降低带的寿命",
     "acceptedAnswers": [],
@@ -24411,6 +24894,7 @@
     "id": "Q-FILL-0068",
     "type": "fill_blank",
     "stem": "设计滚子链传动时，链节数应取______数，链轮齿数最好取______数。",
+    "figure": null,
     "options": [],
     "answer": "偶 | 奇",
     "acceptedAnswers": [],
@@ -24451,6 +24935,7 @@
     "id": "Q-FILL-0069",
     "type": "fill_blank",
     "stem": "在进行齿轮的接触疲劳强度计算时，取______处的接触应力为设计依据，载荷由______对轮齿承担。",
+    "figure": null,
     "options": [],
     "answer": "节点 | 一",
     "acceptedAnswers": [],
@@ -24491,6 +24976,7 @@
     "id": "Q-FILL-0070",
     "type": "fill_blank",
     "stem": "在蜗杆传动中，由于材料和结构的原因，蜗杆螺旋部分强度总是______蜗轮轮齿强度，所以失效常发生在______。",
+    "figure": null,
     "options": [],
     "answer": "高于 | 蜗轮轮齿上",
     "acceptedAnswers": [],
@@ -24531,6 +25017,7 @@
     "id": "Q-FILL-0071",
     "type": "fill_blank",
     "stem": "代号为6207的滚动轴承，类型是______，内径是______mm。",
+    "figure": null,
     "options": [],
     "answer": "深沟球轴承 | 35",
     "acceptedAnswers": [],
@@ -24571,6 +25058,7 @@
     "id": "Q-FILL-0072",
     "type": "fill_blank",
     "stem": "在滚动轴承的组合设计中，当跨距较短且工作温差变化不大时，可采用______的安装方式；若跨距较长且工作温差变化较大，则宜采用______的安装方式。",
+    "figure": null,
     "options": [],
     "answer": "两端单向固定 | 一端固定、一端游动",
     "acceptedAnswers": [],
@@ -24611,6 +25099,7 @@
     "id": "Q-FILL-0073",
     "type": "fill_blank",
     "stem": "验算非液体摩擦滑动轴承的pv值是为了防止______，验算轴承的速度v值是为了防止______。",
+    "figure": null,
     "options": [],
     "answer": "过度发热而产生胶合失效 | 滑动速度过大而产生过度磨损",
     "acceptedAnswers": [],
@@ -24651,6 +25140,7 @@
     "id": "Q-FILL-0074",
     "type": "fill_blank",
     "stem": "转轴的设计通常是先估算轴径，然后进行轴的______设计；再进行______强度校核。",
+    "figure": null,
     "options": [],
     "answer": "结构 | 弯扭合成",
     "acceptedAnswers": [],
@@ -24691,6 +25181,7 @@
     "id": "Q-FILL-0075",
     "type": "fill_blank",
     "stem": "下列机械零件中：螺旋千斤顶中的螺杆、机床的地脚螺栓、减速器中的齿轮、飞机的螺旋桨、颚式破碎机上的V带轮、步枪的枪栓，其中有通用零件______个。",
+    "figure": null,
     "options": [],
     "answer": "3",
     "acceptedAnswers": [],
@@ -24731,6 +25222,7 @@
     "id": "Q-FILL-0076",
     "type": "fill_blank",
     "stem": "对韧性材料进行静强度计算时，其强度指标应为材料的______。",
+    "figure": null,
     "options": [],
     "answer": "屈服强度（屈服极限）",
     "acceptedAnswers": [],
@@ -24771,6 +25263,7 @@
     "id": "Q-FILL-0077",
     "type": "fill_blank",
     "stem": "某轴承受循环变应力作用，其最大应力σmax=200MPa，最小应力σmin=－100MPa，则其平均应力σm=______MPa，应力幅值σa=______MPa。",
+    "figure": null,
     "options": [],
     "answer": "50 | 150",
     "acceptedAnswers": [],
@@ -24811,6 +25304,7 @@
     "id": "Q-FILL-0078",
     "type": "fill_blank",
     "stem": "在联接螺栓的参数中，______决定螺栓的抗拉强度。",
+    "figure": null,
     "options": [],
     "answer": "螺纹小径",
     "acceptedAnswers": [],
@@ -24851,6 +25345,7 @@
     "id": "Q-FILL-0079",
     "type": "fill_blank",
     "stem": "紧螺栓联接按拉伸强度计算时，考虑到拉伸和扭转的复合作用，应将拉伸载荷增大至原来______倍。",
+    "figure": null,
     "options": [],
     "answer": "1.3",
     "acceptedAnswers": [],
@@ -24891,6 +25386,7 @@
     "id": "Q-FILL-0080",
     "type": "fill_blank",
     "stem": "铰制孔用螺栓联接，孔和螺杆多采用______配合。",
+    "figure": null,
     "options": [],
     "answer": "过渡",
     "acceptedAnswers": [],
@@ -24931,6 +25427,7 @@
     "id": "Q-FILL-0081",
     "type": "fill_blank",
     "stem": "设计键连接时，键的截面尺寸通常根据轴的______进行选择。",
+    "figure": null,
     "options": [],
     "answer": "直径",
     "acceptedAnswers": [],
@@ -24971,6 +25468,7 @@
     "id": "Q-FILL-0082",
     "type": "fill_blank",
     "stem": "V带传动由于有______的影响，所以不可能有恒定的传动比。",
+    "figure": null,
     "options": [],
     "answer": "弹性滑动",
     "acceptedAnswers": [],
@@ -25011,6 +25509,7 @@
     "id": "Q-FILL-0083",
     "type": "fill_blank",
     "stem": "带传动中主动轮圆周速度v1、从动轮圆周速度v2、带速v，它们之间的大小关系是______。",
+    "figure": null,
     "options": [],
     "answer": "V1>V>V2",
     "acceptedAnswers": [],
@@ -25051,6 +25550,7 @@
     "id": "Q-FILL-0084",
     "type": "fill_blank",
     "stem": "某滚子链的标记为08A-1×88，这表示该滚子链的节距为______mm，排数为______，链节数为______。",
+    "figure": null,
     "options": [],
     "answer": "12.7 | 单排 | 88",
     "acceptedAnswers": [],
@@ -25091,6 +25591,7 @@
     "id": "Q-FILL-0085",
     "type": "fill_blank",
     "stem": "目前较流行的一种链轮齿形是______。",
+    "figure": null,
     "options": [],
     "answer": "三圆弧-直线齿形（凹齿形）",
     "acceptedAnswers": [],
@@ -25131,6 +25632,7 @@
     "id": "Q-FILL-0086",
     "type": "fill_blank",
     "stem": "斜齿圆柱齿轮传动中，斜齿轮的螺旋角取得越大，则传动平稳性变______，而产生的轴向力变______。",
+    "figure": null,
     "options": [],
     "answer": "大 | 大",
     "acceptedAnswers": [],
@@ -25171,6 +25673,7 @@
     "id": "Q-FILL-0087",
     "type": "fill_blank",
     "stem": "低速重载软齿面齿轮传动中，齿轮的可能的主要失效形式是______。",
+    "figure": null,
     "options": [],
     "answer": "齿面点蚀",
     "acceptedAnswers": [],
@@ -25211,6 +25714,7 @@
     "id": "Q-FILL-0088",
     "type": "fill_blank",
     "stem": "轮齿弯曲强度计算中，齿形系数只与______有关。",
+    "figure": null,
     "options": [],
     "answer": "齿数",
     "acceptedAnswers": [],
@@ -25251,6 +25755,7 @@
     "id": "Q-FILL-0089",
     "type": "fill_blank",
     "stem": "在蜗杆传动中，已知蜗杆轴的转矩为T1，蜗轮轴的转矩为T2，则T1与T2的大小关系为______。",
+    "figure": null,
     "options": [],
     "answer": "T2>T1",
     "acceptedAnswers": [],
@@ -25291,6 +25796,7 @@
     "id": "Q-FILL-0090",
     "type": "fill_blank",
     "stem": "蜗杆与蜗轮较为理想的材料组合是蜗杆采用______，蜗轮采用______。",
+    "figure": null,
     "options": [],
     "answer": "碳钢或合金钢 | 青铜类",
     "acceptedAnswers": [],
@@ -25331,6 +25837,7 @@
     "id": "Q-FILL-0091",
     "type": "fill_blank",
     "stem": "在设计蜗杆传动时，均取______的参数（如模数、压力角等）和尺寸（如齿顶圆、分度圆等）为基准。",
+    "figure": null,
     "options": [],
     "answer": "中间平面",
     "acceptedAnswers": [],
@@ -25371,6 +25878,7 @@
     "id": "Q-FILL-0092",
     "type": "fill_blank",
     "stem": "由于材料和结构上的原因，蜗杆传动设计中一般只对______进行承载能力计算。",
+    "figure": null,
     "options": [],
     "answer": "蜗轮轮齿",
     "acceptedAnswers": [],
@@ -25411,6 +25919,7 @@
     "id": "Q-FILL-0093",
     "type": "fill_blank",
     "stem": "滑动轴承中的摩擦顺应性是指______。",
+    "figure": null,
     "options": [],
     "answer": "材料通过表层弹性变形来补偿轴承滑动表面初始配合不良的能力",
     "acceptedAnswers": [],
@@ -25451,6 +25960,7 @@
     "id": "Q-FILL-0094",
     "type": "fill_blank",
     "stem": "滚动轴承的基本额定寿命是指在同一批轴承中，______的轴承所能达到的寿命。",
+    "figure": null,
     "options": [],
     "answer": "90%",
     "acceptedAnswers": [],
@@ -25491,6 +26001,7 @@
     "id": "Q-FILL-0095",
     "type": "fill_blank",
     "stem": "滚动轴承的基本额定动负荷C，是指在该负荷作用下基本额定寿命恰好为______转。",
+    "figure": null,
     "options": [],
     "answer": "10^6",
     "acceptedAnswers": [],
@@ -25531,6 +26042,7 @@
     "id": "Q-FILL-0096",
     "type": "fill_blank",
     "stem": "滚动轴承外圈与轴承座的配合应为______制，滚动轴承的内圈与轴的配合应为______制。",
+    "figure": null,
     "options": [],
     "answer": "基轴 | 基孔",
     "acceptedAnswers": [],
@@ -25571,6 +26083,7 @@
     "id": "Q-FILL-0097",
     "type": "fill_blank",
     "stem": "自行车的中轴是______轴，而前轮轴是______轴。",
+    "figure": null,
     "options": [],
     "answer": "转 | 心",
     "acceptedAnswers": [],
@@ -25611,6 +26124,7 @@
     "id": "Q-FILL-0098",
     "type": "fill_blank",
     "stem": "某轴承受非对称循环变应力作用，其最大应力σmax=200MPa，最小应力σmin=－100MPa，则其平均应力σm=______MPa，应力幅σa=______MPa。",
+    "figure": null,
     "options": [],
     "answer": "50 | 150",
     "acceptedAnswers": [],
@@ -25651,6 +26165,7 @@
     "id": "Q-FILL-0099",
     "type": "fill_blank",
     "stem": "紧联接螺栓按拉伸强度计算时，考虑到拉伸和扭转的复合作用，应将拉伸载荷增大至原来______倍。",
+    "figure": null,
     "options": [],
     "answer": "1.3",
     "acceptedAnswers": [],
@@ -25691,6 +26206,7 @@
     "id": "Q-FILL-0100",
     "type": "fill_blank",
     "stem": "在蜗杆传动中，蜗杆螺旋部分强度和蜗轮轮齿强度的差异，所以失效常发生在______。",
+    "figure": null,
     "options": [],
     "answer": "蜗轮轮齿",
     "acceptedAnswers": [],
@@ -25731,6 +26247,7 @@
     "id": "Q-FILL-0101",
     "type": "fill_blank",
     "stem": "非液体润滑的滑动轴承，其直径增加一倍，宽径比B/d不变，载荷不变，则轴承的平均压强变为原来的______倍。",
+    "figure": null,
     "options": [],
     "answer": "1/4",
     "acceptedAnswers": [],
@@ -25771,6 +26288,7 @@
     "id": "Q-FILL-0102",
     "type": "fill_blank",
     "stem": "按轴所受的载荷性质的不同，汽车变速箱至后桥的连接轴是______轴，车床主轴是______轴。",
+    "figure": null,
     "options": [],
     "answer": "传动 | 转",
     "acceptedAnswers": [],
@@ -25811,6 +26329,7 @@
     "id": "Q-FILL-0103",
     "type": "fill_blank",
     "stem": "目前较流行的一种链轮齿形是______。",
+    "figure": null,
     "options": [],
     "answer": "三圆弧-直线齿形（凹齿形）",
     "acceptedAnswers": [],
@@ -25851,6 +26370,7 @@
     "id": "Q-FILL-0104",
     "type": "fill_blank",
     "stem": "高速重载齿轮传动中，当散热条件不良时，齿轮的主要失效形式是______。",
+    "figure": null,
     "options": [],
     "answer": "齿面胶合",
     "acceptedAnswers": [],
@@ -25891,6 +26411,7 @@
     "id": "Q-FILL-0105",
     "type": "fill_blank",
     "stem": "按弯扭合成强度计算轴时，采用应力折合系数是考虑到______。",
+    "figure": null,
     "options": [],
     "answer": "弯曲应力与扭转切应力的循环特性不同",
     "acceptedAnswers": [],
@@ -25931,6 +26452,7 @@
     "id": "Q-FILL-0106",
     "type": "fill_blank",
     "stem": "驱动力与从动件受力点处速度的夹角称为______，其值越小，则传动越______。",
+    "figure": null,
     "options": [],
     "answer": "压力角 | 好",
     "acceptedAnswers": [],
@@ -25968,49 +26490,10 @@
     "reviewScope": "知识点映射候选"
   },
   {
-    "id": "Q-FILL-0107",
-    "type": "fill_blank",
-    "stem": "右图所示的铰链四杆机构中，已知各杆的长度，则当AB为机架时，机构是______机构；BC为机架时，机构是______机构；CD为机架时，机构是______机构。",
-    "options": [],
-    "answer": "曲柄摇杆 | 双曲柄 | 曲柄摇杆",
-    "acceptedAnswers": [],
-    "explanation": "",
-    "explanationStatus": "missing_in_source",
-    "difficulty": null,
-    "chapterId": "mp8",
-    "knowledgePoints": [
-      {
-        "knowledgePointId": "kp-mp8-2",
-        "isPrimary": true,
-        "weight": 1,
-        "mappingStatus": "candidate",
-        "mappingReason": "按题干主题归到讲义章节，需人工抽检确认"
-      }
-    ],
-    "version": 1,
-    "status": "confirmed",
-    "source": {
-      "documentId": "doc_basic_book",
-      "documentTitle": "填选判断简答.pdf",
-      "section": "二、填空题",
-      "originalNumber": 107,
-      "page": null,
-      "locationNote": "扫描件页码；印刷文字存在逐行污染，已按题号核对修复"
-    },
-    "answerSource": {
-      "documentId": "doc_basic_answer",
-      "documentTitle": "填选判断简答-答案册.pdf",
-      "section": "二、填空题",
-      "originalNumber": 107
-    },
-    "fingerprint": "9daaea1607856878",
-    "needsReview": false,
-    "reviewScope": "知识点映射候选"
-  },
-  {
     "id": "Q-FILL-0108",
     "type": "fill_blank",
     "stem": "传动带工作时受有三种应力，它们是______应力、______应力以及______应力。",
+    "figure": null,
     "options": [],
     "answer": "拉 | 弯曲 | 离心拉",
     "acceptedAnswers": [],
@@ -26051,6 +26534,7 @@
     "id": "Q-FILL-0109",
     "type": "fill_blank",
     "stem": "现有4个渐开线标准直齿轮：m1=4mm，z1=25；m2=4mm，z2=50；m3=3mm，z3=60；m4=2.5mm，z4=16。其中______齿轮能正确啮合，______齿轮会发生根切。",
+    "figure": null,
     "options": [],
     "answer": "Z1和Z2 | Z4",
     "acceptedAnswers": [],
@@ -26091,6 +26575,7 @@
     "id": "Q-FILL-0110",
     "type": "fill_blank",
     "stem": "普通平键的宽和高(b×h)是根据______确定的，其工作面为______。",
+    "figure": null,
     "options": [],
     "answer": "轴的直径 | 两侧面",
     "acceptedAnswers": [],
@@ -26131,6 +26616,7 @@
     "id": "Q-FILL-0111",
     "type": "fill_blank",
     "stem": "一般来说，滚子轴承和球轴承中，______更适合于较高的转速下工作，而______更能承受冲击。",
+    "figure": null,
     "options": [],
     "answer": "球轴承 | 滚子轴承",
     "acceptedAnswers": [],
@@ -26171,6 +26657,7 @@
     "id": "Q-FILL-0112",
     "type": "fill_blank",
     "stem": "选择轴承润滑方式的一般原则是：轴承的载荷大，轴颈的圆周速度低和工作温度高时，应选用粘度______的润滑油。",
+    "figure": null,
     "options": [],
     "answer": "高",
     "acceptedAnswers": [],
@@ -26211,6 +26698,7 @@
     "id": "Q-FILL-0113",
     "type": "fill_blank",
     "stem": "两渐开线齿轮啮合传动时，当两轮的______略有改变时，两齿轮仍能保持原传动比传动，此特性称为齿轮传动的______。",
+    "figure": null,
     "options": [],
     "answer": "安装中心距 | 可分性",
     "acceptedAnswers": [],
@@ -26251,6 +26739,7 @@
     "id": "Q-FILL-0114",
     "type": "fill_blank",
     "stem": "闭式软齿面齿轮传动，一般应按______强度进行计算，然后再校核______强度。",
+    "figure": null,
     "options": [],
     "answer": "齿面接触疲劳 | 齿根弯曲疲劳",
     "acceptedAnswers": [],
@@ -26291,6 +26780,7 @@
     "id": "Q-FILL-0115",
     "type": "fill_blank",
     "stem": "在载荷作用下，以点线相接触的两物体在接触处产生的应力称为______应力。",
+    "figure": null,
     "options": [],
     "answer": "接触",
     "acceptedAnswers": [],
@@ -26331,6 +26821,7 @@
     "id": "Q-FILL-0116",
     "type": "fill_blank",
     "stem": "在铰链四杆机构中，不与机架相连的杆称为______。",
+    "figure": null,
     "options": [],
     "answer": "连杆",
     "acceptedAnswers": [],
@@ -26371,6 +26862,7 @@
     "id": "Q-FILL-0117",
     "type": "fill_blank",
     "stem": "生产中常常利用四杆机构的______缩短空行程，从而提高工作效率。",
+    "figure": null,
     "options": [],
     "answer": "急回特性",
     "acceptedAnswers": [],
@@ -26411,6 +26903,7 @@
     "id": "Q-FILL-0118",
     "type": "fill_blank",
     "stem": "等速运动规律的凸轮机构在运动开始和终止处将产生______冲击，只适于低速传动。",
+    "figure": null,
     "options": [],
     "answer": "刚性",
     "acceptedAnswers": [],
@@ -26451,6 +26944,7 @@
     "id": "Q-FILL-0119",
     "type": "fill_blank",
     "stem": "普通螺纹作危险截面计算的直径是______。",
+    "figure": null,
     "options": [],
     "answer": "螺纹小径",
     "acceptedAnswers": [],
@@ -26491,6 +26985,7 @@
     "id": "Q-FILL-0120",
     "type": "fill_blank",
     "stem": "当V带在______进入小带轮时，带的应力达到最大值。",
+    "figure": null,
     "options": [],
     "answer": "紧边",
     "acceptedAnswers": [],
@@ -26531,6 +27026,7 @@
     "id": "Q-FILL-0121",
     "type": "fill_blank",
     "stem": "对于闭式软齿面齿轮来说，______是主要失效形式。",
+    "figure": null,
     "options": [],
     "answer": "齿面点蚀",
     "acceptedAnswers": [],
@@ -26571,6 +27067,7 @@
     "id": "Q-FILL-0122",
     "type": "fill_blank",
     "stem": "轴如按受载性质区分，主要受______的轴为心轴。",
+    "figure": null,
     "options": [],
     "answer": "弯矩",
     "acceptedAnswers": [],
@@ -26611,6 +27108,7 @@
     "id": "Q-FILL-0123",
     "type": "fill_blank",
     "stem": "只能承受轴向载荷的滚动轴承，叫______轴承。",
+    "figure": null,
     "options": [],
     "answer": "推力",
     "acceptedAnswers": [],
@@ -26651,6 +27149,7 @@
     "id": "Q-FILL-0124",
     "type": "fill_blank",
     "stem": "为便于轴上零件固定及装拆方便，并使各轴段接近等强度，轴常常采用______结构。",
+    "figure": null,
     "options": [],
     "answer": "阶梯轴",
     "acceptedAnswers": [],
@@ -26691,6 +27190,7 @@
     "id": "Q-FILL-0125",
     "type": "fill_blank",
     "stem": "磨削阶梯轴表面时，轴肩等处应留有______槽。",
+    "figure": null,
     "options": [],
     "answer": "砂轮越程",
     "acceptedAnswers": [],
@@ -26731,6 +27231,7 @@
     "id": "Q-FILL-0126",
     "type": "fill_blank",
     "stem": "机械零件丧失预定功能或预定功能指标降低到许用值以下的现象，称为机械零件的______。",
+    "figure": null,
     "options": [],
     "answer": "失效",
     "acceptedAnswers": [],
@@ -26771,6 +27272,7 @@
     "id": "Q-FILL-0127",
     "type": "fill_blank",
     "stem": "运动副之间的摩擦将导致零件表面材料的逐渐损失，这种现象称为______。",
+    "figure": null,
     "options": [],
     "answer": "磨损",
     "acceptedAnswers": [],
@@ -26811,6 +27313,7 @@
     "id": "Q-FILL-0128",
     "type": "fill_blank",
     "stem": "两个以上的构件以运动副联接而构成的系统称为______。",
+    "figure": null,
     "options": [],
     "answer": "运动链",
     "acceptedAnswers": [],
@@ -26851,6 +27354,7 @@
     "id": "Q-FILL-0129",
     "type": "fill_blank",
     "stem": "飞轮的作用是可以______，使机构运转平稳。",
+    "figure": null,
     "options": [],
     "answer": "储存和释放能量",
     "acceptedAnswers": [],
@@ -26891,6 +27395,7 @@
     "id": "Q-FILL-0130",
     "type": "fill_blank",
     "stem": "若使凸轮轮廓曲线在任何位置不变尖，则滚子半径必须______理论轮廓外凸部分的最小曲率半径。",
+    "figure": null,
     "options": [],
     "answer": "小于",
     "acceptedAnswers": [],
@@ -26931,6 +27436,7 @@
     "id": "Q-FILL-0131",
     "type": "fill_blank",
     "stem": "两个被联接件都可以制出通孔，且需拆装方便的场合应采用______联接。",
+    "figure": null,
     "options": [],
     "answer": "螺栓",
     "acceptedAnswers": [],
@@ -26971,6 +27477,7 @@
     "id": "Q-FILL-0132",
     "type": "fill_blank",
     "stem": "V带的工作面是______。",
+    "figure": null,
     "options": [],
     "answer": "两侧面",
     "acceptedAnswers": [],
@@ -27011,6 +27518,7 @@
     "id": "Q-FILL-0133",
     "type": "fill_blank",
     "stem": "链传动能保证______传动比为定值。",
+    "figure": null,
     "options": [],
     "answer": "平均",
     "acceptedAnswers": [],
@@ -27051,6 +27559,7 @@
     "id": "Q-FILL-0134",
     "type": "fill_blank",
     "stem": "对于正常齿制的标准直齿圆柱齿轮而言，避免根切的最小齿数是______。",
+    "figure": null,
     "options": [],
     "answer": "17",
     "acceptedAnswers": [],
@@ -27091,6 +27600,7 @@
     "id": "Q-FILL-0135",
     "type": "fill_blank",
     "stem": "蜗杆传动的失效常常发生在蜗杆和蜗轮中的______的轮齿上。",
+    "figure": null,
     "options": [],
     "answer": "蜗轮",
     "acceptedAnswers": [],
@@ -27131,6 +27641,7 @@
     "id": "Q-FILL-0136",
     "type": "fill_blank",
     "stem": "瓶盖的旋紧或旋开，可视为是运动副中的______副运动；房门的开关，可视为是运动副中的______副运动。",
+    "figure": null,
     "options": [],
     "answer": "螺旋 | 转动",
     "acceptedAnswers": [],
@@ -27171,6 +27682,7 @@
     "id": "Q-FILL-0137",
     "type": "fill_blank",
     "stem": "导杆机构可看做是由改变曲柄滑块机构中的______而演变来的。",
+    "figure": null,
     "options": [],
     "answer": "机架",
     "acceptedAnswers": [],
@@ -27211,6 +27723,7 @@
     "id": "Q-FILL-0138",
     "type": "fill_blank",
     "stem": "凸轮机构主要由机架、凸轮和______三个基本构件所组成。",
+    "figure": null,
     "options": [],
     "answer": "从动件",
     "acceptedAnswers": [],
@@ -27251,6 +27764,7 @@
     "id": "Q-FILL-0139",
     "type": "fill_blank",
     "stem": "对于开式齿轮传动，其主要失效形式是______，在设计计算时，按______强度计算。",
+    "figure": null,
     "options": [],
     "answer": "齿面磨损 | 齿根弯曲疲劳",
     "acceptedAnswers": [],
@@ -27291,6 +27805,7 @@
     "id": "Q-FILL-0140",
     "type": "fill_blank",
     "stem": "一对齿轮啮合时，其大、小齿轮的接触应力是______，其许用接触应力是______的，其疲劳寿命是______的。",
+    "figure": null,
     "options": [],
     "answer": "相等 | 不同 | 不同",
     "acceptedAnswers": [],
@@ -27331,6 +27846,7 @@
     "id": "Q-FILL-0141",
     "type": "fill_blank",
     "stem": "闭式蜗杆传动的功率损耗，一般包括啮合摩擦损耗、轴承摩擦损耗和______三部分。",
+    "figure": null,
     "options": [],
     "answer": "搅油损耗",
     "acceptedAnswers": [],
@@ -27371,6 +27887,7 @@
     "id": "Q-FILL-0142",
     "type": "fill_blank",
     "stem": "在设计V带传动时，V带的型号是根据______和______选取的。",
+    "figure": null,
     "options": [],
     "answer": "计算功率 | 小带轮转速",
     "acceptedAnswers": [],
@@ -27411,6 +27928,7 @@
     "id": "Q-FILL-0143",
     "type": "fill_blank",
     "stem": "与带传动相比较，链传动作用在轴上的径向压力______。",
+    "figure": null,
     "options": [],
     "answer": "较小",
     "acceptedAnswers": [],
@@ -27451,6 +27969,7 @@
     "id": "Q-FILL-0144",
     "type": "fill_blank",
     "stem": "平键连接中，平键的截面尺寸应按______从键的标准查取。",
+    "figure": null,
     "options": [],
     "answer": "轴的直径",
     "acceptedAnswers": [],
@@ -27491,6 +28010,7 @@
     "id": "Q-FILL-0145",
     "type": "fill_blank",
     "stem": "对于某一个轴承来说，正常的实际使用中，未达到基本额定寿命而提前发生疲劳点蚀的概率是______。",
+    "figure": null,
     "options": [],
     "answer": "10%",
     "acceptedAnswers": [],
@@ -27531,6 +28051,7 @@
     "id": "Q-FILL-0146",
     "type": "fill_blank",
     "stem": "对于曲柄摇杆机构，当______为原动件时，机构存在死点位置。",
+    "figure": null,
     "options": [],
     "answer": "摇杆",
     "acceptedAnswers": [],
@@ -27571,6 +28092,7 @@
     "id": "Q-FILL-0147",
     "type": "fill_blank",
     "stem": "在四杆机构中，压力角α与传动角γ之间的关系为______。",
+    "figure": null,
     "options": [],
     "answer": "Α+Γ=90°",
     "acceptedAnswers": [],
@@ -27611,6 +28133,7 @@
     "id": "Q-FILL-0148",
     "type": "fill_blank",
     "stem": "螺旋机构的工作原理是将螺旋运动转化为______运动。",
+    "figure": null,
     "options": [],
     "answer": "直线",
     "acceptedAnswers": [],
@@ -27651,6 +28174,7 @@
     "id": "Q-FILL-0149",
     "type": "fill_blank",
     "stem": "对于很重要的螺纹连接，而且要求可以装拆，应该采取______防松。",
+    "figure": null,
     "options": [],
     "answer": "自锁螺母",
     "acceptedAnswers": [],
@@ -27691,6 +28215,7 @@
     "id": "Q-FILL-0150",
     "type": "fill_blank",
     "stem": "V带传动设计中，限制小带轮的最少直径主要是为了限制______。",
+    "figure": null,
     "options": [],
     "answer": "小带轮的弯曲应力",
     "acceptedAnswers": [],
@@ -27731,6 +28256,7 @@
     "id": "Q-FILL-0151",
     "type": "fill_blank",
     "stem": "当一对齿轮的轮齿开始进入啮合时，主动齿轮的______推动从动齿轮的相应啮合部位。",
+    "figure": null,
     "options": [],
     "answer": "齿根",
     "acceptedAnswers": [],
@@ -27771,6 +28297,7 @@
     "id": "Q-FILL-0152",
     "type": "fill_blank",
     "stem": "斜齿圆柱齿轮的重合度______相同齿数和模数的直齿圆柱齿轮的重合度。",
+    "figure": null,
     "options": [],
     "answer": "大于",
     "acceptedAnswers": [],
@@ -27811,6 +28338,7 @@
     "id": "Q-FILL-0153",
     "type": "fill_blank",
     "stem": "在设计蜗杆传动时，均取______上的参数和尺寸为基准，并沿用齿轮传动的计算关系。",
+    "figure": null,
     "options": [],
     "answer": "中间平面",
     "acceptedAnswers": [],
@@ -27851,6 +28379,7 @@
     "id": "Q-FILL-0154",
     "type": "fill_blank",
     "stem": "滑动轴承中所选用的润滑油，其粘度越大，则其承载能力越______。",
+    "figure": null,
     "options": [],
     "answer": "高",
     "acceptedAnswers": [],
@@ -27891,6 +28420,7 @@
     "id": "Q-FILL-0155",
     "type": "fill_blank",
     "stem": "滚动轴承内圈与轴颈的配合采用______制。",
+    "figure": null,
     "options": [],
     "answer": "基孔",
     "acceptedAnswers": [],
@@ -27931,6 +28461,7 @@
     "id": "Q-FILL-0156",
     "type": "fill_blank",
     "stem": "运动链成为机构的条件是______。",
+    "figure": null,
     "options": [],
     "answer": "在运动链中将某一构件固定为机架，并给定一个或几个构件以确定的相对运动",
     "acceptedAnswers": [],
@@ -27971,6 +28502,7 @@
     "id": "Q-FILL-0157",
     "type": "fill_blank",
     "stem": "用范成法加工正常齿标准渐开线直齿圆柱齿轮，当齿数小于最小齿数时，将发生______现象。",
+    "figure": null,
     "options": [],
     "answer": "根切",
     "acceptedAnswers": [],
@@ -28011,6 +28543,7 @@
     "id": "Q-FILL-0158",
     "type": "fill_blank",
     "stem": "蜗杆传动中，失效主要发生在蜗杆和蜗轮中的______。",
+    "figure": null,
     "options": [],
     "answer": "蜗轮轮齿",
     "acceptedAnswers": [],
@@ -28051,6 +28584,7 @@
     "id": "Q-FILL-0159",
     "type": "fill_blank",
     "stem": "在螺栓联接中，当有一个被联接件较厚，而不需要经常拆卸时，宜选用的联接类型是______联接。",
+    "figure": null,
     "options": [],
     "answer": "螺钉",
     "acceptedAnswers": [],
@@ -28091,6 +28625,7 @@
     "id": "Q-FILL-0160",
     "type": "fill_blank",
     "stem": "按承载情况划分轴的类型，自行车的前轮轴是______，一般减速器的齿轮轴是______。",
+    "figure": null,
     "options": [],
     "answer": "心轴 | 转轴",
     "acceptedAnswers": [],
@@ -28131,6 +28666,7 @@
     "id": "Q-FILL-0161",
     "type": "fill_blank",
     "stem": "普通V带传动的设计准则是，保证带______以及具有一定的______。",
+    "figure": null,
     "options": [],
     "answer": "不打滑的条件下 | 疲劳强度和寿命",
     "acceptedAnswers": [],
@@ -28171,6 +28707,7 @@
     "id": "Q-FILL-0162",
     "type": "fill_blank",
     "stem": "普通平键联接，若单键强度不够可采用双键，按______布置。",
+    "figure": null,
     "options": [],
     "answer": "沿周向相隔180°",
     "acceptedAnswers": [],
@@ -28211,6 +28748,7 @@
     "id": "Q-FILL-0163",
     "type": "fill_blank",
     "stem": "一对圆柱齿轮传动，若其参数为：模数m=2.5，齿数为z₁=20、z₂=60，齿宽b₁=55mm，则齿宽系数φd=______。",
+    "figure": null,
     "options": [],
     "answer": "1.1",
     "acceptedAnswers": [],
@@ -28251,6 +28789,7 @@
     "id": "Q-FILL-0164",
     "type": "fill_blank",
     "stem": "滚子从动件盘形凸轮机构，理论轮廓与实际轮廓的关系是：法向距离处处相等，恒等于______半径。",
+    "figure": null,
     "options": [],
     "answer": "滚子",
     "acceptedAnswers": [],
@@ -28291,6 +28830,7 @@
     "id": "Q-FILL-0165",
     "type": "fill_blank",
     "stem": "螺纹连接防松，按其防松原理可分为摩擦防松、______防松和破坏性防松。",
+    "figure": null,
     "options": [],
     "answer": "机械",
     "acceptedAnswers": [],
@@ -28331,6 +28871,7 @@
     "id": "Q-FILL-0166",
     "type": "fill_blank",
     "stem": "铰链四杆机构依次由a、b、c和d杆组成，其中a=60mm、b=130mm、c=110mm、d=90mm。若以b杆为机架可获得______机构。",
+    "figure": null,
     "options": [],
     "answer": "曲柄摇杆",
     "acceptedAnswers": [],
@@ -28371,6 +28912,7 @@
     "id": "Q-FILL-0167",
     "type": "fill_blank",
     "stem": "一个齿轮的若干圆中，看不见的圆有分度圆和______。",
+    "figure": null,
     "options": [],
     "answer": "基圆",
     "acceptedAnswers": [],
@@ -28411,6 +28953,7 @@
     "id": "Q-FILL-0168",
     "type": "fill_blank",
     "stem": "标准直齿圆柱齿轮传动的重合度为1.35，则总体可以认为______%的时间是两对齿在啮合。",
+    "figure": null,
     "options": [],
     "answer": "35",
     "acceptedAnswers": [],
@@ -28451,6 +28994,7 @@
     "id": "Q-FILL-0169",
     "type": "fill_blank",
     "stem": "V带传动因为受______的影响，所以不能保持恒定的传动比。",
+    "figure": null,
     "options": [],
     "answer": "弹性滑动",
     "acceptedAnswers": [],
@@ -28491,6 +29035,7 @@
     "id": "Q-FILL-0170",
     "type": "fill_blank",
     "stem": "直齿圆柱齿轮传动，若其参数为：模数m=2，齿数为z₁=20、z₂=80，齿宽B₁=52mm、B₂=46mm，则齿宽系数φd=______。",
+    "figure": null,
     "options": [],
     "answer": "1.15",
     "acceptedAnswers": [],
@@ -28531,6 +29076,7 @@
     "id": "Q-FILL-0171",
     "type": "fill_blank",
     "stem": "设机器中的实际生产阻力为Q，在同样的驱动力作用下不考虑摩擦时能克服的理想生产阻力为Q0，则机器效率的计算式是______。",
+    "figure": null,
     "options": [],
     "answer": "Q/Q0",
     "acceptedAnswers": [],
@@ -28571,6 +29117,7 @@
     "id": "Q-FILL-0172",
     "type": "fill_blank",
     "stem": "链传动、蜗杆传动、齿轮传动、带传动这几种传动机构中，只能用于减速的机构为______。",
+    "figure": null,
     "options": [],
     "answer": "蜗杆传动",
     "acceptedAnswers": [],
@@ -28611,6 +29158,7 @@
     "id": "Q-FILL-0173",
     "type": "fill_blank",
     "stem": "联轴器可分为刚性联轴器和______联轴器两大类。",
+    "figure": null,
     "options": [],
     "answer": "挠性",
     "acceptedAnswers": [],
@@ -28651,6 +29199,7 @@
     "id": "Q-FILL-0174",
     "type": "fill_blank",
     "stem": "任何机构都可以看作是由若干个______依次连接于原动件和机架上构成的，这就是机构的组成原理。",
+    "figure": null,
     "options": [],
     "answer": "基本杆组",
     "acceptedAnswers": [],
@@ -28691,6 +29240,7 @@
     "id": "Q-FILL-0175",
     "type": "fill_blank",
     "stem": "用国标规定的简单符号和线条代表运动副和构件，并按比例绘制的图形称为______。",
+    "figure": null,
     "options": [],
     "answer": "机构运动简图",
     "acceptedAnswers": [],
@@ -28731,6 +29281,7 @@
     "id": "Q-FILL-0176",
     "type": "fill_blank",
     "stem": "机械零件受载时，在截面形状突变处将产生______，其程度大小通常随材料强度极限的增大而增大。",
+    "figure": null,
     "options": [],
     "answer": "应力集中",
     "acceptedAnswers": [],
@@ -28771,6 +29322,7 @@
     "id": "Q-FILL-0177",
     "type": "fill_blank",
     "stem": "机构是用来传递或变换运动和______的可动装置。",
+    "figure": null,
     "options": [],
     "answer": "力",
     "acceptedAnswers": [],
@@ -28811,6 +29363,7 @@
     "id": "Q-FILL-0178",
     "type": "fill_blank",
     "stem": "由6个构件组成的机构，共包含______个瞬心。",
+    "figure": null,
     "options": [],
     "answer": "15",
     "acceptedAnswers": [],
@@ -28851,6 +29404,7 @@
     "id": "Q-FILL-0179",
     "type": "fill_blank",
     "stem": "模数为2的标准直齿轮正确安装，当实际啮合线长度为9mm时，其重合度为______（保留2位小数）。",
+    "figure": null,
     "options": [],
     "answer": "1.52",
     "acceptedAnswers": [],
@@ -28891,6 +29445,7 @@
     "id": "Q-FILL-0180",
     "type": "fill_blank",
     "stem": "其他条件不变，只把球轴承的当量动载荷增加一倍，则该轴承的寿命是原来的______倍。",
+    "figure": null,
     "options": [],
     "answer": "1/8",
     "acceptedAnswers": [],
@@ -28931,6 +29486,7 @@
     "id": "Q-FILL-0181",
     "type": "fill_blank",
     "stem": "为了保证所设计的机械零件能安全、可靠地工作，在设计时，应确定相应的设计准则，这些准则包括强度准则、______准则、寿命准则、振动稳定性准则、可靠性准则等。",
+    "figure": null,
     "options": [],
     "answer": "刚度",
     "acceptedAnswers": [],
@@ -28971,6 +29527,7 @@
     "id": "Q-FILL-0182",
     "type": "fill_blank",
     "stem": "一零件用45钢制成，工作时受静拉力，危险截面处的最大应力σmax=160MPa，材料的屈服极限为σs=360MPa，硬度是200HBS，许用拉应力[σ]=225MPa，则该零件的安全系数计算值S=______。",
+    "figure": null,
     "options": [],
     "answer": "2.25",
     "acceptedAnswers": [],
@@ -29011,6 +29568,7 @@
     "id": "Q-FILL-0183",
     "type": "fill_blank",
     "stem": "一单向转动的圆轴，受转矩作用，轴外表面所受的扭转剪应力可看作是______循环变应力。",
+    "figure": null,
     "options": [],
     "answer": "脉动",
     "acceptedAnswers": [],
@@ -29051,6 +29609,7 @@
     "id": "Q-FILL-0184",
     "type": "fill_blank",
     "stem": "对于同一产品，为了符合不同的使用条件，在同一基本结构或基本尺寸条件下，规定出若干个辅助尺寸不同的产品，称为不同的系列，这就是系列化的含义，这个按几何级数关系变化的数字系列被称为______。",
+    "figure": null,
     "options": [],
     "answer": "优先数系",
     "acceptedAnswers": [],
@@ -29091,6 +29650,7 @@
     "id": "Q-FILL-0185",
     "type": "fill_blank",
     "stem": "图中测力矩扳手和定力矩扳手是为了控制______。",
+    "figure": "figures/fill-0185.png",
     "options": [],
     "answer": "预紧力",
     "acceptedAnswers": [],
@@ -29131,6 +29691,7 @@
     "id": "Q-FILL-0186",
     "type": "fill_blank",
     "stem": "图中螺母的名称为______。",
+    "figure": "figures/fill-0186.png",
     "options": [],
     "answer": "自锁螺母",
     "acceptedAnswers": [],
@@ -29171,6 +29732,7 @@
     "id": "Q-FILL-0187",
     "type": "fill_blank",
     "stem": "零件在工作中发生______或不允许的残余变形均属于强度不足。",
+    "figure": null,
     "options": [],
     "answer": "断裂",
     "acceptedAnswers": [],
@@ -29211,6 +29773,7 @@
     "id": "Q-FILL-0193",
     "type": "fill_blank",
     "stem": "计算图示机构的自由度：活动构件数目______，复合铰链数目______，局部自由度数目______，虚约束数目______，低副数目______，高副数目______，自由度F=______，原动件为______。",
+    "figure": "figures/fill-0193.png",
     "options": [],
     "answer": "5 | 0 | 2 | 2 | 6 | 2 | 1 | 凸轮",
     "acceptedAnswers": [],
@@ -29251,6 +29814,7 @@
     "id": "Q-FILL-0195",
     "type": "fill_blank",
     "stem": "对机构进行惯性力的平衡时，可在构件上______或______一部分质量。",
+    "figure": null,
     "options": [],
     "answer": "增加 | 除去",
     "acceptedAnswers": [],
@@ -29291,6 +29855,7 @@
     "id": "Q-FILL-0197",
     "type": "fill_blank",
     "stem": "飞机起落机构的瞬心个数是______，在机轮放下时，此时机轮上虽然受到很大的力，但由于机构处于______位置，起落架不会反转。",
+    "figure": null,
     "options": [],
     "answer": "6 | 死点",
     "acceptedAnswers": [],
@@ -29331,6 +29896,7 @@
     "id": "Q-FILL-0198",
     "type": "fill_blank",
     "stem": "齿轮加工的原理可分为______和______，前者生产效率低，被切出的齿轮精度低，适用于单件精度要求不高或大模数的齿轮加工。",
+    "figure": null,
     "options": [],
     "answer": "仿形法 | 范成法",
     "acceptedAnswers": [],
@@ -29371,6 +29937,7 @@
     "id": "Q-FILL-0199",
     "type": "fill_blank",
     "stem": "图示为用______加工齿轮。",
+    "figure": "figures/fill-0199.png",
     "options": [],
     "answer": "齿轮滚刀",
     "acceptedAnswers": [],
@@ -29411,6 +29978,7 @@
     "id": "Q-FILL-0200",
     "type": "fill_blank",
     "stem": "图示机构为______机构。",
+    "figure": "figures/fill-0200.png",
     "options": [],
     "answer": "棘轮",
     "acceptedAnswers": [],
@@ -29451,6 +30019,7 @@
     "id": "Q-FILL-0201",
     "type": "fill_blank",
     "stem": "轴与轮毂之间常采用______连接实现周向固定。",
+    "figure": null,
     "options": [],
     "answer": "键",
     "acceptedAnswers": [],
@@ -29491,6 +30060,7 @@
     "id": "Q-FILL-0202",
     "type": "fill_blank",
     "stem": "一对标准直齿圆柱齿轮的重合度大小与两齿轮的______角及齿顶圆压力角有关。",
+    "figure": null,
     "options": [],
     "answer": "啮合",
     "acceptedAnswers": [],
@@ -29531,6 +30101,7 @@
     "id": "Q-FILL-0203",
     "type": "fill_blank",
     "stem": "偏置直动滚子推杆盘形凸轮机构中，采用______偏置可以减小推程压力角。",
+    "figure": null,
     "options": [],
     "answer": "正",
     "acceptedAnswers": [],
@@ -29571,6 +30142,7 @@
     "id": "Q-SA-0001",
     "type": "short_answer",
     "stem": "带传动工作时，带中产生哪些应力?影响各应力的因素是什么?最大应力出现在何处?",
+    "figure": null,
     "options": [],
     "answer": "带工作时产生三种应力：(1)拉应力，存在于紧边和松边，其大小与拉力及带的横截面积有关；(2)弯曲应力，只发生在带绕过带轮的部分，其大小与带的弹性模量、带的厚度及带轮直径之比有关；(3)离心拉应力，分布在带的全长范围内，其大小与带单位长度的质量、带速及带的横截面积有关。由上可知，最大应力出现在小带轮上的紧边绕入处。",
     "acceptedAnswers": [],
@@ -29611,6 +30183,7 @@
     "id": "Q-SA-0002",
     "type": "short_answer",
     "stem": "设计齿轮传动时，应如何确定小齿轮和大齿轮的齿数?对齿数有何要求?",
+    "figure": null,
     "options": [],
     "answer": "在齿轮传动设计中，为了提高齿轮的承载能力、提高传动的平稳性、减小冲击载荷，齿数应尽量取得多一些，小齿轮齿数通常可选Z1=20~60；同时为了避免根切，应使Z≥17。小齿轮齿数确定后，根据传动比I=Z2/Z1确定大齿轮齿数；为使两轮轮齿磨损均匀，一般使两轮齿数互为质数。模数应严格按照标准值选取，且一般不能过小。",
     "acceptedAnswers": [],
@@ -29651,6 +30224,7 @@
     "id": "Q-SA-0003",
     "type": "short_answer",
     "stem": "蜗杆传动有哪些优缺点?为什么蜗杆传动不宜用于大功率和长期连续工作的场合?",
+    "figure": null,
     "options": [],
     "answer": "优点：传动比大，结构紧凑；传动平稳，噪声小；当蜗杆导程角小于当量摩擦角时可以实现自锁。缺点：齿面间滑动速度大，摩擦发热大，传动效率低；蜗轮常需用青铜等有色金属制造，成本较高。因此蜗杆传动不适宜大功率和长期连续工作的场合。",
     "acceptedAnswers": [],
@@ -29691,6 +30265,7 @@
     "id": "Q-SA-0004",
     "type": "short_answer",
     "stem": "说明静载荷、动载荷、静应力和变应力的概念，并举出一个机械零件在工作时受静载荷作用而产生变应力的例子。",
+    "figure": null,
     "options": [],
     "answer": "大小和方向不随时间变化或变化缓慢的载荷称为静载荷；大小和方向随时间变化的载荷称为动载荷；不随时间变化的应力称为静应力；随时间变化的应力称为变应力。例如：在转轴中部施加一恒定的力（静载荷），轴在转动时，其受力侧表面的弯曲应力即按对称循环规律变化，为变应力。",
     "acceptedAnswers": [],
@@ -29731,6 +30306,7 @@
     "id": "Q-SA-0005",
     "type": "short_answer",
     "stem": "某带式输送机传动装置中，电动机转速有970r/min和1460r/min两种，若传递的功率相同，应选用哪一种转速?为什么?",
+    "figure": null,
     "options": [],
     "answer": "应选用970R/MIN。因为传递功率不变时，由P=FV可知，转速越低，所需的有效拉力越大，对V带传动的要求越高；为保证V带传动正常工作，应取转速较低的设计，即970R/MIN。",
     "acceptedAnswers": [],
@@ -29771,6 +30347,7 @@
     "id": "Q-SA-0006",
     "type": "short_answer",
     "stem": "现设计一标准直齿圆柱齿轮传动，传递的功率和转速不变，有两种方案：a)m=4mm，z1=20；b)m=2mm，z1=40。(1)两方案的接触疲劳强度和弯曲疲劳强度哪个高?(2)哪种方案较好?为什么?",
+    "figure": null,
     "options": [],
     "answer": "(1)方案A：D1=MZ1=4×20=80MM；方案B：D1=MZ1=2×40=80MM。接触疲劳强度主要与齿轮分度圆直径有关，两方案分度圆直径相等，故接触疲劳强度相等。由弯曲应力公式，模数越大，弯曲应力越小，弯曲强度越高；因MA>MB，故方案A的弯曲强度较高。(2)方案B较好。在满足弯曲疲劳强度的基础上将模数取小些、齿数增多，可使重合度增加，改善传动平稳性和载荷分配；模数小，滑动速度小，可降低磨损和胶合的可能性，同时节省材料。",
     "acceptedAnswers": [],
@@ -29811,6 +30388,7 @@
     "id": "Q-SA-0007",
     "type": "short_answer",
     "stem": "根据液体摩擦滑动轴承的承载机理，简述形成流体动力润滑（即形成动压油膜）的必要条件。",
+    "figure": null,
     "options": [],
     "answer": "形成动压油膜的必要条件：①两滑动表面必须具有收敛的楔形间隙；②移动件必须具有足够的速度，且运动方向由间隙大口指向小口；③润滑油应有一定的粘度，且供油充分。",
     "acceptedAnswers": [],
@@ -29851,6 +30429,7 @@
     "id": "Q-SA-0008",
     "type": "short_answer",
     "stem": "简述螺纹联接的主要类型有哪些?分别用于什么场合?",
+    "figure": null,
     "options": [],
     "answer": "螺纹联接主要有四种类型：(1)螺栓连接：一端有螺栓头、另一端有螺纹的螺栓穿过被连接件通孔后拧上螺母，被连接件孔内不切螺纹，不受被连接件材料限制，常用于被连接件不太厚且两边有足够装配空间的场合；其中普通螺栓连接（受拉螺栓）通孔与螺栓杆间有间隙，结构简单、装拆方便、应用广泛，铰制孔用螺栓（受剪螺栓）采用基孔制过渡配合，能精确固定相对位置并承受横向载荷，但孔加工精度要求高。(2)双头螺柱连接：螺栓一端旋紧在一被连接件的螺纹孔内，另一端穿过另一被连接件的孔后拧上螺母，用于被连接件之一不太厚、不便穿孔，且经常装拆或结构受限制不能采用螺栓连接的场合。(3)螺钉连接：不用螺母，螺钉直接拧入被连接件之一的螺纹孔内，用于不经常装拆、被连接件之一较厚的场合。(4)紧定螺钉连接：利用紧定螺钉末端顶紧另一零件，固定两零件的相对位置，可传递不大的力和转矩，多用于轴和轴上零件的连接。",
     "acceptedAnswers": [],
@@ -29891,6 +30470,7 @@
     "id": "Q-SA-0009",
     "type": "short_answer",
     "stem": "叙述带传动弹性滑动和打滑的根本原因。",
+    "figure": null,
     "options": [],
     "answer": "弹性滑动：由于带是弹性体，紧边与松边拉力不同，带在绕过带轮时产生不同程度的弹性伸长，从而引起带与带轮之间的相对滑动。它是带传动的固有属性，不可避免，会造成传动比不准确、传动效率降低、带温升高并加速带的磨损。打滑：当工作载荷进一步加大时，弹性滑动区域扩大到整个接触弧，带与带轮之间发生显著相对滑动。打滑是由过载造成的失效形式，可以避免且必须避免；其根本原因是外载荷过大，使两边拉力差过大，当包角范围内都发生弹性滑动时即发生打滑。",
     "acceptedAnswers": [],
@@ -29931,6 +30511,7 @@
     "id": "Q-SA-0010",
     "type": "short_answer",
     "stem": "什么是机械零件的强度?什么样的机械零件需按强度要求设计，试举例说明?",
+    "figure": null,
     "options": [],
     "answer": "机械零件的强度是指材料在外力作用下抵抗破坏的能力。承受较大载荷、可能发生断裂或塑性变形的零件需按强度要求设计，例如螺栓、轴、键等。",
     "acceptedAnswers": [],
@@ -29971,6 +30552,7 @@
     "id": "Q-SA-0011",
     "type": "short_answer",
     "stem": "简述齿廓啮合基本定律。哪些曲线满足齿廓啮合基本定律，指出三种以上。",
+    "figure": null,
     "options": [],
     "answer": "齿廓啮合基本定律：相互啮合传动的一对齿轮，在任一位置的传动比都与其连心线O1O2被啮合齿廓接触点处的公法线所分成的两段线段长度成反比。满足该定律的曲线有：渐开线、摆线、变态摆线、圆弧齿廓、抛物线齿廓、余弦齿廓等。",
     "acceptedAnswers": [],
@@ -30011,6 +30593,7 @@
     "id": "Q-SA-0012",
     "type": "short_answer",
     "stem": "轴上零件的轴向固定方法主要有哪些种类?各有什么特点?要求指出3种以上。",
+    "figure": null,
     "options": [],
     "answer": "常用轴向固定方法有：轴肩、套筒、轴用弹性挡圈、轴承端盖、圆螺母等。轴肩定位多用于轴向力较大的场合，定位可靠、结构简单，但轴肩处易产生应力集中；套筒定位结构简单、定位可靠，不需在轴上开槽或钻孔，但套筒过长会增加重量；轴用弹性挡圈结构紧凑、装拆方便，但只能承受较小的轴向力；轴承端盖用于轴承外圈的轴向固定，调整方便；圆螺母固定可靠，可承受较大轴向力，但需在轴上加工螺纹，会削弱轴的疲劳强度。",
     "acceptedAnswers": [],
@@ -30051,6 +30634,7 @@
     "id": "Q-SA-0013",
     "type": "short_answer",
     "stem": "在进行普通平键联接强度计算时，强度条件不能满足，可采用哪些措施?",
+    "figure": null,
     "options": [],
     "answer": "可采用以下措施：(1)采用双键，并合理布置：两个平键最好沿周向相隔180°布置；两个半圆键应布置在轴的同一条母线上；两个楔键则按结构合理布置。(2)若轮毂允许适当加长，可相应增加键的长度，以提高单键连接的承载能力。",
     "acceptedAnswers": [],
@@ -30091,6 +30675,7 @@
     "id": "Q-SA-0014",
     "type": "short_answer",
     "stem": "什么是机械自锁?试举出一个机械自锁的例子。",
+    "figure": null,
     "options": [],
     "answer": "有些机械，就其结构情况分析，只要加上足够大的驱动力，按常理就能够沿着有效驱动力作用的方向运动；但实际上由于摩擦的存在，会出现无论驱动力如何增大都无法使它运动的现象，这种现象称为机械自锁。例如螺纹连接在轴向力作用下具有自锁性。",
     "acceptedAnswers": [],
@@ -30131,6 +30716,7 @@
     "id": "Q-SA-0015",
     "type": "short_answer",
     "stem": "飞轮在机械中的用途是什么?",
+    "figure": null,
     "options": [],
     "answer": "飞轮是一个具有很大转动惯量的回转构件，其在机械中的用途是调节机械的周期性速度波动。",
     "acceptedAnswers": [],
@@ -30171,6 +30757,7 @@
     "id": "Q-SA-0016",
     "type": "short_answer",
     "stem": "对齿轮材料性能的基本要求是什么?为什么?",
+    "figure": null,
     "options": [],
     "answer": "设计齿轮传动时，应使齿面具有足够的硬度，以保证齿面抗磨损、抗点蚀、抗胶合及抗塑性变形的能力；轮齿芯部应具有足够的强度和韧性，以提高轮齿抗弯曲折断的能力。因此，对齿轮材料性能的基本要求是：齿面要硬，齿芯要韧。",
     "acceptedAnswers": [],
@@ -30211,6 +30798,7 @@
     "id": "Q-SA-0017",
     "type": "short_answer",
     "stem": "离合器的主要功能是什么?",
+    "figure": null,
     "options": [],
     "answer": "离合器在机器运转过程中可使两轴随时接合或分离，可用来操纵机器转动的启动和停止，以便进行变速或换向。",
     "acceptedAnswers": [],
@@ -30251,6 +30839,7 @@
     "id": "Q-SA-0018",
     "type": "short_answer",
     "stem": "一对闭式软齿面齿轮传动，齿面硬度≤330HBS。运转后发现齿面出现小的凹坑，试问：(1)该齿轮属于何种齿面?(2)产生的是何种失效?属于早期点蚀还是破坏性点蚀?(3)该齿轮能否继续使用?(4)可采取哪些措施提高其抗点蚀能力?",
+    "figure": null,
     "options": [],
     "answer": "(1)齿面硬度≤330HBS，属于软齿面。(2)齿面已开始产生疲劳点蚀，因只出现小的凹坑，属于早期点蚀。(3)若早期点蚀不再发展成破坏性点蚀，该齿轮仍可继续使用。(4)可采用高粘度的润滑油，或在润滑油中加入极压添加剂，以提高齿轮抗疲劳点蚀的能力。",
     "acceptedAnswers": [],
@@ -30291,6 +30880,7 @@
     "id": "Q-SA-0019",
     "type": "short_answer",
     "stem": "普通滑动轴承与滚动轴承各有什么特点?分别适用于什么场合?",
+    "figure": null,
     "options": [],
     "answer": "普通滑动轴承：结构简单，制造容易，成本较低；能承受较大的冲击和振动载荷；若设计成液体摩擦滑动轴承，摩擦阻力小、寿命长；径向尺寸小。适用于转速较低、载荷和振动较大、运转精度要求不高的场合；转速高、要求运转精确时则采用液体摩擦滑动轴承。滚动轴承：为滚动摩擦，摩擦阻力小、效率高、启动容易；转速受滚动体离心力及温升限制，不宜过高；刚性好，预紧后更好；为标准件，价格便宜，维修更换方便。应用广泛，适用于转速不十分高、冲击不严重的一般工作条件。",
     "acceptedAnswers": [],
@@ -30331,6 +30921,7 @@
     "id": "Q-SA-0020",
     "type": "short_answer",
     "stem": "静强度设计与疲劳强度设计有何区别?",
+    "figure": null,
     "options": [],
     "answer": "静强度设计的极限应力是定值；疲劳强度设计的极限应力是变化的，随循环特性和寿命大小的改变而改变。",
     "acceptedAnswers": [],
@@ -30371,6 +30962,7 @@
     "id": "Q-SA-0021",
     "type": "short_answer",
     "stem": "蜗杆传动热平衡计算的目的是什么?热平衡计算的前提条件是什么?若热平衡条件不满足要求，可采取什么措施?",
+    "figure": null,
     "options": [],
     "answer": "目的：防止温升过高导致润滑条件恶化而产生胶合失效。前提条件：使蜗杆传动单位时间内产生的热量与散发的热量相等。当热平衡条件不满足时，可采取：①在箱体外壁增加散热片，以增大散热面积；②在蜗杆轴端设置风扇，以增大散热系数；③若仍不能满足，可在箱体油池中装设蛇形冷却水管，或采用压力喷油循环润滑。",
     "acceptedAnswers": [],
@@ -30411,6 +31003,7 @@
     "id": "Q-SA-0022",
     "type": "short_answer",
     "stem": "凸轮机构从动件常用运动规律、冲击特性及应用场合(至少3种)。",
+    "figure": null,
     "options": [],
     "answer": "等速运动规律：开始和终止时有刚性冲击，用于低速轻载场合；等加速等减速运动规律：始、中、末有柔性冲击，用于中速轻载场合；正弦加速度运动规律：无冲击，用于中高速轻载场合；余弦加速度运动规律：始、末有柔性冲击，用于中低速重载场合；五次多项式运动规律：无冲击，用于高速中载场合。",
     "acceptedAnswers": [],
@@ -30451,6 +31044,7 @@
     "id": "Q-SA-0023",
     "type": "short_answer",
     "stem": "什么是三心定理?画出一个偏置尖顶推杆圆盘凸轮机构简图，结合该机构简图说明如何应用三心定理，根据凸轮转速确定推杆的移动速度?(本题12分)",
+    "figure": null,
     "options": [],
     "answer": "三心定理：作相对平面运动的三个构件之间共有三个瞬心，它们必位于同一直线上。应用时，作出凸轮与推杆的相对瞬心P23（构件2、3的瞬心），已知凸轮转速Ω，则推杆移动速度V3=Ω·P12P23，方向由瞬心位置确定。",
     "acceptedAnswers": [],
@@ -30491,6 +31085,7 @@
     "id": "Q-SA-0024",
     "type": "short_answer",
     "stem": "什么是齿廓啮合基本定律?最常用是什么齿廓曲线?它有哪些特点?(本题8分)",
+    "figure": null,
     "options": [],
     "answer": "齿廓啮合基本定律：互相啮合的一对齿轮，任意瞬间的传动比都与其连心线被啮合齿廓接触点处的公法线所分成的两段直线成反比。最常用的齿廓曲线是渐开线。特点：①发生线沿基圆滚过的长度等于基圆上被滚过的弧长；②渐开线上任一点的法线必与基圆相切；③渐开线的形状取决于基圆的大小，同一基圆上的渐开线形状完全相同；④基圆以内无渐开线；渐开线上各点压力角不相等，离基圆越远，压力角越大。",
     "acceptedAnswers": [],
@@ -30531,6 +31126,7 @@
     "id": "Q-SA-0025",
     "type": "short_answer",
     "stem": "飞轮的调速原理是什么?飞轮除了调速外还可以起到什么作用?飞轮设计基本原则是什么?(本题8分)",
+    "figure": null,
     "options": [],
     "answer": "(1)飞轮具有较大的转动惯量。当转速增高时，飞轮的动能增加，把能量储存起来；当转速降低时，飞轮动能减少，把能量释放出来，从而减小机械的周期性速度波动。(2)飞轮还可作为摩擦式离合器的主动件；在飞轮轮缘上镶嵌供启动发动机用的飞轮齿圈；在飞轮上刻有上止点记号，用来校准点火定时或喷油定时，以及调整气门间隙。(3)设计原则：①飞轮结构应简单、紧凑，制造工艺性好，维修、调整方便；②尽量安装在高速轴上；③飞轮的转动惯量不能太大，以免飞轮过于笨重，应设计在合理范围内。",
     "acceptedAnswers": [],
@@ -30571,6 +31167,7 @@
     "id": "Q-SA-0026",
     "type": "short_answer",
     "stem": "观察图示的传动系统的机械简图，描述从中获取的信息和内容。(本题6分)",
+    "figure": "figures/sa-0026.png",
     "options": [],
     "answer": "该图为简单的直齿轮减速器系统传动图，右端为高速输入轴，左端为输出轴，利用各级齿轮传动达到降速、增大转矩的目的。齿轮相对于轴承位置不对称，轴产生扭转变形时，载荷在齿宽上分布不均，因此轴必须有很大的刚度；齿轮远离输入端和输出端，可使轴在转矩作用下的扭转变形与弯矩作用下的弯曲变形部分相抵消，以减缓沿齿宽载荷分布不均匀的现象。",
     "acceptedAnswers": [],
@@ -30611,6 +31208,7 @@
     "id": "Q-SA-0027",
     "type": "short_answer",
     "stem": "联轴器和离合器的主要功能是什么?各举出一个应用例子。(本题6分)",
+    "figure": null,
     "options": [],
     "answer": "联轴器：用来把两轴联接在一起，机器运转时两轴不能分离，使动力得以有效传递，只有机器停车并将联轴器拆开后，两轴才能分离。例：起重机电机与减速器之间选用梅花弹性块联轴器，以补偿两轴间的误差。离合器：用来把两轴联接在一起，机器运转时就能使两轴分离或接合，不仅有连接传动作用，还有变速、换向作用。例：汽车换挡时使用离合器。",
     "acceptedAnswers": [],
@@ -30651,6 +31249,7 @@
     "id": "Q-SA-0028",
     "type": "short_answer",
     "stem": "齿轮的常见失效形式有哪些?简述为什么开式齿轮传动一般不会出现点蚀现象。",
+    "figure": null,
     "options": [],
     "answer": "齿轮传动的主要失效形式有：轮齿折断、齿面点蚀、齿面磨损、齿面胶合和塑性变形等。开式齿轮传动中，磨粒磨损的速度比产生点蚀的速度还快，在点蚀形成之前，齿面材料已被磨掉，因此一般不会出现点蚀现象。",
     "acceptedAnswers": [],
@@ -30691,6 +31290,7 @@
     "id": "Q-SA-0029",
     "type": "short_answer",
     "stem": "简述链传动多边形效应及对链传动的影响，说明为什么要限制链轮齿数和链节距。",
+    "figure": null,
     "options": [],
     "answer": "多边形效应：链条绕在链轮上形成正多边形轨迹，导致链条在啮合过程中速度和传动比呈现周期性波动。影响：增加运动不均匀性；产生动载荷与冲击；产生振动与噪声；使传动效率下降。限制链轮齿数：齿数过少会加剧多边形效应；小齿数链轮的齿形角较大，接触应力集中，加剧磨损和链板疲劳。限制链节距：节距越大，链条刚性越强，但速度波动幅值显著增加，动载荷和冲击增大；大节距链条在高速时易引发共振，使噪声与振动恶化；当节距与链速的乘积(PV值)超过许用值时，铰链可能发生胶合失效。",
     "acceptedAnswers": [],
