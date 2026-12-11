@@ -1,5 +1,5 @@
 /* 801 刷题 · 离线缓存：只缓存静态资源与已审核内容包，不触碰 IndexedDB */
-const CACHE = '801-study-tool-v1';
+const CACHE = '801-study-tool-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
@@ -16,23 +16,27 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+function cachePut(req, res) {
+  if (res && res.status === 200 && res.type === 'basic') {
+    const copy = res.clone();
+    caches.open(CACHE).then((cache) => cache.put(req, copy));
+  }
+  return res;
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  // 内容包与入口页必须拿到最新版本：网络优先，离线时回退缓存。
+  // 带哈希的构建产物保持缓存优先，避免每次刷新都重新下载。
+  const fresh = req.mode === 'navigate' || url.pathname.includes('/content/');
   event.respondWith(
-    caches.match(req).then((cached) => {
-      const network = fetch(req).then((res) => {
-        if (res && res.status === 200 && res.type === 'basic') {
-          const copy = res.clone();
-          caches.open(CACHE).then((cache) => cache.put(req, copy));
-        }
-        return res;
-      }).catch(() => cached || Response.error());
-      return cached || network;
-    }),
+    fresh
+      ? fetch(req).then((res) => cachePut(req, res)).catch(() => caches.match(req).then((c) => c || Response.error()))
+      : caches.match(req).then((cached) => cached || fetch(req).then((res) => cachePut(req, res))),
   );
 });
 

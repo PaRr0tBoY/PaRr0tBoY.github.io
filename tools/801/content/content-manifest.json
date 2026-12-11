@@ -1,6 +1,6 @@
 {
-  "contentVersion": "1.0.0",
-  "generatedAt": "2026-12-11T04:25:03+00:00",
+  "contentVersion": "1.1.0",
+  "generatedAt": "2026-12-11T10:23:55+00:00",
   "knowledgeBase": {
     "id": "ima_kb_Afat6Nbv",
     "name": "801 机械设计基础"
@@ -8,10 +8,10 @@
   "counts": {
     "chapters": 24,
     "knowledgePoints": 66,
-    "questions": 228,
+    "questions": 621,
     "occurrences": 11,
     "papers": 14,
-    "reviewItems": 143
+    "reviewItems": 51
   },
   "files": [
     "approved/chapters.json",

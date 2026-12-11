@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "generatedAt": "2026-12-11T04:25:03+00:00",
+  "version": "1.1.0",
+  "generatedAt": "2026-12-11T10:23:55+00:00",
   "algorithmVersion": "blueprint-v1",
   "source": [
     "真题分析（考情分析/笔记）",
@@ -36,7 +36,7 @@
   "sourceCompleteness": {
     "papers": 14,
     "note": "2010—2019 连续10套 + 2023—2026 共4套；2020—2022 无资料，不作未考查处理",
-    "basicBook": "ima 返回的正文在选择题第 311 题后截断，填空题/判断题/简答题正文未读取",
+    "basicBook": "扫描件存在逐行印刷污染；可复原题目已录入，其余进入审核队列",
     "mappedOccurrences": 11
   },
   "yearDecay": 0.85,
@@ -68,9 +68,13 @@
   },
   "chapterWeightSource": "复习重点.md 的考频星级（1—5），归一化到 0.2—1.0；仅作训练权重，不是未来考试预测",
   "historicalTypeDistribution": {
-    "single_choice": 228
+    "single_choice": 358,
+    "multiple_choice": 2,
+    "true_false": 55,
+    "fill_blank": 177,
+    "short_answer": 29
   },
-  "historicalTypeDistributionNote": "仅统计本次通过校验的正式题，填空题/判断题/简答题因正文截断未纳入，不代表真题真实题型比例",
+  "historicalTypeDistributionNote": "仅统计通过校验的正式题；源书大量题目因印刷污染未能录入，不代表真题真实题型比例",
   "yearOccurrenceCount": {
     "2011": 3,
     "2015": 2,

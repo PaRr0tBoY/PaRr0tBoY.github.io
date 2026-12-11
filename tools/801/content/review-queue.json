@@ -1,825 +1,361 @@
 {
-  "version": "1.0.0",
-  "generatedAt": "2026-12-11T04:25:03+00:00",
-  "total": 143,
-  "mappingCandidates": 228,
+  "version": "1.1.0",
+  "generatedAt": "2026-12-11T10:23:55+00:00",
+  "total": 51,
+  "mappingCandidates": 621,
   "mappingNote": "所有正式题的知识点映射均为规则候选（章节级），需人工抽检；题干/答案本身已通过结构校验",
   "items": [
     {
-      "number": 1,
-      "kind": "choice_question",
+      "number": 334,
+      "section": "一、选择题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 2,
-      "kind": "choice_question",
+      "number": 41,
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 3,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 4,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 5,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 6,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 7,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 8,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 9,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 10,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 11,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 12,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 13,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 14,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 15,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 16,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 17,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 18,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 19,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 20,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 21,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 22,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 23,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 24,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 25,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 26,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 27,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 28,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 29,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 30,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 31,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 32,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 33,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 34,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 35,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 36,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 42,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
+    },
+    {
+      "number": 43,
+      "section": "二、填空题",
+      "kind": "question",
+      "status": "needs_review",
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
+    },
+    {
+      "number": 44,
+      "section": "二、填空题",
+      "kind": "question",
+      "status": "needs_review",
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
+    },
+    {
+      "number": 45,
+      "section": "二、填空题",
+      "kind": "question",
+      "status": "needs_review",
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 46,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
+    },
+    {
+      "number": 47,
+      "section": "二、填空题",
+      "kind": "question",
+      "status": "needs_review",
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 48,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
+    },
+    {
+      "number": 49,
+      "section": "二、填空题",
+      "kind": "question",
+      "status": "needs_review",
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 50,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 51,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 52,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 53,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 54,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 55,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 56,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 57,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 58,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 59,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 60,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 67,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 77,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 86,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 88,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 89,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 138,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 157,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 187,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 188,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 189,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 190,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 191,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 192,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 193,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 194,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 195,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "number": 196,
-      "kind": "choice_question",
+      "section": "二、填空题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 197,
-      "kind": "choice_question",
+      "number": 2,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 198,
-      "kind": "choice_question",
+      "number": 8,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 199,
-      "kind": "choice_question",
+      "number": 10,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 221,
-      "kind": "choice_question",
+      "number": 15,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "答案册为多值答案（221: C; A；342: AC），题型/判分方式需人工确认"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 265,
-      "kind": "choice_question",
+      "number": 50,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 266,
-      "kind": "choice_question",
+      "number": 51,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 267,
-      "kind": "choice_question",
+      "number": 52,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 268,
-      "kind": "choice_question",
+      "number": 53,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 269,
-      "kind": "choice_question",
+      "number": 54,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 270,
-      "kind": "choice_question",
+      "number": 55,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 271,
-      "kind": "choice_question",
+      "number": 56,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 272,
-      "kind": "choice_question",
+      "number": 61,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 273,
-      "kind": "choice_question",
+      "number": 63,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 274,
-      "kind": "choice_question",
+      "number": 64,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 275,
-      "kind": "choice_question",
+      "number": 65,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 311,
-      "kind": "choice_question",
+      "number": 66,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
-      "number": 312,
-      "kind": "choice_question",
+      "number": 67,
+      "section": "三、判断题",
+      "kind": "question",
       "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 313,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 314,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 315,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 316,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 317,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 318,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 319,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 320,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 321,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 322,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 323,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 324,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 325,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 326,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 327,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 328,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 329,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 330,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 331,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 332,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 333,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 334,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 335,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 336,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 337,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 338,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 339,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 340,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 341,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 342,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "答案册为多值答案（221: C; A；342: AC），题型/判分方式需人工确认"
-    },
-    {
-      "number": 343,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 344,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 345,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 346,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 347,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 348,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 349,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 350,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 351,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 352,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 353,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 354,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 355,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 356,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 357,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 358,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 359,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 360,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "number": 361,
-      "kind": "choice_question",
-      "status": "needs_review",
-      "reason": "选择题 OCR 存在乱码/选项缺失/图片公式，未通过结构校验"
-    },
-    {
-      "kind": "填空题",
-      "status": "missing",
-      "reason": "ima 正文在选择题第 311 题后被截断，该题型正文未读取；不得猜测题目或答案",
-      "action": "需从 ima 客户端导出原始 PDF 后由 scripts/ 重新解析"
-    },
-    {
-      "kind": "判断题",
-      "status": "missing",
-      "reason": "ima 正文在选择题第 311 题后被截断，该题型正文未读取；不得猜测题目或答案",
-      "action": "需从 ima 客户端导出原始 PDF 后由 scripts/ 重新解析"
-    },
-    {
-      "kind": "简答题",
-      "status": "missing",
-      "reason": "ima 正文在选择题第 311 题后被截断，该题型正文未读取；不得猜测题目或答案",
-      "action": "需从 ima 客户端导出原始 PDF 后由 scripts/ 重新解析"
+      "reason": "扫描件印刷文字被逐行污染，题干/选项无法可靠复原，未进入正式题库",
+      "action": "对照纸质原书或干净扫描件人工补录"
     },
     {
       "kind": "occurrence_candidate",
@@ -904,6 +440,46 @@
   ],
   "duplicateCandidates": [
     {
+      "fingerprint": "48145e8889d9b60f",
+      "questionIds": [
+        "Q-BASIC-0015",
+        "Q-BASIC-0109"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "10edda40f98d2556",
+      "questionIds": [
+        "Q-BASIC-0017",
+        "Q-BASIC-0112"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "cea45042574b409b",
+      "questionIds": [
+        "Q-BASIC-0018",
+        "Q-BASIC-0113"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "21dcb630f9085455",
+      "questionIds": [
+        "Q-BASIC-0033",
+        "Q-BASIC-0110"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "b4c4b4fd91ab5452",
+      "questionIds": [
+        "Q-BASIC-0054",
+        "Q-BASIC-0198"
+      ],
+      "action": "candidate_only"
+    },
+    {
       "fingerprint": "1b881c5cd1012bb8",
       "questionIds": [
         "Q-BASIC-0092",
@@ -934,14 +510,117 @@
         "Q-BASIC-0145"
       ],
       "action": "candidate_only"
+    },
+    {
+      "fingerprint": "69e4cfe7126f47f0",
+      "questionIds": [
+        "Q-FILL-0006",
+        "Q-FILL-0030"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "97e76cab4d147504",
+      "questionIds": [
+        "Q-FILL-0007",
+        "Q-FILL-0101"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "36364f35d2c784a8",
+      "questionIds": [
+        "Q-FILL-0008",
+        "Q-FILL-0102"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "510d2a7f18c7f724",
+      "questionIds": [
+        "Q-FILL-0025",
+        "Q-FILL-0082"
+      ],
+      "action": "candidate_only"
+    },
+    {
+      "fingerprint": "08a460cd1c089d3b",
+      "questionIds": [
+        "Q-FILL-0085",
+        "Q-FILL-0103"
+      ],
+      "action": "candidate_only"
     }
   ],
   "similarCandidates": [
+    {
+      "normalizedStem": "在情况下,滑动轴承油润滑的粘度不应选得过高.",
+      "questionIds": [
+        "Q-BASIC-0015",
+        "Q-BASIC-0109"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "中等转速、正常润滑和密封的滚动轴承,其主要失效形式是.",
+      "questionIds": [
+        "Q-BASIC-0017",
+        "Q-BASIC-0112"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "下列零件中,是没有国家标准的.",
+      "questionIds": [
+        "Q-BASIC-0018",
+        "Q-BASIC-0113"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "在减速器设计中,如果轴的转速较高,轴向力相对较小,宜优先选用.",
+      "questionIds": [
+        "Q-BASIC-0033",
+        "Q-BASIC-0110"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
     {
       "normalizedStem": "键的长度主要是根据______来选择.",
       "questionIds": [
         "Q-BASIC-0041",
         "Q-BASIC-0284"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "有一蜗杆轴,用优质碳钢正火处理制成,验算时发现轴的刚度不足,采取______可提高刚度.",
+      "questionIds": [
+        "Q-BASIC-0050",
+        "Q-BASIC-0103"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "增大轴在截面过渡处的圆角半径,其优点是______.",
+      "questionIds": [
+        "Q-BASIC-0054",
+        "Q-BASIC-0198"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "滚动轴承的基本额定寿命是指在同一批轴承中,______的轴承所能达到的寿命.",
+      "questionIds": [
+        "Q-BASIC-0059",
+        "Q-FILL-0094"
       ],
       "action": "candidate_only",
       "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
@@ -982,11 +661,92 @@
       ],
       "action": "candidate_only",
       "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "在蜗杆传动中,由于______原因,蜗杆螺旋部分强度总是______蜗轮轮齿强度,所以失效常发生在______.",
+      "questionIds": [
+        "Q-FILL-0006",
+        "Q-FILL-0030"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "非液体润滑的滑动轴承,其直径增加一倍,宽径比B/d不变,载荷不变,则轴承的平均压强变为原来的______倍.",
+      "questionIds": [
+        "Q-FILL-0007",
+        "Q-FILL-0101"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "按轴所受的载荷性质的不同,汽车变速箱至后桥的连接轴是______轴,车床主轴是______轴.",
+      "questionIds": [
+        "Q-FILL-0008",
+        "Q-FILL-0102"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "V带传动由于有______的影响,所以不可能有恒定的传动比.",
+      "questionIds": [
+        "Q-FILL-0025",
+        "Q-FILL-0082"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
+    },
+    {
+      "normalizedStem": "目前较流行的一种链轮齿形是______.",
+      "questionIds": [
+        "Q-FILL-0085",
+        "Q-FILL-0103"
+      ],
+      "action": "candidate_only",
+      "reason": "规范化题干相同/高度近似，可能是同题再现或改编题，需人工确认"
     }
   ],
   "questionFamilies": [
     {
       "id": "family-1",
+      "memberQuestionIds": [
+        "Q-BASIC-0015",
+        "Q-BASIC-0109"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-2",
+      "memberQuestionIds": [
+        "Q-BASIC-0017",
+        "Q-BASIC-0112"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-3",
+      "memberQuestionIds": [
+        "Q-BASIC-0018",
+        "Q-BASIC-0113"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-4",
+      "memberQuestionIds": [
+        "Q-BASIC-0033",
+        "Q-BASIC-0110"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-5",
       "memberQuestionIds": [
         "Q-BASIC-0041",
         "Q-BASIC-0284"
@@ -995,7 +755,34 @@
       "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
     },
     {
-      "id": "family-2",
+      "id": "family-6",
+      "memberQuestionIds": [
+        "Q-BASIC-0050",
+        "Q-BASIC-0103"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-7",
+      "memberQuestionIds": [
+        "Q-BASIC-0054",
+        "Q-BASIC-0198"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-8",
+      "memberQuestionIds": [
+        "Q-BASIC-0059",
+        "Q-FILL-0094"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-9",
       "memberQuestionIds": [
         "Q-BASIC-0092",
         "Q-BASIC-0183"
@@ -1004,7 +791,7 @@
       "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
     },
     {
-      "id": "family-3",
+      "id": "family-10",
       "memberQuestionIds": [
         "Q-BASIC-0094",
         "Q-BASIC-0206"
@@ -1013,7 +800,7 @@
       "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
     },
     {
-      "id": "family-4",
+      "id": "family-11",
       "memberQuestionIds": [
         "Q-BASIC-0096",
         "Q-BASIC-0137",
@@ -1023,10 +810,55 @@
       "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
     },
     {
-      "id": "family-5",
+      "id": "family-12",
       "memberQuestionIds": [
         "Q-BASIC-0123",
         "Q-BASIC-0145"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-13",
+      "memberQuestionIds": [
+        "Q-FILL-0006",
+        "Q-FILL-0030"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-14",
+      "memberQuestionIds": [
+        "Q-FILL-0007",
+        "Q-FILL-0101"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-15",
+      "memberQuestionIds": [
+        "Q-FILL-0008",
+        "Q-FILL-0102"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-16",
+      "memberQuestionIds": [
+        "Q-FILL-0025",
+        "Q-FILL-0082"
+      ],
+      "status": "needs_review",
+      "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
+    },
+    {
+      "id": "family-17",
+      "memberQuestionIds": [
+        "Q-FILL-0085",
+        "Q-FILL-0103"
       ],
       "status": "needs_review",
       "reason": "题干近似；PRD 规定相似度只能生成候选，不得自动合并"
