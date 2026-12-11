@@ -166,6 +166,14 @@
       "desc": "广东工业大学 080200 近五年初试、复试与录取数据可视化分析：分数线、录取人数、分数分布与报考建议。",
       "descEn": "A visual analysis of five years of admission, interview and enrollment data for GDUT 080200.",
       "group": "Data"
+    },
+    {
+      "name": "801 刷题",
+      "href": "/tools/801.html",
+      "code": "STUDY / 20",
+      "desc": "机械设计基础刷题与掌握度训练：228 道单选题、24 章 66 个知识点，按章节练习，作答记录只存在浏览器本地。",
+      "descEn": "A drilling app for mechanical design fundamentals: 228 single-choice questions across 24 chapters, with progress kept in the browser.",
+      "group": "Data"
     }
   ]
 }

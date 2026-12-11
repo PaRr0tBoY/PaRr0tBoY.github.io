@@ -1,0 +1,865 @@
+[
+  {
+    "id": "kp-mp1-1",
+    "chapterId": "mp1",
+    "title": "机器，机械,机构的定义,它们之间的联系",
+    "content": "机器，机械,机构的定义,它们之间的联系\n\n**复习建议（讲义原文）**\n本章主要考察概念，一般在选择题考察，要记忆基本概念与相关名词的英文单词。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第一章 绪论 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp2-1",
+    "chapterId": "mp2",
+    "title": "机构定义及组成、运动副种类",
+    "content": "机构定义及组成、运动副种类\n\n**复习建议（讲义原文）**\n本章是考试重点，机构相关的概念在选择题、填空题、判断题中属于必考题型，必须记清楚。机构自由度的计算是历年必考题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第二章 机构的结构与分析 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed",
+    "supplement": "### 2-1 机构的组成及分类（讲义原文摘录）\n2. 零件：是机器的制造单元，任何机器都由零件组成。零件不可再拆分。(2014、2015)\n3. 构件：机器的运动单元。\n4. 运动副： 两构件直接接触形成的可动连接。\n5.运动副元素：参与接触而构成运动副的点、线、面。\n1. 按接触方式：低副（面接触的运动副）常见低副：铰链、滑块、螺旋副；高副（点接触、线接触的运动副）常见高副：齿轮副、凸轮等。（2024）\n6. 运动链：构件通过运动副连接而构成的可相对运动的系统；分为开链、闭链。\n7.机构：在运动链中，将其中某一构件将以固定成为机架，则该运动链便成为机构。(2017)\n8. 机构的组成：机架、原动件、从动件(基本杆组)。\n\n### 2-4 平面机构自由度计算（讲义原文摘录）\n自由度=3n-2Pl-Ph\n平面低副：每引入1个低副，带入2个约束（保留一个自由度）。\n平面高副：每引入1个高副，带入1个约束（保留两个自由度）。\n\n### 2-5 计算平面机构自由度时应注意的事项(2017、2018、2025)（标题原文）\n1. 复合铰链：三个或三个以上的构件在同一处以转动副连接构成复合铰链，由n个构件组成的复合铰链，共有(n-1)个转动副。\n2. 局部自由度：某些构件产生的局部运动并不影响其他构件的运动，称这种局部运动的自由度为局部自由度。\n3. 虚约束：机构中不起实际约束作用的构件及其引入的运动副统称为虚约束。\n\n### 3-1 / 4-1（同份讲义原文摘录）\n三心定理：三个彼此作平面平行运动的构件的3个瞬心必位于同一条直线上。\n驱动力：驱动机械运动的力。驱动力与其作用点的速度方向相同或呈锐角，其所做的功为正功，称为输入功或驱动功。\n阻抗力：阻止机械运动的力。阻抗力与其作用点的速度方向相反或呈钝角，其所做的功为负功，称为阻抗功(2020)\n",
+    "supplementSource": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "2-1 ~ 4-3 本章知识点（已完整读取正文的讲义）"
+    }
+  },
+  {
+    "id": "kp-mp2-2",
+    "chapterId": "mp2",
+    "title": "机构具有确定运动的条件,自由度的计算",
+    "content": "机构具有确定运动的条件,自由度的计算\n\n**复习建议（讲义原文）**\n本章是考试重点，机构相关的概念在选择题、填空题、判断题中属于必考题型，必须记清楚。机构自由度的计算是历年必考题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第二章 机构的结构与分析 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp2-3",
+    "chapterId": "mp2",
+    "title": "高副低代的概念及方法",
+    "content": "高副低代的概念及方法\n\n**复习建议（讲义原文）**\n本章是考试重点，机构相关的概念在选择题、填空题、判断题中属于必考题型，必须记清楚。机构自由度的计算是历年必考题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第二章 机构的结构与分析 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp2-4",
+    "chapterId": "mp2",
+    "title": "基本杆组的定义",
+    "content": "基本杆组的定义\n\n**复习建议（讲义原文）**\n本章是考试重点，机构相关的概念在选择题、填空题、判断题中属于必考题型，必须记清楚。机构自由度的计算是历年必考题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第二章 机构的结构与分析 / 考纲要求 第4条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp3-1",
+    "chapterId": "mp3",
+    "title": "掌握瞬心的定义，会使用瞬心法求速度",
+    "content": "掌握瞬心的定义，会使用瞬心法求速度\n\n**复习建议（讲义原文）**\n本章是重点章节，要求必须会瞬心法，大题中常考，要熟练的从机构简图中找到瞬心位置。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第三章 平面机构的运动与分析 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp3-2",
+    "chapterId": "mp3",
+    "title": "可以在所给的机构简图中找到瞬心位置",
+    "content": "可以在所给的机构简图中找到瞬心位置\n\n**复习建议（讲义原文）**\n本章是重点章节，要求必须会瞬心法，大题中常考，要熟练的从机构简图中找到瞬心位置。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第三章 平面机构的运动与分析 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp3-3",
+    "chapterId": "mp3",
+    "title": "三心定理",
+    "content": "三心定理\n\n**复习建议（讲义原文）**\n本章是重点章节，要求必须会瞬心法，大题中常考，要熟练的从机构简图中找到瞬心位置。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第三章 平面机构的运动与分析 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp4-1",
+    "chapterId": "mp4",
+    "title": "机构力、摩擦力、摩擦角、总反力的定义与概念。",
+    "content": "机构力、摩擦力、摩擦角、总反力的定义与概念。\n\n**复习建议（讲义原文）**\n本章主要以概念题作为主要考核点，注重记忆，本章不涉及大题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第四章 平面机构的力分析 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp4-2",
+    "chapterId": "mp4",
+    "title": "可以画出常见运动副中各个受力的位置。",
+    "content": "可以画出常见运动副中各个受力的位置。\n\n**复习建议（讲义原文）**\n本章主要以概念题作为主要考核点，注重记忆，本章不涉及大题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-平面机构分析.pdf",
+      "section": "第四章 平面机构的力分析 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp5-1",
+    "chapterId": "mp5",
+    "title": "机械效率的计算以及机械效率的概念",
+    "content": "机械效率的计算以及机械效率的概念\n\n**复习建议（讲义原文）**\n往年真题中主要是在选择题、填空题部分出现，要求掌握效率计算、并联、串联、输入功、输出功、效率的几种表示方式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_2dcdd9cfee37eeae4611805a323dd2177513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-机械运动和力分析.pdf",
+      "section": "第五章 机械的效率和自锁 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp5-2",
+    "chapterId": "mp5",
+    "title": "串联，并联，混联机组的概念",
+    "content": "串联，并联，混联机组的概念\n\n**复习建议（讲义原文）**\n往年真题中主要是在选择题、填空题部分出现，要求掌握效率计算、并联、串联、输入功、输出功、效率的几种表示方式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_2dcdd9cfee37eeae4611805a323dd2177513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-机械运动和力分析.pdf",
+      "section": "第五章 机械的效率和自锁 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp5-3",
+    "chapterId": "mp5",
+    "title": "机构自锁的条件",
+    "content": "机构自锁的条件\n\n**复习建议（讲义原文）**\n往年真题中主要是在选择题、填空题部分出现，要求掌握效率计算、并联、串联、输入功、输出功、效率的几种表示方式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_2dcdd9cfee37eeae4611805a323dd2177513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-机械运动和力分析.pdf",
+      "section": "第五章 机械的效率和自锁 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp8-1",
+    "chapterId": "mp8",
+    "title": "连杆结构与运动的特点",
+    "content": "连杆结构与运动的特点\n\n**复习建议（讲义原文）**\n本章是重点章节，在往年考察中，基本会占到2-3道选填，1道大题，分数占比很高。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_4bfd2e29e6eaf9aec8068eb9917c02697513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-连杆机构及其设计.pdf",
+      "section": "第八章 连杆机构及其设计 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp8-2",
+    "chapterId": "mp8",
+    "title": "杆长条件判断四杆机构类型",
+    "content": "杆长条件判断四杆机构类型\n\n**复习建议（讲义原文）**\n本章是重点章节，在往年考察中，基本会占到2-3道选填，1道大题，分数占比很高。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_4bfd2e29e6eaf9aec8068eb9917c02697513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-连杆机构及其设计.pdf",
+      "section": "第八章 连杆机构及其设计 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp8-3",
+    "chapterId": "mp8",
+    "title": "急回特性、压力角与传动角",
+    "content": "急回特性、压力角与传动角\n\n**复习建议（讲义原文）**\n本章是重点章节，在往年考察中，基本会占到2-3道选填，1道大题，分数占比很高。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_4bfd2e29e6eaf9aec8068eb9917c02697513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-连杆机构及其设计.pdf",
+      "section": "第八章 连杆机构及其设计 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp8-4",
+    "chapterId": "mp8",
+    "title": "极位夹角与死点位置,曲柄连杆机构极限位置",
+    "content": "极位夹角与死点位置,曲柄连杆机构极限位置\n\n**复习建议（讲义原文）**\n本章是重点章节，在往年考察中，基本会占到2-3道选填，1道大题，分数占比很高。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_4bfd2e29e6eaf9aec8068eb9917c02697513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-连杆机构及其设计.pdf",
+      "section": "第八章 连杆机构及其设计 / 考纲要求 第4条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp8-5",
+    "chapterId": "mp8",
+    "title": "四杆机构的设计",
+    "content": "四杆机构的设计\n\n**复习建议（讲义原文）**\n本章是重点章节，在往年考察中，基本会占到2-3道选填，1道大题，分数占比很高。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_4bfd2e29e6eaf9aec8068eb9917c02697513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-连杆机构及其设计.pdf",
+      "section": "第八章 连杆机构及其设计 / 考纲要求 第5条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp9-1",
+    "chapterId": "mp9",
+    "title": "凸轮机构的结构特点，运动特性",
+    "content": "凸轮机构的结构特点，运动特性\n\n**复习建议（讲义原文）**\n本章是考试重点章节，基本在选填等基础题型会考察到凸轮的机构特点，运动特性。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_eaddb2a22a7fad940e31ecb020da41197513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-凸轮机构及其设计.pdf",
+      "section": "第九章 凸轮机构及其设计 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp9-2",
+    "chapterId": "mp9",
+    "title": "凸轮机构的运动规律、凸轮轮廓曲线涉及",
+    "content": "凸轮机构的运动规律、凸轮轮廓曲线涉及\n\n**复习建议（讲义原文）**\n本章是考试重点章节，基本在选填等基础题型会考察到凸轮的机构特点，运动特性。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_eaddb2a22a7fad940e31ecb020da41197513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-凸轮机构及其设计.pdf",
+      "section": "第九章 凸轮机构及其设计 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp9-3",
+    "chapterId": "mp9",
+    "title": "凸轮机构失真问题",
+    "content": "凸轮机构失真问题\n\n**复习建议（讲义原文）**\n本章是考试重点章节，基本在选填等基础题型会考察到凸轮的机构特点，运动特性。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_eaddb2a22a7fad940e31ecb020da41197513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-凸轮机构及其设计.pdf",
+      "section": "第九章 凸轮机构及其设计 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-1",
+    "chapterId": "mp10",
+    "title": "齿轮机构的特点及类型",
+    "content": "齿轮机构的特点及类型\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-2",
+    "chapterId": "mp10",
+    "title": "齿轮的轮廓曲线",
+    "content": "齿轮的轮廓曲线\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-3",
+    "chapterId": "mp10",
+    "title": "渐开线齿廓及其啮合特点",
+    "content": "渐开线齿廓及其啮合特点\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-4",
+    "chapterId": "mp10",
+    "title": "渐开线标准齿轮的基本参数和几何尺寸",
+    "content": "渐开线标准齿轮的基本参数和几何尺寸\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第4条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-5",
+    "chapterId": "mp10",
+    "title": "渐开线直齿圆柱齿轮的啮合传动",
+    "content": "渐开线直齿圆柱齿轮的啮合传动\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第5条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-6",
+    "chapterId": "mp10",
+    "title": "渐开线齿廓的切制与根切现象",
+    "content": "渐开线齿廓的切制与根切现象\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第6条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-7",
+    "chapterId": "mp10",
+    "title": "渐开线变位齿轮的原理",
+    "content": "渐开线变位齿轮的原理\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第7条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp10-8",
+    "chapterId": "mp10",
+    "title": "斜齿轮、直齿圆锥齿轮、蜗杆传动",
+    "content": "斜齿轮、直齿圆锥齿轮、蜗杆传动\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-齿轮机构及其设计.pdf",
+      "section": "第十章 齿轮机构及其设计 / 考纲要求 第8条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp11-1",
+    "chapterId": "mp11",
+    "title": "轮系定义及其分类",
+    "content": "轮系定义及其分类\n\n**复习建议（讲义原文）**\n本章会涉及计算大题，考查传动比计算、角速度计算、求齿数、转速等。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_e0c99acae89ffa9626e72a244e00fc367513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-轮系及其设计.pdf",
+      "section": "第十一章 轮齿系及其设计 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp11-2",
+    "chapterId": "mp11",
+    "title": "定轴轮系、周转轮系、复合轮系传动比计算",
+    "content": "定轴轮系、周转轮系、复合轮系传动比计算\n\n**复习建议（讲义原文）**\n本章会涉及计算大题，考查传动比计算、角速度计算、求齿数、转速等。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_e0c99acae89ffa9626e72a244e00fc367513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-轮系及其设计.pdf",
+      "section": "第十一章 轮齿系及其设计 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp12-1",
+    "chapterId": "mp12",
+    "title": "频轮机构、槽轮机构、凸轮间歇式机构、不完全齿轮机构的结构组成、运动特点。",
+    "content": "频轮机构、槽轮机构、凸轮间歇式机构、不完全齿轮机构的结构组成、运动特点。\n\n**复习建议（讲义原文）**\n本章主要是概念的记忆，考察会填空题、选择，判断中，熟悉各类典型机构的特点和适用场合。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_a79f371a130be5a257ca2a8f33d56d5e7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械原理-低考频.pdf",
+      "section": "第十二章 其他常用机构 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md2-1",
+    "chapterId": "md2",
+    "title": "机器的组成、设计、要求",
+    "content": "机器的组成、设计、要求\n\n**复习建议（讲义原文）**\n本章主要是概念为主，会在简答题、选择题、填空题中考查知识点。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_599dcdfe972d80d42bc8ad0026b961a77513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-23-总论和强度.pdf",
+      "section": "第二章 机械设计总论 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md2-2",
+    "chapterId": "md2",
+    "title": "机械失效形式、设计要求、设计准则。",
+    "content": "机械失效形式、设计要求、设计准则。\n\n**复习建议（讲义原文）**\n本章主要是概念为主，会在简答题、选择题、填空题中考查知识点。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_599dcdfe972d80d42bc8ad0026b961a77513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-23-总论和强度.pdf",
+      "section": "第二章 机械设计总论 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md3-1",
+    "chapterId": "md3",
+    "title": "（讲义目录标注：总论和强度；具体考纲条目未完整读取）",
+    "content": "（讲义目录标注：总论和强度；具体考纲条目未完整读取）\n\n**复习建议（讲义原文）**\n（讲义原文未提供更详细复习建议摘录）",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_599dcdfe972d80d42bc8ad0026b961a77513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-23-总论和强度.pdf",
+      "section": "第三章 机械零件的强度 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "needs_review"
+  },
+  {
+    "id": "kp-md4-1",
+    "chapterId": "md4",
+    "title": "摩擦、磨损、润滑的基本概念",
+    "content": "摩擦、磨损、润滑的基本概念\n\n**复习建议（讲义原文）**\n本章主要是概念的理解、以背诵记忆为主。重点理解掌握考察形成流体动力润滑的条件。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_7158a5d5997d1f2385dc9fc81940fae27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-4-摩擦润滑.pdf",
+      "section": "第四章 摩擦、磨损及润滑概述 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md4-2",
+    "chapterId": "md4",
+    "title": "形成油膜的条件。",
+    "content": "形成油膜的条件。\n\n**复习建议（讲义原文）**\n本章主要是概念的理解、以背诵记忆为主。重点理解掌握考察形成流体动力润滑的条件。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_7158a5d5997d1f2385dc9fc81940fae27513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-4-摩擦润滑.pdf",
+      "section": "第四章 摩擦、磨损及润滑概述 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md5-1",
+    "chapterId": "md5",
+    "title": "螺纹的分类，基本特点",
+    "content": "螺纹的分类，基本特点\n\n**复习建议（讲义原文）**\n本章在考试中会考察选择题，填空题，简答题以及计算大题；螺纹连接的分类，特征等基础知识点要记忆。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_425d2a8cef6e8b80f8132c899c832e2f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-螺纹连接和螺旋传动.pdf",
+      "section": "第五章 螺纹连接和螺旋传动 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md5-2",
+    "chapterId": "md5",
+    "title": "螺纹连接的预紧与防松",
+    "content": "螺纹连接的预紧与防松\n\n**复习建议（讲义原文）**\n本章在考试中会考察选择题，填空题，简答题以及计算大题；螺纹连接的分类，特征等基础知识点要记忆。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_425d2a8cef6e8b80f8132c899c832e2f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-螺纹连接和螺旋传动.pdf",
+      "section": "第五章 螺纹连接和螺旋传动 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md5-3",
+    "chapterId": "md5",
+    "title": "螺栓组中单个螺栓的受力分析",
+    "content": "螺栓组中单个螺栓的受力分析\n\n**复习建议（讲义原文）**\n本章在考试中会考察选择题，填空题，简答题以及计算大题；螺纹连接的分类，特征等基础知识点要记忆。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_425d2a8cef6e8b80f8132c899c832e2f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-螺纹连接和螺旋传动.pdf",
+      "section": "第五章 螺纹连接和螺旋传动 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md5-4",
+    "chapterId": "md5",
+    "title": "螺栓组受力分析，强度计算",
+    "content": "螺栓组受力分析，强度计算\n\n**复习建议（讲义原文）**\n本章在考试中会考察选择题，填空题，简答题以及计算大题；螺纹连接的分类，特征等基础知识点要记忆。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_425d2a8cef6e8b80f8132c899c832e2f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-螺纹连接和螺旋传动.pdf",
+      "section": "第五章 螺纹连接和螺旋传动 / 考纲要求 第4条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md5-5",
+    "chapterId": "md5",
+    "title": "提高螺栓受力的措施",
+    "content": "提高螺栓受力的措施\n\n**复习建议（讲义原文）**\n本章在考试中会考察选择题，填空题，简答题以及计算大题；螺纹连接的分类，特征等基础知识点要记忆。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_425d2a8cef6e8b80f8132c899c832e2f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-螺纹连接和螺旋传动.pdf",
+      "section": "第五章 螺纹连接和螺旋传动 / 考纲要求 第5条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md6-1",
+    "chapterId": "md6",
+    "title": "键的类型、特点、适用场合、失效形式。",
+    "content": "键的类型、特点、适用场合、失效形式。\n\n**复习建议（讲义原文）**\n本章主要以记忆概念为主，建议先掌握键的分类，再理解掌握其结构特点，适用场合，失效形式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_7dc5f427496e233a998b4d52fef8dec87513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-6-键.pdf",
+      "section": "第六章 键、花键、无键连接和销连接 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md7-1",
+    "chapterId": "md7",
+    "title": "铆接、焊接、胶接、过盈连接的基本概念",
+    "content": "铆接、焊接、胶接、过盈连接的基本概念\n\n**复习建议（讲义原文）**\n本章节考察极少，往年真题未考察过，本章节内容有时间可以做个了解，不做强制要求。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_3e0dab83888f0956f3fd8fd540cde5887513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-低考频.pdf",
+      "section": "第七章 铆接、焊接、胶接和过盈连接 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md8-1",
+    "chapterId": "md8",
+    "title": "带传动的特点，应用场合，失效形式",
+    "content": "带传动的特点，应用场合，失效形式\n\n**复习建议（讲义原文）**\n本章是重点章节，且要求掌握的概念、公式较多，还会涉及带传动受力图的绘制。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_c9fad79ac4bc2c9907adfde1d8cb1b757513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-带传动.pdf",
+      "section": "第八章 带传动 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md8-2",
+    "chapterId": "md8",
+    "title": "带的初拉力、有效拉力、线速度等相关计算。",
+    "content": "带的初拉力、有效拉力、线速度等相关计算。\n\n**复习建议（讲义原文）**\n本章是重点章节，且要求掌握的概念、公式较多，还会涉及带传动受力图的绘制。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_c9fad79ac4bc2c9907adfde1d8cb1b757513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-带传动.pdf",
+      "section": "第八章 带传动 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md9-1",
+    "chapterId": "md9",
+    "title": "链传动的概念，应用场合，失效形式，运动特点",
+    "content": "链传动的概念，应用场合，失效形式，运动特点\n\n**复习建议（讲义原文）**\n本章相对于带传动，基本不考察计算题型，考试题型主要考察它的结构特点，运动特性，以及失效形式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_9f9bdc8bf6e93548ce241908303cd14f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-9-链传动.pdf",
+      "section": "第九章 链传动 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md9-2",
+    "chapterId": "md9",
+    "title": "链传动传动比相关计算公式。",
+    "content": "链传动传动比相关计算公式。\n\n**复习建议（讲义原文）**\n本章相对于带传动，基本不考察计算题型，考试题型主要考察它的结构特点，运动特性，以及失效形式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_9f9bdc8bf6e93548ce241908303cd14f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-9-链传动.pdf",
+      "section": "第九章 链传动 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md10-1",
+    "chapterId": "md10",
+    "title": "齿轮传动的特点，应用场合，失效形式，设计准则",
+    "content": "齿轮传动的特点，应用场合，失效形式，设计准则\n\n**复习建议（讲义原文）**\n本章设计的概念居多，且是考试的重点，无论是计算大题还是概念题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_43637c557a1a3185069c1ed26af1d5547513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-齿轮传动.pdf",
+      "section": "第十章 齿轮传动 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md10-2",
+    "chapterId": "md10",
+    "title": "各种齿轮传动系统的受力分析",
+    "content": "各种齿轮传动系统的受力分析\n\n**复习建议（讲义原文）**\n本章设计的概念居多，且是考试的重点，无论是计算大题还是概念题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_43637c557a1a3185069c1ed26af1d5547513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-齿轮传动.pdf",
+      "section": "第十章 齿轮传动 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md10-3",
+    "chapterId": "md10",
+    "title": "斜齿轮传动特点",
+    "content": "斜齿轮传动特点\n\n**复习建议（讲义原文）**\n本章设计的概念居多，且是考试的重点，无论是计算大题还是概念题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_43637c557a1a3185069c1ed26af1d5547513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-齿轮传动.pdf",
+      "section": "第十章 齿轮传动 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md10-4",
+    "chapterId": "md10",
+    "title": "直齿锥齿轮传传动特点",
+    "content": "直齿锥齿轮传传动特点\n\n**复习建议（讲义原文）**\n本章设计的概念居多，且是考试的重点，无论是计算大题还是概念题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_43637c557a1a3185069c1ed26af1d5547513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-齿轮传动.pdf",
+      "section": "第十章 齿轮传动 / 考纲要求 第4条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md10-5",
+    "chapterId": "md10",
+    "title": "蜗轮蜗杆传动特点",
+    "content": "蜗轮蜗杆传动特点\n\n**复习建议（讲义原文）**\n本章设计的概念居多，且是考试的重点，无论是计算大题还是概念题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_43637c557a1a3185069c1ed26af1d5547513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-齿轮传动.pdf",
+      "section": "第十章 齿轮传动 / 考纲要求 第5条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md11-1",
+    "chapterId": "md11",
+    "title": "蜗轮蜗杆的基本概念，应用场合，失效形式，设计准则。",
+    "content": "蜗轮蜗杆的基本概念，应用场合，失效形式，设计准则。\n\n**复习建议（讲义原文）**\n本章主要是考查相关概念，在选择题、填空题、判断题、简答题中常考察其失效形式，应用场合，选择材料等问题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_c3971da5a457c0290666b99ef692c5ea7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-11-蜗杆传动.pdf",
+      "section": "第十一章 蜗杆传动 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md11-2",
+    "chapterId": "md11",
+    "title": "蜗轮蜗杆常用材料，以及材料特性",
+    "content": "蜗轮蜗杆常用材料，以及材料特性\n\n**复习建议（讲义原文）**\n本章主要是考查相关概念，在选择题、填空题、判断题、简答题中常考察其失效形式，应用场合，选择材料等问题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_c3971da5a457c0290666b99ef692c5ea7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-11-蜗杆传动.pdf",
+      "section": "第十一章 蜗杆传动 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md11-3",
+    "chapterId": "md11",
+    "title": "涡轮蜗杆的受力分析，左右手定则。",
+    "content": "涡轮蜗杆的受力分析，左右手定则。\n\n**复习建议（讲义原文）**\n本章主要是考查相关概念，在选择题、填空题、判断题、简答题中常考察其失效形式，应用场合，选择材料等问题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_c3971da5a457c0290666b99ef692c5ea7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-11-蜗杆传动.pdf",
+      "section": "第十一章 蜗杆传动 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md12-1",
+    "chapterId": "md12",
+    "title": "滑动轴承的特点、分类、结构、适用场合、失效形式",
+    "content": "滑动轴承的特点、分类、结构、适用场合、失效形式\n\n**复习建议（讲义原文）**\n本章要求掌握相关概念和计算，每年基本上都会在本章出题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_578d32a49989bf48f2044d850e6a42647513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-12-滑动轴承.pdf",
+      "section": "第十二章 滑动轴承 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md12-2",
+    "chapterId": "md12",
+    "title": "滑动轴承常用材料及材料的特点",
+    "content": "滑动轴承常用材料及材料的特点\n\n**复习建议（讲义原文）**\n本章要求掌握相关概念和计算，每年基本上都会在本章出题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_578d32a49989bf48f2044d850e6a42647513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-12-滑动轴承.pdf",
+      "section": "第十二章 滑动轴承 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md12-3",
+    "chapterId": "md12",
+    "title": "不完全流体润滑滑动轴承设计计算",
+    "content": "不完全流体润滑滑动轴承设计计算\n\n**复习建议（讲义原文）**\n本章要求掌握相关概念和计算，每年基本上都会在本章出题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_578d32a49989bf48f2044d850e6a42647513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-12-滑动轴承.pdf",
+      "section": "第十二章 滑动轴承 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md13-1",
+    "chapterId": "md13",
+    "title": "滚动轴承结构特点、分类、代号",
+    "content": "滚动轴承结构特点、分类、代号\n\n**复习建议（讲义原文）**\n滚动轴承这一章节是机械设计中计算题必考题型，所以必须掌握受力分析，强度校核等公式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_a3a9c00b5affbd7f5dfc0c7598607f1f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-滚动轴承.pdf",
+      "section": "第十三章 滚动轴承 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md13-2",
+    "chapterId": "md13",
+    "title": "滚动轴承受力分析，疲劳校核计算",
+    "content": "滚动轴承受力分析，疲劳校核计算\n\n**复习建议（讲义原文）**\n滚动轴承这一章节是机械设计中计算题必考题型，所以必须掌握受力分析，强度校核等公式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_a3a9c00b5affbd7f5dfc0c7598607f1f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-滚动轴承.pdf",
+      "section": "第十三章 滚动轴承 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md13-3",
+    "chapterId": "md13",
+    "title": "滚动轴承装配、润滑",
+    "content": "滚动轴承装配、润滑\n\n**复习建议（讲义原文）**\n滚动轴承这一章节是机械设计中计算题必考题型，所以必须掌握受力分析，强度校核等公式。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_a3a9c00b5affbd7f5dfc0c7598607f1f7513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-滚动轴承.pdf",
+      "section": "第十三章 滚动轴承 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md14-1",
+    "chapterId": "md14",
+    "title": "联轴器和离合器的特点，分类",
+    "content": "联轴器和离合器的特点，分类\n\n**复习建议（讲义原文）**\n本章主要是概念问题，掌握联轴器、离合器的功用、区别、特点：以及联轴器如何补偿偏移等问题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_f0d5590d6a0e9c3bbcaae627611928417513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-13-联轴器和离心.pdf",
+      "section": "第十四章 联轴器和离合器 / 考纲要求 第1条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md14-2",
+    "chapterId": "md14",
+    "title": "联轴器不同类型应用场合",
+    "content": "联轴器不同类型应用场合\n\n**复习建议（讲义原文）**\n本章主要是概念问题，掌握联轴器、离合器的功用、区别、特点：以及联轴器如何补偿偏移等问题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_f0d5590d6a0e9c3bbcaae627611928417513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-13-联轴器和离心.pdf",
+      "section": "第十四章 联轴器和离合器 / 考纲要求 第2条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-md14-3",
+    "chapterId": "md14",
+    "title": "联轴器润滑方式",
+    "content": "联轴器润滑方式\n\n**复习建议（讲义原文）**\n本章主要是概念问题，掌握联轴器、离合器的功用、区别、特点：以及联轴器如何补偿偏移等问题。",
+    "sourceDocumentId": "pdf_74f4988f464e1ba81e48eff754be6f6a_f0d5590d6a0e9c3bbcaae627611928417513627288404435",
+    "sourceLocation": {
+      "documentTitle": "机械设计-13-联轴器和离心.pdf",
+      "section": "第十四章 联轴器和离合器 / 考纲要求 第3条",
+      "page": null
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "kp-mp7-1",
+    "chapterId": "mp7",
+    "title": "飞轮与速度波动调节（章节级，讲义待补）",
+    "content": "（讲义未提供；章节名称与考频来自「复习重点.md」）\n\n**复习建议（讲义原文）**\n（讲义未提供）",
+    "sourceDocumentId": "doc_review_outline",
+    "sourceLocation": {
+      "documentTitle": "复习重点.md",
+      "section": "第七章 机械的运转及其速度波动的调节",
+      "page": null
+    },
+    "status": "needs_review"
+  }
+]

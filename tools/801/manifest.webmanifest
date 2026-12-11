@@ -1,0 +1,13 @@
+{
+  "name": "801 机械设计基础 · 智能刷题",
+  "short_name": "801刷题",
+  "description": "本地优先、离线可用的 801 机械设计基础个人训练工具",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

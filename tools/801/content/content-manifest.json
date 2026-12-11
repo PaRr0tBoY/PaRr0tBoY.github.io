@@ -1,0 +1,27 @@
+{
+  "contentVersion": "1.0.0",
+  "generatedAt": "2026-12-11T04:25:03+00:00",
+  "knowledgeBase": {
+    "id": "ima_kb_Afat6Nbv",
+    "name": "801 机械设计基础"
+  },
+  "counts": {
+    "chapters": 24,
+    "knowledgePoints": 66,
+    "questions": 228,
+    "occurrences": 11,
+    "papers": 14,
+    "reviewItems": 143
+  },
+  "files": [
+    "approved/chapters.json",
+    "approved/knowledge-points.json",
+    "approved/questions.json",
+    "approved/occurrences.json",
+    "approved/papers.json",
+    "approved/sources.json",
+    "paper-blueprints/blueprint.json",
+    "staging/review-queue.json"
+  ],
+  "integrity": "题目 ID 稳定；重复导入按 ID 幂等；用户作答数据与内容包分离"
+}

@@ -1,0 +1,394 @@
+{
+  "version": "1.0.0",
+  "knowledgeBase": {
+    "id": "ima_kb_Afat6Nbv",
+    "name": "801 机械设计基础"
+  },
+  "documents": [
+    {
+      "id": "doc_basic_book",
+      "title": "填选判断简答.pdf",
+      "folder": "真题分类",
+      "media_id": "pdf_cls1_74f4988f464e1ba81e48eff754be6f6a_d3320d278c1dae678299f8f46a5ba4d77513627288404435",
+      "format": "PDF",
+      "size": 4439170,
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "题目册"
+    },
+    {
+      "id": "doc_basic_answer",
+      "title": "填选判断简答-答案册.pdf",
+      "folder": "真题分类",
+      "media_id": "pdf_cls1_74f4988f464e1ba81e48eff754be6f6a_0de262ffe700f6fd5f1652b37173bc1c7513627288404435",
+      "format": "PDF",
+      "size": 2035292,
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "答案册"
+    },
+    {
+      "id": "doc_big_questions",
+      "title": "801 大题.pdf",
+      "folder": "真题分类",
+      "media_id": "pdf_cls1_74f4988f464e1ba81e48eff754be6f6a_9739600663ebb0125e8852ee37ac9a077513627288404435",
+      "format": "PDF",
+      "size": 19712504,
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "计算大题（第一版不自动评分）"
+    },
+    {
+      "id": "doc_review_outline",
+      "title": "复习重点.md",
+      "folder": "考情分析",
+      "media_id": "markdown_74f4988f464e1ba81e48eff754be6f6a_32a3b1c2676e2e7eb1bcf9f1dd7a125e7513627288404435",
+      "format": "MARKDOWN",
+      "size": 13038,
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "章节/考频结构化总表"
+    },
+    {
+      "id": "doc_paper_analysis",
+      "title": "真题分析",
+      "folder": "考情分析",
+      "media_id": "note_74f4988f464e1ba81e48eff754be6f6a_75207551767206147513627288404435",
+      "format": "NOTE",
+      "size": 43198,
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "历年命题结构/统计口径"
+    },
+    {
+      "id": "lecture-1",
+      "title": "机械原理-平面机构分析.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-2",
+      "title": "机械原理-平面机构分析.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-3",
+      "title": "机械原理-平面机构分析.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-4",
+      "title": "机械原理-平面机构分析.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_da9cd8752ff8dfe96377673d0c023dc27513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-5",
+      "title": "机械原理-机械运动和力分析.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_2dcdd9cfee37eeae4611805a323dd2177513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-6",
+      "title": "机械原理-连杆机构及其设计.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_4bfd2e29e6eaf9aec8068eb9917c02697513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-7",
+      "title": "机械原理-凸轮机构及其设计.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_eaddb2a22a7fad940e31ecb020da41197513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-8",
+      "title": "机械原理-齿轮机构及其设计.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_895edffcb15f4f1dd1196d79de5687e87513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-9",
+      "title": "机械原理-轮系及其设计.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_e0c99acae89ffa9626e72a244e00fc367513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-10",
+      "title": "机械原理-低考频.pdf",
+      "folder": "801 机械设计 知识点讲义/机械原理",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_a79f371a130be5a257ca2a8f33d56d5e7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-11",
+      "title": "机械设计-23-总论和强度.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_599dcdfe972d80d42bc8ad0026b961a77513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-12",
+      "title": "机械设计-23-总论和强度.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_599dcdfe972d80d42bc8ad0026b961a77513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-13",
+      "title": "机械设计-4-摩擦润滑.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_7158a5d5997d1f2385dc9fc81940fae27513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-14",
+      "title": "机械设计-螺纹连接和螺旋传动.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_425d2a8cef6e8b80f8132c899c832e2f7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-15",
+      "title": "机械设计-6-键.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_7dc5f427496e233a998b4d52fef8dec87513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-16",
+      "title": "机械设计-低考频.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_3e0dab83888f0956f3fd8fd540cde5887513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-17",
+      "title": "机械设计-带传动.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_c9fad79ac4bc2c9907adfde1d8cb1b757513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-18",
+      "title": "机械设计-9-链传动.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_9f9bdc8bf6e93548ce241908303cd14f7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-19",
+      "title": "机械设计-齿轮传动.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_43637c557a1a3185069c1ed26af1d5547513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-20",
+      "title": "机械设计-11-蜗杆传动.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_c3971da5a457c0290666b99ef692c5ea7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-21",
+      "title": "机械设计-12-滑动轴承.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_578d32a49989bf48f2044d850e6a42647513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-22",
+      "title": "机械设计-滚动轴承.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_a3a9c00b5affbd7f5dfc0c7598607f1f7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "lecture-23",
+      "title": "机械设计-13-联轴器和离心.pdf",
+      "folder": "801 机械设计 知识点讲义/机械设计",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_f0d5590d6a0e9c3bbcaae627611928417513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "知识点讲义"
+    },
+    {
+      "id": "paper-2010",
+      "title": "2010年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_37394b118b5c3a9a8cd394e87f83ff167513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2011",
+      "title": "2011年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_5cc5ab62e250d40008a0783c4098494a7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2012",
+      "title": "2012年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_45877517bdb8411630cdf86c83fcca667513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2013",
+      "title": "2013年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_9fb4f43357c7a3e35a5b5ad69999d74d7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2014",
+      "title": "2014年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_5304b847ee18c6ec0bbcc046d13670397513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2015",
+      "title": "2015年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_953754641fc7d338e6180a6de4aa550e7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2016",
+      "title": "2016年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_ec683adb5a84af243d466bac97eacdb37513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2017",
+      "title": "2017年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_31fe079ebdc974e4a1e8ad94202126d97513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2018",
+      "title": "2018年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_4dfc4e8ae042c1b851c6b330e0c2b7e77513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2019",
+      "title": "2019年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_5b199583d7bf3f0807e84a3d48b5931f7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2023",
+      "title": "2023年广工801机械设计基础初试真题完整版.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_f86a04ed77d73fa9b449624907646e3a7513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2024",
+      "title": "2024年广工801机械设计基础初试真题完整版.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_d77382e54e1440c0d8a1217a120b05307513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2025",
+      "title": "2025年广工801机械设计基础初试真题.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_76b0d4fd3e6e1b945b0fead014749ac97513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    },
+    {
+      "id": "paper-2026",
+      "title": "2026年广工801机械设计基础初试真题回忆版.pdf",
+      "folder": "10-26 真题",
+      "media_id": "pdf_74f4988f464e1ba81e48eff754be6f6a_facda6c7f7025bcaee8a1f855404dc527513627288404435",
+      "format": "PDF",
+      "parse_state": "MEDIA_PARSE_SUCCESS",
+      "role": "完整套卷"
+    }
+  ],
+  "readOnly": true,
+  "locationPolicy": "来源定位到文件 + 章节/原题号；ima 解析文本无稳定页码时不填写页码"
+}
