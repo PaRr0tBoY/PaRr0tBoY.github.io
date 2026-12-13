@@ -1,6 +1,6 @@
 {
   "version": "1.2.1",
-  "generatedAt": "2026-12-13T02:57:21+00:00",
+  "generatedAt": "2026-12-13T02:59:15+00:00",
   "total": 52,
   "mappingCandidates": 563,
   "mappingNote": "所有正式题的知识点映射均为规则候选（章节级），需人工抽检；题干/答案本身已通过结构校验",
