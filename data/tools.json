@@ -171,8 +171,8 @@
       "name": "801 刷题",
       "href": "/tools/801/",
       "code": "STUDY / 20",
-      "desc": "机械设计基础刷题与掌握度训练：620 道题（选择 360、填空 176、判断 55、简答 29），24 章 66 个知识点，含 10—26 真题卷，作答记录只存在浏览器本地。",
-      "descEn": "A drilling app for mechanical design fundamentals: 620 questions across 24 chapters, plus exam papers from 2010 to 2026, with progress kept in the browser.",
+      "desc": "机械设计基础刷题与掌握度训练：563 道活跃题（选择 303、填空 176、判断 55、简答 29），57 道重复题已合并并标注考察次数，24 章 66 个知识点，含 10—26 真题卷，作答记录只存在浏览器本地。",
+      "descEn": "A drilling app for mechanical design fundamentals: 563 active questions (303 choice, 176 fill-in, 55 true/false, 29 short answer), with 57 duplicates merged and occurrence counts shown; 24 chapters and papers from 2010 to 2026, progress kept in the browser.",
       "group": "Data"
     }
   ]
